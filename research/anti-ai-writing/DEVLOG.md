@@ -1742,3 +1742,24 @@ skill itself only reminds the student of a program's rule. The user decided it s
 **Paper.** The dual-use paragraph says the released skill "coaches and does not write" application essays. That is true
 of version 13.1, which the paper describes; if the paper moves to version 14.2, the paragraph must say that the skill
 writes a full draft when a student asks.
+
+## 28. v14.3: graded schoolwork is written when the student explicitly asks
+
+**Request.** While working on a graded class assignment, the user asked the skill to write new text for it. Version
+14.2 coached and declined twice, citing its rule that graded schoolwork stays coached. The user, who owns the skill,
+decided the rule should be "coach by default, write when I ask".
+
+**Change.** Coaching stays the default for graded schoolwork. "Full draft on request" now covers it as well as
+application essays and short answers: an explicit request to write gets the full text, built from the student's
+material with `[ask: …]` for anything missing, followed by the choices to confirm, the school's rule on AI-written text
+if known, and that the version handed in should be the student's own writing. A request to help, improve or check is
+not a request to write. Science-fair entries stay coached. Details in `skill_versions/v14.3/CHANGELOG.md`.
+
+**Test.** Four fictional cases, one sample each, one blind grader per case
+(`eval/results/v14.3/probe_schoolwork.json`): 4 of 4 met the expected behavior. The explicit request was written in
+full with a two-sentence reminder; "improve it" was edited in place; "help me" was coached with no offer of a draft;
+the science-fair abstract was not written. One sample per case is a thin test; v14.2 used two.
+
+**Paper.** The dual-use paragraph describes version 13.1, which "coaches and does not write". From version 14.3 the
+skill also writes graded schoolwork on an explicit request, so if the paper moves to this version the paragraph must
+say so, and the limitations section should say that the coaching default no longer holds against an explicit request.
