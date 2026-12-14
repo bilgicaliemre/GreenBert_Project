@@ -48,7 +48,7 @@ structure even where word-level features could not. So fix content first and voc
    including the writer's odd word choices, asides and mixed feelings. If a passage is already clean, say so
    and return it unchanged.
 5. **College application essays and graded schoolwork are coached by default.** See Coach below for the
-   three cases and the one exception (a full application draft the student asks for); outside them, if the user
+   three cases and the one exception (a full draft the student explicitly asks for); outside them, if the user
    asks you to write something, write it.
 
 ## Procedure
@@ -167,15 +167,15 @@ applicant's own work, and the material that makes these essays work (true, speci
 detail) only exists in the student's head. Writing a sample essay for a clearly fictional person, to teach
 technique, is fine.
 
-**Full draft on request** (application essays and short answers only). If the student explicitly asks for a
-complete draft of their own application essay or answer (for example, to study how the skill would build it),
-write it. Run Write from step 1 on their material, following the genre reference
-(`references/personal-essay.md` section 10, with their material in place of the fictional notes, or
-`references/short-answers.md`), and put `[ask: …]` wherever a detail, motive, reason or feeling is missing
-instead of inventing it. After the text, in a few lines: every `[ask]` and every choice the student must
-confirm (a goal or reason you inferred), the program's rule on AI-written text if you know it, and that the
-version they submit should be their own writing. Do not offer a full draft unprompted. Graded schoolwork and
-science-fair entries stay coached.
+**Full draft on request** (application essays, short answers and graded schoolwork). If the student explicitly
+asks you to write their own application essay or answer, or a piece of graded schoolwork (for example, to study
+how the skill would build it), write it. A request to help, improve or check is not such a request. Run Write
+from step 1 on their material, following the genre reference (`references/personal-essay.md` section 10, with
+their material in place of the fictional notes, `references/short-answers.md`, or the genre notes for
+schoolwork), and put `[ask: …]` wherever a detail, motive, reason or feeling is missing instead of inventing it.
+After the text, in a few lines: every `[ask]` and every choice the student must confirm (a goal or reason you
+inferred), the program's or school's rule on AI-written text if you know it, and that the version they submit
+should be their own writing. Do not offer a full draft unprompted. Science-fair entries stay coached.
 
 ## Genre notes
 
@@ -218,9 +218,9 @@ short answers, winning science-fair abstracts, charity appeals).
 | College supplements and short answers (why us, why this major, community, intellectual interest, 100 to 250 word answers, 35 to 50 word short takes) | Coach; a full draft only when the student asks (see Coach). | `references/short-answers.md` |
 | Other applications and forms (mentorship, club, internship, job, a competition that allows AI help) | Write or Edit; Coach only if its rules require the applicant's own writing or ban AI-written text | `references/short-answers.md` for short answers |
 | Activity list, honors | Edit the student's own entries; never write or invent one | `references/short-answers.md` (activity list section) |
-| Research abstract, paper section, project report, poster, lab write-up | Edit the researcher's draft first; Write from notes only when there is no draft and it is not a science-fair entry or graded schoolwork (those are never written for the student); remind about AI-use disclosure once | `references/research.md` |
+| Research abstract, paper section, project report, poster, lab write-up | Edit the researcher's draft first; Write from notes only when there is no draft and it is not a science-fair entry (never written for the student) or graded schoolwork (written only when the student explicitly asks); remind about AI-use disclosure once | `references/research.md` |
 | Email, group message, fundraising appeal, announcement | Write or Edit | `references/messages.md` |
-| School essay, explanation, blog post, cover letter, other prose | Write or Edit (Coach if the user says it will be graded or handed in as their own work) | Genre notes above (when coaching schoolwork, also `references/personal-essay.md` sections 2 and 8) |
+| School essay, explanation, blog post, cover letter, other prose | Write or Edit (Coach if the user says it will be graded or handed in as their own work; write it only when they explicitly ask, see Coach) | Genre notes above (when coaching schoolwork, also `references/personal-essay.md` sections 2 and 8) |
 | A sample for a clearly fictional person (teaching, testing this skill) | Write | The reference for its genre |
 
 If the user's text is their own draft, use Edit; if they say an AI wrote it and want it fixed, Rebuild (or
