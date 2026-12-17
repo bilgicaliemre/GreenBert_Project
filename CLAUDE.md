@@ -14,10 +14,11 @@ plus the anti-ai-writing research. The Keurig Dr Pepper benchmark, WP5 and WP6 f
 `wp5_tfidf_experiment.py`, `wp6_kdp_comparison.py`, datasets, notebooks, result JSONs) are on Ali's
 computer / Colab / Drive, not here. Before stating what is done, planned or missing, read the
 current report in Drive, and never infer project status from this repository alone.
-- Most complete report seen: Drive `MAIN REPORT WP5 DUPLICATE.docx`, id
-  `1vrIwSVWqvgMTqVW6cXSV7lZEetIDtaZ1` (WP1 to WP6). Also `*GreenBERT Project Report clean version`,
-  id `1Z6gNWIrqClFcE5Z-uw098U7N6lfh6CoJy6Mev7PiJBU` (WP1 to WP4 plus TF-IDF). Ask Ali which one is
-  live before editing; `v3report.docx` is superseded. Drive reads cannot see his comments.
+- **Live report (confirmed by Ali, 2026-12-17): Drive `MAIN REPORT WP5 DUPLICATE.docx`, id
+  `1vrIwSVWqvgMTqVW6cXSV7lZEetIDtaZ1`** (WP1 to WP6). Download and read it before proposing any
+  report edit. `*GreenBERT Project Report clean version` (id
+  `1Z6gNWIrqClFcE5Z-uw098U7N6lfh6CoJy6Mev7PiJBU`, WP1 to WP4 plus TF-IDF) and `v3report.docx` are
+  not the live copy. Drive reads cannot see his comments, so ask for those separately.
 - Colab notebooks: Drive, titles starting `WP6_`.
 
 ## Check your work (run before saying something is done)
