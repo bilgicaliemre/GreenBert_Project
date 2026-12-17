@@ -7,3 +7,6 @@ __pycache__/
 
 # local build scratch
 paper/idap_build/
+
+# test cache
+.pytest_cache/
