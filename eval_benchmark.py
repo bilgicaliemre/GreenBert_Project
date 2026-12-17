@@ -2,8 +2,12 @@
 """
 eval_benchmark.py  --  WP4 claim-detection scores from the human benchmark.
 
-Reads the three human-labelled files and prints precision, recall and F1 for
-Rule Engine v4 on the Unilever report, with 95% intervals.
+Reads the three human-labelled files and prints the figures of the project
+report's WP4 (Activities 4.1 to 4.3, Tables 4 to 6) for Rule Engine v4 on the
+Unilever report, computed the way the report computes them.
+
+The Keurig Dr Pepper benchmark (Activity 4.5) is not covered: its label files
+are not in this repository yet.
 
 Design (design_decisions.md #24, NOTE 16): the benchmark is STRATIFIED, so the
 three samples are combined by population weighting, never pooled.
@@ -21,7 +25,6 @@ from __future__ import annotations
 import csv
 import math
 import os
-import random
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "Data")
@@ -68,23 +71,21 @@ def scores(rate_a: float, rate_b: float, miss_rate: float) -> dict[str, float]:
             "precision": precision, "recall": recall, "f1": f1}
 
 
-def bootstrap(labels: dict[str, list[bool]], draws: int = 10000, seed: int = 2026) -> dict[str, tuple[float, float]]:
-    """95% percentile intervals: resample each stratum with replacement."""
-    rng = random.Random(seed)
-    results: dict[str, list[float]] = {"precision": [], "recall": [], "f1": []}
-    for _ in range(draws):
-        rates = {}
-        for name, values in labels.items():
-            sample = rng.choices(values, k=len(values))
-            rates[name] = sum(sample) / len(sample)
-        s = scores(rates["A"], rates["B"], rates["rejected"])
-        for key in results:
-            results[key].append(s[key])
-    out = {}
-    for key, values in results.items():
-        values.sort()
-        out[key] = (values[int(0.025 * draws)], values[int(0.975 * draws) - 1])
-    return out
+def intervals(labels: dict[str, list[bool]]) -> dict[str, tuple[float, float]]:
+    """The report's 95% Wilson intervals (sampling error only).
+
+    precision: on the pooled labelled extracted sentences (strata A and B).
+    miss_rate: on the labelled rejected sentences.
+    recall:    the range obtained by scaling both of those bounds to the document.
+    """
+    extracted = labels["A"] + labels["B"]
+    p_lo, p_hi = wilson(sum(extracted), len(extracted))
+    m_lo, m_hi = wilson(sum(labels["rejected"]), len(labels["rejected"]))
+    n_ext = STRATA["A"][1] + STRATA["B"][1]
+    n_rej = STRATA["rejected"][1]
+    recall_lo = n_ext * p_lo / (n_ext * p_lo + n_rej * m_hi)
+    recall_hi = n_ext * p_hi / (n_ext * p_hi + n_rej * m_lo)
+    return {"precision": (p_lo, p_hi), "miss_rate": (m_lo, m_hi), "recall": (recall_lo, recall_hi)}
 
 
 def evaluate() -> dict:
@@ -95,24 +96,29 @@ def evaluate() -> dict:
         "labels": labels,
         "rates": rates,
         "point": scores(rates["A"], rates["B"], rates["rejected"]),
-        "intervals": bootstrap(labels),
+        "intervals": intervals(labels),
     }
 
 
 def main() -> int:
     r = evaluate()
+    labels, p, iv = r["labels"], r["point"], r["intervals"]
     print("Human benchmark, Unilever sustainability statement, Rule Engine v4\n")
-    print(f"{'stratum':<10}{'labelled':>9}{'real claims':>13}{'rate':>8}   95% interval (Wilson)")
-    for name, values in r["labels"].items():
+    print(f"{'stratum':<10}{'population':>11}{'labelled':>10}{'claims':>8}{'not':>6}")
+    for name, values in labels.items():
         k, n = sum(values), len(values)
-        lo, hi = wilson(k, n)
-        print(f"{name:<10}{n:>9}{k:>13}{k / n:>8.1%}   {lo:.1%} to {hi:.1%}")
-    p = r["point"]
-    print(f"\nWeighted counts:  TP {p['TP']:.1f}   FP {p['FP']:.1f}   FN {p['FN']:.1f}   TN {p['TN']:.1f}\n")
-    for key in ("precision", "recall", "f1"):
-        lo, hi = r["intervals"][key]
-        print(f"{key:<10}{p[key]:>7.1%}   95% interval {lo:.1%} to {hi:.1%}")
-    print("\nIntervals: stratified bootstrap, 10,000 draws, seed 2026.")
+        print(f"{name:<10}{STRATA[name][1]:>11,}{n:>10}{k:>8}{n - k:>6}")
+    print(f"\nScaled to the document:  TP {p['TP']:.1f}   FP {p['FP']:.1f}   FN {p['FN']:.1f}   TN {p['TN']:.1f}")
+    print(f"precision {p['precision']:.1%}   recall {p['recall']:.1%}   F1 {p['f1']:.3f}")
+    extracted = labels["A"] + labels["B"]
+    k, n = sum(extracted), len(extracted)
+    miss = sum(labels["rejected"]) / len(labels["rejected"])
+    print("\n95% Wilson score intervals (sampling error only):")
+    print(f"  precision on the {n} labelled extracted sentences: {k / n:.1%} "
+          f"({iv['precision'][0]:.1%} to {iv['precision'][1]:.1%})")
+    print(f"  miss rate in the rejected stratum: {miss:.1%} "
+          f"({iv['miss_rate'][0]:.1%} to {iv['miss_rate'][1]:.1%})")
+    print(f"  scaled recall: {iv['recall'][0]:.1%} to {iv['recall'][1]:.1%}")
     return 0
 
 

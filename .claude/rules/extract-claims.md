@@ -11,8 +11,8 @@ paths:
 
 The engine is frozen at v4 (design_decisions.md #24, NOTE 15). The human benchmark was sampled from
 its output, so a change to that output invalidates the benchmark. `tests/test_engine_frozen.py`
-enforces this and a hook runs it after every edit to the file. New detection ideas go to the BERT
-stage (WP5), not into new rules.
+enforces this and a hook runs it after every edit to the file. New detection ideas go to the
+learning-based stages (WP5 TF-IDF, WP6 BERT), not into new rules.
 
 ## Conventions (decided with Ali; not open for re-discussion)
 - Engine is at **v4 final** (v4.3: + header stripping, NOTE 13). Gate = ESG TOPIC word (E ∪ S ∪ G vocab, widened in v4.1) + (ACTION verb incl. first-person/past forms OR hard quantity incl. count units). Noisy bare stems were pruned by audit yield (NOTE 12); do not re-add "purchas"/"process"/"support"/"compl" as bare stems.
