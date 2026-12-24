@@ -1,0 +1,111 @@
+diff -ru a/SKILL.md b/SKILL.md
+--- a/SKILL.md	2026-12-24 08:01:42.508965234 +0000
++++ b/SKILL.md	2026-12-24 08:01:42.511166830 +0000
+@@ -58,7 +58,8 @@
+ material (facts, scenes, data, quotes) is available. If the material is thin, ask for it before drafting.
+ 
+ **2. Draft from the material, not from the topic.** Start with the first real claim, scene or result.
+-Pick a position and hold it. Use plain verbs (is, has, used, tried). Name things precisely and keep using
++Pick a position and hold it. Use plain verbs (is, has, used, tried) and the small ordinary words people use
++("there is", "usually", "probably", "very") where they are true. Name things precisely and keep using
+ the same name.
+ 
+ For personal essays and other narratives, draft in two passes, because auditing while drafting produces
+diff -ru a/references/personal-essay.md b/references/personal-essay.md
+--- a/references/personal-essay.md	2026-12-24 08:01:42.509077897 +0000
++++ b/references/personal-essay.md	2026-12-24 08:01:42.511247630 +0000
+@@ -271,6 +271,10 @@
+ - Comment once: let scenes, quotes and contrasts stand on their own, with no sentence after them explaining
+   what they meant ("That was when I understood...", "It was my own word for..."). Keep reflection for the end,
+   plus at most one line in the middle.
++- Name feelings the way the student does ("I was scared", "I was angry at her"), and leave a choice the student is
++  not proud of as it was: no excuse, no line that redeems it.
++- Use the real names in the notes (the book, the song, the street) instead of a general word.
++- Let paragraph lengths differ a lot: a short one where little happens, a long one for the main scene.
+ - Reach once or twice where the notes carry strong feeling: a dramatic or vivid sentence, a simile, a bigger
+   word the student would use. The rest stays plain.
+ - No signposts ("The climb I keep thinking about", "The strange part was", "What I didn't expect", "Looking
+diff -ru a/references/tells.md b/references/tells.md
+--- a/references/tells.md	2026-12-24 08:01:42.509125417 +0000
++++ b/references/tells.md	2026-12-24 08:01:42.511286074 +0000
+@@ -27,7 +27,8 @@
+ 
+ **C2 Categories instead of instances (strong).** "Many students face various challenges." Fix: the actual
+ instance the writer has: "Three of us shared one graphing calculator for AP Physics." If the writer has not
+-supplied an instance, ask; never invent one.
++supplied an instance, ask; never invent one. The same goes for books, songs, brands and places: "a novel we read
++in class" is vaguer than the title the writer gave you.
+ 
+ **C3 No stakes, no surprise.** Everything resolves, nothing was at risk, nobody was wrong, no joke. Fix: say
+ what could have gone wrong, what the writer believed that turned out false, the detail that does not fit.
+@@ -45,6 +46,9 @@
+ **C7 Low density.** Defining the obvious, background the reader has, two sentences doing one job. Fix: each
+ sentence must add a fact, a reason or a step the reader lacks.
+ 
++**C8 Vague connection.** "She was associated with the science program", "is closely connected to", "ventured into
++politics as a candidate". Fix: say the relation: "She taught chemistry", "He ran for mayor".
++
+ ## 2. Staging and structure
+ 
+ **S1 Corrective framing (strong).** "It's not X, it's Y", "not just X but Y", "X rather than Y", "less a X
+@@ -59,7 +63,8 @@
+ 
+ **S3 Run-ups and signposts.** "Here's the thing", "Let's break this down", "In this essay I will explore",
+ "The answer? Simple." Fix: start with the claim. (Signposting in research papers is a convention; see
+-`research.md`.)
++`research.md`.) The same goes for a thesis plus a route map before the first section ("In this post we'll cover
++why it happens, three fixes and how to measure them"): begin with the first thing the reader needs.
+ 
+ **S4 "-ing" tails (strong).** A clause tacked on to interpret the fact: "Emissions fell 4%, highlighting the
+ company's commitment to sustainability." Fix: cut the tail: "Emissions fell 4%." If the source gives something
+@@ -97,6 +102,10 @@
+ game. Actually, that stopped being true two weeks ago."). Fine once if it is the writer's real
+ habit of speech; a structural device if it repeats. Fix: state the true version directly.
+ 
++**S13 Old way against new way.** Setting the subject up against a slower past nobody brought up ("Paper checklists
++were built for a slower era"). Fix: say what the thing does; keep the comparison only when the change over time is
++the subject, with its dates.
++
+ ## 3. Inflation and tone
+ 
+ **T1 Significance inflation.** "marked a pivotal moment", "a testament to", "reflects a broader shift",
+@@ -180,12 +189,18 @@
+ place. Readers find it vivid but flat: "so what?". Fix: build on one spine with a turn, use the writer's own
+ reflections (see `personal-essay.md` sections 3 and 5), and include the highest-stakes true material.
+ 
++**PE12 Feelings acted out by the body or the weather.** "My chest tightened", "a knot formed in my stomach", rain on
++the bad day. Common in AI fiction and in drafts from other tools. Fix: name the feeling in the writer's own word: "I
++was scared." Keep a physical detail only when the notes give it.
++
+ ## 5. Rhythm and punctuation
+ 
+ **R1 Uniform sentence length (strong in aggregate).** Six sentences of 18 to 22 words. Fix: vary length where
+ the meaning changes pace: short for the key point, longer for a qualified explanation. Never chop at random.
+ 
+-**R2 Uniform paragraphs.** Every paragraph four sentences. Fix: let length follow content.
++**R2 Uniform paragraphs.** Every paragraph four sentences or about 90 words. Real essays put a two-sentence paragraph
++next to a long one. Fix: let length follow content: merge two that make one point, and give a small point a small
++paragraph (not a one-line punchline).
+ 
+ **R3 Repeated openers.** "This approach… This approach… This approach…", or many sentences opening with a
+ generic "A [noun]…" that read like maxims ("A fee that… A fine that… A toll that…"). Fix: merge or
+@@ -240,6 +255,12 @@
+   rewrites create, and it showed up in our own tests of this skill.
+ - Removing every reflection along with the stated lessons, so a personal essay becomes a list of facts.
+ - Stripping every hedge, or adding hedges to sound humble.
++- Tightening ordinary words out of sentences. People write "there is a", "very", "usually", "probably", "seems", "a
++  lot of", "because of", "the fact that", a plain passive, and flat claims such as "the first" or "the only one" when
++  true. Models avoid them, AI copyedits remove them, and this skill's own drafts had about half as many softening
++  words as real student essays. In Edit mode they are never errors.
++- Never asking the reader anything. One real question, or "you", is normal in a letter, a blog post or an opinion
++  piece (not the staged kind in S3).
+ - Meaning drift: rewriting so freely that claims change.
+ - Inventing specifics to cure vagueness. Never.
+ - Erasing the writer's voice by polishing everything to the same smooth surface.
+@@ -274,4 +295,6 @@
+ Karpinska and Iyyer, ACL 2025 (expert detectors); Chakrabarty, Laban and Wu, CHI 2025 (professional edits of
+ AI text); Lee, Alvero, Joachims and Kizilcec 2025 (30,000 admissions essays vs LLM essays); Graphite "AI
+ Tells" studies, Sep and Oct 2026; Peng et al. 2026 (corrective framing); Liang et al. 2023 (detector bias);
++Russell et al. 2026, StoryScope (61,608 human and AI stories on 10,272 prompts, compared by structure); SlopShape 2026 (the
++same method on 2,250 pre-ChatGPT company blog posts); Ju et al. 2025 (sentence structure varies less in model text);
+ Creanga and Dinu 2026 (humanizer side effects); blader/humanizer issue #229 (over-correction measurements).

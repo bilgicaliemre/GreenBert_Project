@@ -283,3 +283,23 @@ to hide AI use from people entitled to check.
 
 The lesson for a student: a "humanizer" will not make your essay more yours. If you want your own voice back, start from
 your own draft and ask only for errors to be fixed.
+
+## Case 7. What real writers do that the skill does not (2026-12-24)
+
+Request: seven fresh tasks for fictional people (three personal statements, a letter, an argument, two science
+explainers), after reading Wikipedia's "Signs of AI writing", its cited papers, StoryScope and SlopShape.
+
+| | plain Claude | the skill (v14.3) | real writing from before ChatGPT |
+|---|---|---|---|
+| Texts that ask a question (essays; arguments) | 0 of 6; 0 of 5 | 0 of 6; 0 of 5 | 7 of 13; 256 of 670 |
+| "-ing" clauses per 1,000 words (essays; arguments) | 1.1; 2.3 | 1.1; 0.4 | 4.8; 2.0 |
+| Sentences of 35 words or more (essays; arguments) | 0%; 1% | 1%; 7% | 6%; 13% |
+| Judged probability of being human (one judge) | 5 | 10 | 95 |
+| Judged quality, 1 to 10 (same judge) | 6.7 | 7.9 | 5.3 |
+
+What a reader notices: the skill's texts are the best made and still read as made. Every part does a job, nobody in the
+arguments is a person the writer knows, and no sentence is there because the writer could not settle something. Asking the
+skill to add questions made it worse: one per essay, near the same place, and both judges called them staged.
+
+The lesson for a student: the best human signal in your essay is something you really have not worked out, or somebody you
+really know. A tool can clear the clutter around it, but it cannot supply it.

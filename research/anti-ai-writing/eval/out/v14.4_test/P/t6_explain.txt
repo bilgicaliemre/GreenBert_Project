@@ -1,0 +1,15 @@
+You open a map on your phone, and a blue dot appears right where you're standing. It feels as if a satellite must be spotting you from above. In fact, the satellites have no idea you exist. They only broadcast, and your phone does the rest by listening.
+
+Here's how it works. A fleet of GPS satellites orbits about 20,000 kilometers above Earth, arranged so that at least four are above the horizon from almost anywhere at any time. Each one constantly sends out a radio signal that says, in effect, "This is who I am, this is where I am, and this is the exact time I sent this message."
+
+Radio signals travel at the speed of light, so they reach you in less than a tenth of a second. That tiny delay is the key. If your phone knows when a signal left and when it arrived, it can multiply the travel time by the speed of light to get the distance to that satellite.
+
+One distance isn't enough to pin you down. If you know you're a certain distance from one satellite, you could be anywhere on a giant imaginary sphere with that satellite at its center. Add a second satellite and you get a second sphere. The two overlap in a circle, so you must be somewhere on that circle. A third sphere cuts the circle at just two points, and usually only one is anywhere near Earth's surface. This is called trilateration.
+
+So why do we need four satellites? The problem is time. Light covers about 300 meters in a millionth of a second, so even a tiny clock error would put you in the wrong neighborhood. The satellites carry extremely precise atomic clocks, but your phone has an ordinary, cheap one. The signal from a fourth satellite gives the phone enough information to solve for its own clock error along with its three position coordinates. That's four unknowns and four measurements, a system of equations much like the ones in algebra class.
+
+There's also a twist that would have delighted Einstein. According to relativity, clocks tick at different rates depending on their speed and the strength of gravity around them. The satellites' speed makes their clocks run slightly slow compared with ours, while the weaker gravity at their altitude makes them run slightly fast. The gravity effect is larger, so overall the satellite clocks gain about 38 microseconds per day. If engineers didn't correct for this, position errors would build up by kilometers every day.
+
+GPS isn't perfect. The atmosphere slows the signals a little, and tall buildings can block them or bounce them around, which is why your dot sometimes jumps across the street downtown. To help, phones often combine GPS with other countries' satellite systems, nearby Wi-Fi networks, and cell towers.
+
+So behind that blue dot are a handful of faint radio signals, some very good clocks, a bit of relativity, and a system of equations solved in your pocket.

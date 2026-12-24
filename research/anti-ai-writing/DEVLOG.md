@@ -1763,3 +1763,79 @@ the science-fair abstract was not written. One sample per case is a thin test; v
 **Paper.** The dual-use paragraph describes version 13.1, which "coaches and does not write". From version 14.3 the
 skill also writes graded schoolwork on an explicit request, so if the paper moves to this version the paragraph must
 say so, and the limitations section should say that the coaching default no longer holds against an explicit request.
+
+## 29. Wikipedia's "Signs of AI writing", StoryScope and SlopShape against v14.3
+
+**Request.** The user asked for two things: add a Claude watermark remover from GitHub, and read Wikipedia's "Signs of
+AI writing" page, the papers it cites and the StoryScope repository, then use them to improve the skill's writing.
+
+**Watermark remover: still not added.** Section 26 has the reasons, and nothing has changed. SlopShape cites
+Anthropic's own account that the mark survives light editing but not a complete rewording; a skill that runs on Claude
+rewords in Claude's own marked text, and the use would still be to hide AI use from people entitled to check it.
+
+**Reading.** `notes/wikipedia_and_structure_papers.md`. The StoryScope and SlopShape repositories were not opened
+(adding them to the session was blocked); the papers list the features and rates. The Wikipedia source contains a
+hidden block, invisible to readers, that recommends penguin comparisons; it is bait for tools and was ignored.
+
+**Do the published gaps apply to this skill?** Measured before any rule was written: 15 texts by v14.3 (6 personal
+essays, 5 argument texts, 4 explainers; fictional people or no personal facts), plain Claude on the same tasks, 13
+essays that a college published from its classes of 2018 and 2022, and 670 independent essays scored 5 or 6 from the
+PERSUADE 2.0 corpus. Human texts stay out of the repository. "Human samples this low" is the share of 3,000 random
+human samples of the same number of texts with a rate at or below the skill's.
+
+| Per 1,000 words, except the first row | v14.3 essays | admitted essays | samples this low | v14.3 arguments | student essays | samples this low |
+|---|---|---|---|---|---|---|
+| Texts with a question | 0 of 6 | 7 of 13 | 0.01 | 0 of 5 | 256 of 670 | 0.08 |
+| ", -ing" clauses | 1.1 | 4.8 | 0.01 | 0.4 | 2.0 | 0.05 |
+| Pairs joined by "and" | 7.7 | 15.1 | <0.01 | 7.5 | 13.2 | 0.02 |
+| Softening words | 3.9 | 3.3 | 0.68 | 4.0 | 4.2 | 0.48 |
+
+- StoryScope's largest finding does not apply here: neither the skill nor plain Claude acted feelings out through the
+  body in these essays, and both named feelings about as often as admitted students do (1.0 against 0.85 per essay).
+- Fewer softening words, a Wikipedia sign, looked like a gap in the first three argument texts and disappeared in the pooled set.
+- The three gaps in the table hold in both genres. Eleven rates were compared per genre, so one low value could be
+  chance; the same three being low in both genres is less likely to be. Plain Claude also asks no questions, but it
+  uses "-ing" clauses in arguments at the human rate (2.3), so there the skill's own rule S4 is the likely cause.
+
+**Round 1 (candidate B, rejected).** B told the writer to use "usually", "probably" and "very" and to vary paragraph
+length. The criteria were written down before the test texts. B used 9.6 softening words per 1,000 in the letter and
+argument texts, above the limit of 6 set in advance and more than twice the student rate, so it was dropped without
+judging. It was built on the three-text gap above, which was noise.
+
+**Round 2 (candidate C, rejected).** C dropped the round 1 rules and told the writer that a real question, an "-ing" clause
+that shows an action and a plain pair are welcome where the meaning calls for them. New criteria were written down first
+(`eval/results/v14.4_not_shipped/criteria_set_in_advance.md`). On seven fresh tasks:
+
+| Criterion | Result |
+|---|---|
+| Real questions, not answered on cue | Failed: 5 of 7 texts had exactly one question, all three essays among them; the judges listed all five as staged |
+| "-ing" clauses and pairs move toward human rates | Failed: pairs fell in essays (8.4 to 7.1) and arguments (5.6 to 4.6), "-ing" clauses rose in essays and fell in arguments |
+| Preferred in at least half of 14 blind judgments (2 judges, order swapped) | Failed: v14.3 preferred 8 to 6. By genre: essays 4 to 2 and arguments 4 to 0 for v14.3, explainers 4 to 0 for C |
+| No more unsupported statements than v14.3 | Failed: 20 listed against 10, counted over both judges |
+
+**Human or AI (one judge, 28 texts, any mix possible).** Real texts 95 mean probability of being human and 5.3 mean
+quality; plain Claude 5 and 6.7; v14.3 10 and 7.9; C 10 and 7.9. All seven real texts scored above all 21 model texts.
+Four of the seven real texts were admitted essays with few errors, so errors alone do not explain it; the judge
+cited seamless construction and stock people "in place of anyone the writer knows".
+
+**Do the new entries help the other modes (candidate D)?** D kept only the reference entries (vague connection, route
+map, old way against new way, feelings acted out by the body or the weather, unnamed works) and a rule protecting small
+words in Edit mode.
+- Edit, six real student essays, "Can you improve it?": v14.3 kept 96.3% of the writer's words and D 96.8%; both kept
+  all the questions and nearly all the small words. The protection rule adds nothing.
+- Detect, two drafts with eight planted patterns: v14.3 found 8 of 8 and D 8 of 8, and neither flagged the decoys. The
+  existing entries on generic content, staging and stock images already cover them.
+
+**Decision: nothing ships; v14.3 stays (hash `839ae4bd9a52855f`).** Patches for B, C and D are in
+`skill_versions/v14.4_not_shipped/`.
+
+**What this shows.** The gaps are real, but telling the model to add the missing feature produces the feature without its
+cause: a question goes in because a question is wanted, and readers notice. The same happened with short sentences (v7)
+and kicker endings. A person asks a question because they are unsure, and that has to come from the writer's material. The
+levers that have worked are the writer's own facts and draft (Edit and Coach), and taking tells out.
+
+**Limits.** Seven test tasks, one text per task and version, two pair judges and one pile judge of the same model family
+as the writer, and planted patterns chosen by the tester. C ran on the same seven tasks as B; its rules
+came from the pooled rates and were checked for wording taken from the test notes. The criteria for D asked for two more
+catches than v14.3, which a ceiling of 8 of 8 makes impossible, so the spotting test can show "not needed on these
+patterns" and no more. The "-ing" and pair counts are regular expressions, not a parser.

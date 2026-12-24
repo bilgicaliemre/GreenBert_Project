@@ -1,0 +1,96 @@
+diff -ru a/references/personal-essay.md b/references/personal-essay.md
+--- a/references/personal-essay.md	2026-12-24 08:01:42.524871825 +0000
++++ b/references/personal-essay.md	2026-12-24 08:01:42.526769613 +0000
+@@ -271,6 +271,9 @@
+ - Comment once: let scenes, quotes and contrasts stand on their own, with no sentence after them explaining
+   what they meant ("That was when I understood...", "It was my own word for..."). Keep reflection for the end,
+   plus at most one line in the middle.
++- Let the sentences take ordinary shapes: a question the student really asks (in the notes, or one the story raises
++  and does not settle), a clause that shows what someone is doing ("He sat on the porch, shelling peas"),
++  a plain pair ("tired and annoyed"). None of these is a tell; do not force one either.
+ - Reach once or twice where the notes carry strong feeling: a dramatic or vivid sentence, a simile, a bigger
+   word the student would use. The rest stays plain.
+ - No signposts ("The climb I keep thinking about", "The strange part was", "What I didn't expect", "Looking
+diff -ru a/references/tells.md b/references/tells.md
+--- a/references/tells.md	2026-12-24 08:01:42.524924226 +0000
++++ b/references/tells.md	2026-12-24 08:01:42.526820885 +0000
+@@ -27,7 +27,8 @@
+ 
+ **C2 Categories instead of instances (strong).** "Many students face various challenges." Fix: the actual
+ instance the writer has: "Three of us shared one graphing calculator for AP Physics." If the writer has not
+-supplied an instance, ask; never invent one.
++supplied an instance, ask; never invent one. The same goes for books, songs and places: use the title the writer
++gave you, not "a novel we read in class".
+ 
+ **C3 No stakes, no surprise.** Everything resolves, nothing was at risk, nobody was wrong, no joke. Fix: say
+ what could have gone wrong, what the writer believed that turned out false, the detail that does not fit.
+@@ -45,6 +46,9 @@
+ **C7 Low density.** Defining the obvious, background the reader has, two sentences doing one job. Fix: each
+ sentence must add a fact, a reason or a step the reader lacks.
+ 
++**C8 Vague connection.** "She was associated with the science program", "ventured into politics as a candidate". Fix:
++say the relation: "She taught chemistry", "He ran for mayor".
++
+ ## 2. Staging and structure
+ 
+ **S1 Corrective framing (strong).** "It's not X, it's Y", "not just X but Y", "X rather than Y", "less a X
+@@ -59,12 +63,14 @@
+ 
+ **S3 Run-ups and signposts.** "Here's the thing", "Let's break this down", "In this essay I will explore",
+ "The answer? Simple." Fix: start with the claim. (Signposting in research papers is a convention; see
+-`research.md`.)
++`research.md`.) The same goes for a thesis plus a route map before the first section ("In this post we'll cover why
++it happens, three fixes and how to measure them"): begin with the first thing the reader needs.
+ 
+ **S4 "-ing" tails (strong).** A clause tacked on to interpret the fact: "Emissions fell 4%, highlighting the
+ company's commitment to sustainability." Fix: cut the tail: "Emissions fell 4%." If the source gives something
+ to measure the fact against (a target, last year's figure), state that; if it does not, leave the fact alone or
+-ask: `[ask: against what target?]`.
++ask: `[ask: against what target?]`. Only clauses that interpret are the tell. One that shows an action ("She waited
++by the gate, holding the leash") is ordinary; keep it.
+ 
+ **S5 Arguing with no one.** "Some might argue…", "To be clear, this isn't to say…", "Don't get me wrong". Fix:
+ keep an objection only if a real person or source raised it (name them), or if it is the strongest objection a
+@@ -97,6 +103,9 @@
+ game. Actually, that stopped being true two weeks ago."). Fine once if it is the writer's real
+ habit of speech; a structural device if it repeats. Fix: state the true version directly.
+ 
++**S13 Old way against new way.** Setting the subject against a slower past nobody brought up ("Paper checklists were
++built for a slower era"). Fix: say what the thing does; compare over time only when that is the subject, with dates.
++
+ ## 3. Inflation and tone
+ 
+ **T1 Significance inflation.** "marked a pivotal moment", "a testament to", "reflects a broader shift",
+@@ -180,6 +189,10 @@
+ place. Readers find it vivid but flat: "so what?". Fix: build on one spine with a turn, use the writer's own
+ reflections (see `personal-essay.md` sections 3 and 5), and include the highest-stakes true material.
+ 
++**PE12 Feelings acted out by the body or the weather.** "My chest tightened", "a knot formed in my stomach", rain on
++the bad day. Common in AI fiction and in drafts from other tools. Fix: name the feeling in the writer's own word: "I
++was scared." Keep a physical detail only when the notes give it.
++
+ ## 5. Rhythm and punctuation
+ 
+ **R1 Uniform sentence length (strong in aggregate).** Six sentences of 18 to 22 words. Fix: vary length where
+@@ -240,6 +253,14 @@
+   rewrites create, and it showed up in our own tests of this skill.
+ - Removing every reflection along with the stated lessons, so a personal essay becomes a list of facts.
+ - Stripping every hedge, or adding hedges to sound humble.
++- Avoiding ordinary sentence shapes because a tell looks like them. Three that real essays use and this skill's
++  drafts lacked: a real question (more than half of the admitted essays we measured ask one and over a third of
++  strong student essays; our drafts asked none), an "-ing" clause that shows an action (S4), and a plain pair joined
++  by "and" ("tired and annoyed"; the triad rule is not about pairs). Use one where the meaning calls for it. A
++  question is real when the writer wonders about it or wants the reader to think it over, not when the next sentence
++  answers it on cue (S3).
++- Tightening small words out of the user's own sentences ("there is a", "very", "in order to", "the fact that", a
++  plain passive). People use them, model copyedits remove them, and in Edit mode they are never errors.
+ - Meaning drift: rewriting so freely that claims change.
+ - Inventing specifics to cure vagueness. Never.
+ - Erasing the writer's voice by polishing everything to the same smooth surface.
+@@ -274,4 +295,6 @@
+ Karpinska and Iyyer, ACL 2025 (expert detectors); Chakrabarty, Laban and Wu, CHI 2025 (professional edits of
+ AI text); Lee, Alvero, Joachims and Kizilcec 2025 (30,000 admissions essays vs LLM essays); Graphite "AI
+ Tells" studies, Sep and Oct 2026; Peng et al. 2026 (corrective framing); Liang et al. 2023 (detector bias);
++Russell et al. 2026, StoryScope (61,608 human and AI stories on 10,272 prompts, compared by structure); SlopShape 2026
++(the same method on 2,250 pre-ChatGPT company blog posts and their AI versions);
+ Creanga and Dinu 2026 (humanizer side effects); blader/humanizer issue #229 (over-correction measurements).
