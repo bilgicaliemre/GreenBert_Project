@@ -320,3 +320,9 @@ What a reader notices: plain Claude and v14.3 explain. "If you have never repeat
 
 The lesson for a student: the sentence you type to a friend about what happened is often the one to keep. Give the tool one whole story, not five
 short answers, and it has enough to work with.
+
+**Later the same day: versions 3 and 3.1** (DEVLOG section 31). With a follow-up question and a rule that the text must do its whole job, the
+interview version reaches the length asked for. Outside example essays it sounds more human than v14.3 (65 to 23) at the same quality (46 to 42).
+Example essays split: 24 to 0 on sounding human, 4 to 20 on quality. The difference a reader notices is the story. v14.3: "Mr. Hale ate half his lunch every
+time" and a nurse who turns the plate. Version 3.1, from what the student really said: "Julieta got annoyed with me, because there was a queue and I
+was the only person giving change." The second one is what a student writes, and it still needs the student to say why it mattered.

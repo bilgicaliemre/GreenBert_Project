@@ -1901,3 +1901,54 @@ flagged; the table uses the unaltered texts.
 **Limits.** The people answering are simulated by the same model family, so their chat answers are model text too. That caps how human any version can look.
 The judges are the same family as the writer. Shorter texts give a judge less to catch, so part of the 24 to 4 may be length. The pile's
 real texts are essays only; there are no real pre-ChatGPT scripts or posts in it.
+
+## 31. The interview at full length: versions 3 and 3.1
+
+**Request.** After section 30 the user asked for a version that keeps the human sound and reaches the length asked for.
+The round 2 criteria had ruled out a third round; it ran because the user saw both results and asked for it, with new pass marks written first.
+
+**Version 3** adds one follow-up when the answers will not fill the length, a list of what each kind of text must contain to do its job, complete
+texts for "write me an example" (an invented student if the answers are too thin), and no brackets in the text. "Better" now had to hold level with
+v14.3 (28 of 56), since the user had said that sounding human is the goal. Four pair judges, two of them on a different model.
+
+**Version 3.1** came from a release gate. Version 3 met its five marks, but when it wrote from notes without an interview it added
+motives and lessons (5 unsupported statements against 2), and a rule review found 14 conflicts between files, 12 of them able to cause wrong behaviour. 3.1
+keeps anything the user did not state out of the text and asks for it afterwards, removes the conflicts, never writes a sample customer review, and leaves
+stray doubts out of texts that have to win something (all four judges had said that version 3 undersells people). It was tested on the requests of round 2
+again, so that is a check that nothing broke and no fresh evidence.
+
+| | Version 3 (14 new requests) | Version 3.1 (round 2 requests) |
+|---|---|---|
+| More human than v14.3 (needed 36 of 56) | **45 to 11** | **44 to 12** |
+| Better than v14.3 (needed 28 of 56) | 28 to 28 | **22 to 34, failed** |
+| Texts at 80% or more of the length (needed 11 of 14) | 14 (v14.3: 12) | 11 (v14.3: 12) |
+| Unsupported statements outside labelled samples | 0 to 0 | 0 to 4 |
+| Lines called staged | 43 to 99 | 54 to 77 |
+| Asked first; control requests right | 14 of 14; 12 of 12 | 14 of 14; 12 of 12 |
+| Drafts from notes: unsupported statements | 5 to 2, **failed** | 0 to 0 (two checkers) |
+| Ten behaviour requests | not run | 10 of 10 |
+| Pile, mean probability of being human (real 95 to 96) | 19 (v14.3: 15) | 22 (v14.3: 18) |
+
+**Decision: 3.1 is not released by default.** 22 is below the 24 to 27 band that was set aside for the user's choice, so v14.3 stays unless the user decides
+otherwise after seeing where the loss is.
+
+**Where the loss is.** Both tests together, split after the fact:
+
+| | More human | Better |
+|---|---|---|
+| "Write me an example essay" (6 requests, 24 judgments) | 24 to 0 | 4 to 20 |
+| Everything else (22 requests, 88 judgments) | 65 to 23 | 46 to 42 |
+
+For posts, letters, scripts, speeches and reviews the new version sounds more human at the same quality. For example essays it is a trade. v14.3
+invents a student with a strong story (a nurse who turns a plate around, a hike that loses two people). The new version uses what the person
+really did, which was ordinary: a gas canister that ran out, a queue, "it was also a bit boring". Judges found that less useful to a committee
+and never doubted which one a student wrote. The one time the new version had to invent a student (s35), it won all eight judgments.
+
+**Other things noticed.** Ending a TikTok script on a question to the viewers was called stock by two judges, and that script (s11) is the only one where 3.1 lost all
+four "more human" judgments. The recount agent found that one fact checker returned an empty list for a letter that was invented from start to finish, so a
+zero from a single checker is weak evidence; the gate used two.
+
+**Detectors** (Desklib, Fakespot, SuperAnnotate; mean, and texts at 50 or more of 14): round 3 v14.3 17 (2), 12 (1), 14 (0); version 3 7 (0), 5 (0), 3 (0).
+Version 3.1: 9 (0), 8 (0), 3 (0). Section 30 explains why these numbers say little.
+
+**Limits.** As in section 30: simulated people, judges from the same model family, no human reader yet. A blind page with five pairs went to the user.

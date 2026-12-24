@@ -1,0 +1,7 @@
+During my first internship I sent the accountant a payment sheet with last month's column in it. He saw it before anything was paid, and he said, "You check, then you check again."
+
+I've now finished the internship, 12 weeks in the accounts office of a dairy. The dairy pays farmers for the milk they deliver, and I checked the delivery records in Excel against the payment list. Some farmers were there twice, and I made a separate sheet of them.
+
+I also know how to use pivot tables now, which I didn't on my first day. I learned them from YouTube in the evenings.
+
+I don't know yet what I'm looking for next. If you started out in an accounts office too, I'd like to hear what you did after it.

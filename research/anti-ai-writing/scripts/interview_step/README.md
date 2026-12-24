@@ -6,3 +6,6 @@
 
 Paths point to the session that ran them. Requests and fact sheets (fictional people): `eval/briefs_interview/`. Texts and chats:
 `eval/out/interview_step/` (A v14.3, N candidate, P plain). Scores: `eval/results/interview_step/`. The real texts are not stored here.
+
+Rounds 3 and 4 (DEVLOG section 31): `generate_round3.js`, `pack3.py`, `packfacts3.py`, `judge3.js` (four pair judges, two on another model);
+`release_gate.js` (drafts from notes, edits, triggering, rule review, recount); `generate_round4.js` (version 3.1 with the gate built in), `pack4.py`, `packfacts4.py`.

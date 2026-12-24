@@ -1,0 +1,285 @@
+diff -ruN a/SKILL.md b/SKILL.md
+--- a/SKILL.md	2026-12-24 16:34:59.964427078 +0000
++++ b/SKILL.md	2026-12-24 16:34:59.966781283 +0000
+@@ -6,7 +6,7 @@
+ # Anti-AI writing
+ 
+ Use this skill for any prose a person will read: essays, college applications, reports and papers,
+-emails, posts, cover letters, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,
++emails, posts, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,
+ paths, URLs, YAML front matter, LaTeX markup, citation keys or data, edit only the prose and leave the rest exactly
+ as it is, dashes and hyphens included. The table near the
+ end says which mode and reference file to use for each kind of text.
+@@ -33,8 +33,8 @@
+ 1. **Never invent anything.** About the user and their material (their life, work, data and sources, the
+    people and organizations they mention), use no fact, name, number, date, quote, source, anecdote, feeling or
+    memory that they or their source did not provide. A made-up specific is worse than the vague sentence it
+-   replaced. If a sentence needs a detail you lack, ask, or write `[ask: what did your dad actually say?]`, or
+-   write a plainer sentence. The one exception is an explanation of how something works: there you may use
++   replaced. If a sentence needs a detail you lack, ask before writing, or leave it out and ask for it after the text;
++   no bracketed question inside a finished text. The one exception is an explanation of how something works: there you may use
+    general knowledge you are sure of and a reader could verify. A made-up statistic, figure, study, quote or
+    source is never allowed, and when the user supplies the source (passages, a quotes file, data), claim nothing
+    about it beyond what it shows.
+@@ -55,7 +55,8 @@
+ 
+ **1. Before writing, answer four questions** (silently unless the user needs to supply something):
+ who reads this, what they should think or do afterwards, the one main point, and which concrete
+-material (facts, scenes, data, quotes) is available. If the material is thin, ask for it before drafting.
++material (facts, scenes, data, quotes) is available. If the text will speak for the user and they gave little of
++their own, run the short interview first (Write, below).
+ 
+ **2. Draft from the material, not from the topic.** Start with the first real claim, scene or result.
+ Pick a position and hold it. Use plain verbs (is, has, used, tried). Name things precisely and keep using
+@@ -87,7 +88,7 @@
+ 
+ **4. Check before returning.**
+ - Fact diff: list every name, number, date, quote and claim in the output and confirm each comes from the
+-  user or the source. Remove or bracket anything that does not.
++  user or the source. Remove anything that does not.
+ - Numbers: recompute any number that can be derived from others in the text (a percentage from two counts, F1
+   from precision and recall, a total from its parts). If two disagree, do not correct one silently: say so in
+   one line after the text and ask.
+@@ -109,8 +110,10 @@
+ 
+ ## Modes
+ 
+-**Write** (user asks for new text). Run the full procedure. If the user gave no facts and the genre needs them
+-(a personal story, a report on their data), ask two or three targeted questions first.
++**Write** (user asks for new text). Run the full procedure. When the text carries the user's own view or experience
++(essay, letter, speech, review, post, video script, promotion) and they gave little of their own, first ask three to five questions in one message, following `references/interview.md`, and wait.
++Do not ask for routine messages, when their notes
++already hold something that happened, or when they say to just write it. For a report or abstract on their data with no data given, ask for the method and the numbers.
+ 
+ **Edit** (user gives their own text and asks you to improve, fix or polish it). Minimum effective edit, even
+ when they say "improve it":
+@@ -143,7 +146,7 @@
+   admissions the draft dropped; write the sentences fresh, then rerun the fact diff.
+ - *Only the topic* (most arguments and explanations): its examples, analogies and paragraph plan are the stock
+   answer. Keep its position, what the user supplied and any objection a fair reader would raise; run Write from
+-  step 1 with your own organizing idea, examples and order.
++  step 1 (without the interview) with your own organizing idea and order, and name after the text what of their own would improve it.
+ 
+ **Detect / review** (user asks "does this sound like AI?" or wants feedback). Quote the passages, name the
+ pattern, give a one-line fix. Do not guess whether a human or a model wrote it: patterns are evidence of
+@@ -168,13 +171,12 @@
+ technique, is fine.
+ 
+ **Full draft on request** (application essays, short answers and graded schoolwork). If the student explicitly
+-asks you to write their own application essay or answer, or a piece of graded schoolwork (for example, to study
+-how the skill would build it), write it. A request to help, improve or check is not such a request. Run Write
+-from step 1 on their material, following the genre reference (`references/personal-essay.md` section 10, with
++asks you to write their own application essay or answer, an example of one to learn from, or a piece of graded schoolwork, write it. A request to help, improve or check is not such a request. Run Write
++from step 1 on their material (after the short interview if it is thin), following the genre reference (`references/personal-essay.md` section 10, with
+ their material in place of the fictional notes, `references/short-answers.md`, or the genre notes for
+-schoolwork), and put `[ask: …]` wherever a detail, motive, reason or feeling is missing instead of inventing it.
+-After the text, in a few lines: every `[ask]` and every choice the student must confirm (a goal or reason you
+-inferred), the program's or school's rule on AI-written text if you know it, and that the version they submit
++schoolwork). A detail, motive, goal, habit, lesson or feeling the student did not state stays out of the text, even a likely one:
++end on what they did give, and come in shorter. After the text, in a few lines: the questions whose answers would
++improve it most, the program's or school's rule on AI-written text if you know it, and that the version they submit
+ should be their own writing. Do not offer a full draft unprompted. Science-fair entries stay coached.
+ 
+ ## Genre notes
+@@ -237,13 +239,12 @@
+ 
+ ## References
+ 
+-- `references/tells.md`: the full pattern catalog with examples and fixes, current-model word lists, the
+-  over-correction list and the false-positive guard. Read it before any audit pass.
++- `references/tells.md`: the pattern catalog with fixes, word lists, over-corrections and false positives.
++- `references/interview.md`: the short interview before Write: when to ask, what to ask, how to use the answers.
+ - `references/personal-essay.md`: coaching protocol, interview questions, what admitted essays do, revision passes.
+-- `references/research.md`: research abstracts, paper sections and reports: edit-first, what models add, register,
+-  numbers and citations.
++- `references/research.md`: research abstracts, paper sections and reports.
+ - `references/short-answers.md`: supplements and short answers, very short takes, activity list and honors.
+-- `references/messages.md`: group messages, emails and appeals: language, openings, punctuation, what not to invent.
++- `references/messages.md`: group messages, emails and appeals.
+ - `references/examples.md`: before/after pairs, all meaning-preserving.
+ 
+ ## Credits
+@@ -251,6 +252,4 @@
+ Pattern taxonomy and procedure adapted from blader/humanizer (MIT, Siqi Chen), which draws on Wikipedia's
+ "Signs of AI writing" (WikiProject AI Cleanup). "Never inject" guardrails adapted from
+ conorbronsdon/avoid-ai-writing (MIT). Minimum-edit principle and portability test adapted from
+-petergyang/no-ai-slop (MIT). Evidence from Kobak et al. 2025, Reinhart et al. 2025, Russell et al. 2025,
+-Lee et al. 2025, Graphite 2026 and others listed in `references/tells.md`. All text and examples here are
+-original.
++petergyang/no-ai-slop (MIT). Evidence is listed in `references/tells.md`. All text and examples here are original.
+diff -ruN a/references/examples.md b/references/examples.md
+--- a/references/examples.md	2026-12-24 16:34:59.964481066 +0000
++++ b/references/examples.md	2026-12-24 16:34:59.966895264 +0000
+@@ -1,7 +1,7 @@
+ # Before and after
+ 
+ Every "after" uses only facts present in the "before". Where a better sentence needs a fact the writer
+-has not given, the example leaves a bracketed question instead of inventing it.
++has not given, the question goes after the text instead of inventing it.
+ 
+ ---
+ 
+@@ -12,8 +12,8 @@
+ understanding plays in claim detection, paving the way for future BERT-based approaches."
+ 
+ After: "In the automated audit, the extraction pipeline reached a precision of 44%. Claim detection needs
+-semantic understanding, which is the reason for the planned BERT-based approach.
+-[ask: which errors show that the filters miss meaning?]"
++semantic understanding, which is the reason for the planned BERT-based approach." After the text, ask: which errors
++show that the filters miss meaning?
+ 
+ Why: "It is important to note", "leverages", "comprehensive", "underscores the pivotal role", "paving the
+ way" carried no information. The after keeps the number and the claim, and asks for the evidence the claim
+@@ -52,7 +52,7 @@
+ 
+ Before: "Greenwashing isn't just about misleading ads; it's about a fundamental breakdown of trust."
+ 
+-After: "Greenwashing is a fundamental breakdown of trust. [ask: whose trust, in what?]"
++After: "Greenwashing is a fundamental breakdown of trust." After the text, ask: whose trust, in what?
+ 
+ Why: nobody in the text claimed greenwashing was only about ads, so rejecting that view adds nothing.
+ Keep an "it's not X" only when X is a view someone actually holds.
+@@ -74,8 +74,8 @@
+ be willing to write a letter of recommendation for me. I truly value the insights I gained in your class.
+ Please let me know if you have any questions!"
+ 
+-After: "Would you be willing to write a letter of recommendation for me? [ask: for what, and by when?] I'm
+-asking you because [ask: one specific thing you took from the class]."
++After: "Would you be willing to write a letter of recommendation for me?" After the text, ask: for what, by when, and
++one specific thing you took from the class, since both sentences belong in the email.
+ 
+ ---
+ 
+diff -ruN a/references/interview.md b/references/interview.md
+--- a/references/interview.md	1970-01-01 00:00:00.000000000 +0000
++++ b/references/interview.md	2026-12-24 16:34:59.967038200 +0000
+@@ -0,0 +1,81 @@
++# The interview before writing
++
++A model can supply structure and clean sentences. It cannot supply what happened to the user, and readers miss that in
++model writing. Telling a model to sound more human makes it stage things, so get the real ones from the user first.
++
++## When to ask
++
++Ask before writing when the text will speak for the user, its value depends on what they know or think, and they gave
++little of that: an essay (also one they want as an example to learn from), an argument, a letter or statement, a speech,
++a review, a post, a caption, a video script, anything that promotes their product or project, an article with their view or experience, a cover letter.
++
++Do not ask when:
++- they say to just write it, or that they have no time;
++- their notes already hold something that happened (names, dates and facts alone are not enough);
++- it is a routine email or message, an announcement, a summary, an explanation of how something works, a report from their
++  notes, or a sample for a fictional person;
++- the mode is Edit, Rebuild or Detect;
++- nobody can answer (an automated run).
++
++College application essays being coached have their own, longer interview (`personal-essay.md` section 3).
++
++## What to ask
++
++One message in the topic's own terms: three questions for something short (up to about 150 words), four or five for more.
++
++1. **One time, in full.** The most important question, so say that it is: "Tell me about one customer or one order you still
++   remember. What happened, who was there, what did they say?" Ask for the time something went wrong, surprised them or
++   made them laugh; that is where the best openings come from.
++2. **What only they know about the subject:** how it works, how it started, what it costs, where to get it, what the rule is
++   now, who decides. Include whatever the reader needs in order to act.
++3. **What they think,** fitted to the text. For an argument: what they want done and what the other side gets right. For a
++   review: what worked, what did not, the verdict. For an essay: what they did about it and what they would do differently now. For
++   promotion: what a customer said, word for word.
++4. **For more than about 250 words, a second time,** different from the first ("And one ordinary day there, start to finish?").
++
++- Ask only what the user alone knows. Choose tone, format and structure yourself.
++- Never put an answer in a question ("Were you proud?") or offer experiences to pick from. People agree with
++  suggestions, and then the text says something that did not happen.
++- End with one line: messy and long is good, talking into the phone is easiest, skip any, or say "just write it".
++
++**Follow up when it will not fill the length.** Before writing, sort the answers into separate things the text can say. Each gives about
++20 to 30 words. If they cover less than about four fifths of the length asked for, send one more message with two or three questions that go
++further into what they already told you ("What happened after the teacher read out the list?"), and say why you ask. One
++follow-up only.
++
++## How to use the answers
++
++Where `short-answers.md` or `messages.md` says otherwise, it wins. For an application essay, `personal-essay.md` decides the story and its
++shape, and this file decides how the sentences sound.
++
++- **Start from their sentences.** Where an answer already says it, use their sentence with the errors and chat filler
++  taken out, and write only what is needed between.
++- **Say a fact once and move on.** Do not explain what it obviously means, work out its arithmetic, defend it, or add a caveat
++  the user did not give.
++- **Keep an aside or two** that does no job ("then we went to Wendy's") in anything over about 250 words, and do not tie it up.
++- Open on the thing that happened when it is strong enough, but by the second or third sentence the reader knows what the text is about.
++- People appear as given. In a public text use the relation ("a friend of mine") unless the user agreed to the name or the
++  person is the subject. Leave out what the user asked to keep out. In a post, review or promotion, also leave out health, money, grades and family
++  trouble mentioned only in passing; when it is their reason for writing, or in a personal essay, use it and say after the text that they can take it out.
++- Keep times, places and who said what exactly as told. A doubt stays a plain statement, as strong as they hold it.
++- For promotion, never write a review, result or number nobody gave you, not even as an example.
++- **When the text has to win something** (a place, a job, votes, a sale, a changed decision), lead with their strongest true reason. A mistake
++  belongs in when the story is about it. A stray doubt, dislike or shrug ("I don't have a better reason than that", "I'd hate the
++  smell") stays out unless hiding it would mislead: mention it after the text. Do not replace it with a stronger claim they did not make.
++- Do not walk through the answers in the order you asked.
++
++**Make it complete.** The text has to do its job without the notes after it:
++- a letter or statement says what it asks for, and ends on that (an email that needs action also has it in the first two lines); an argument gives its position early and answers one real objection;
++- a post or page says what the thing is, who it is for and what to do next; a script marks what is on screen and says whose channel or shop it is;
++- a review gives a verdict; a speech or toast ends by turning to the person or the room; an essay ends on what the writer thinks now.
++
++**Reach the length** (at least about four fifths of what they asked for, and never over a limit). If it is still short after the follow-up, add what
++an outside reader needs in order to follow (how the place, rule or product works) and the user's reasons for their view. Never fill by
++restating, by explaining a fact already given, or by inventing, a likely motive or lesson included. If that is not enough, stop and say so after the text.
++
++**No `[ask: …]` inside the text.** Leave the missing thing out, write around it, and name after the text the one or two details that would improve it most. Only
++contact details may be blanks.
++
++**"Write me an example"** always gets a complete text. Use their material when the answers can carry it. When they cannot, or they skip the questions,
++write a sample about an invented person (invent the notes first) and say so in the first line outside the text. Make it ordinary: a small thing that
++went partly right, no perfect anecdote, no line built to be quoted, no lesson that sums it up neatly.
+diff -ruN a/references/messages.md b/references/messages.md
+--- a/references/messages.md	2026-12-24 16:34:59.964497186 +0000
++++ b/references/messages.md	2026-12-24 16:34:59.966937068 +0000
+@@ -57,7 +57,7 @@
+    not the text's voice. Keep the writer's feelings and reasons; drop the verbal fillers that carried them.
+ 9. **Never invent.** Asked for a group message without facts, a plain model adds a feeling ("it was great
+    running together") or an apology ("I couldn't tell most of you in time") that the writer never stated.
+-   Write only what the user gave you; ask, or leave `[ask: ...]`, for anything else.
++   Write only what the user gave you, keep it shorter, and name after the text the one detail that would improve it.
+ 
+ ## Check before returning
+ 
+diff -ruN a/references/personal-essay.md b/references/personal-essay.md
+--- a/references/personal-essay.md	2026-12-24 16:34:59.964509368 +0000
++++ b/references/personal-essay.md	2026-12-24 16:34:59.966953207 +0000
+@@ -250,8 +250,8 @@
+ ## 10. Writing a full sample (a fictional person, or a draft the student asked for)
+ 
+ When asked to demonstrate (teaching, a class example, a test of this skill), you may write a full sample for a
+-clearly fictional student from supplied notes. The same bar applies to a full draft a real student asks for:
+-their material stands in for the notes, and every missing detail becomes an `[ask: …]`. Aim for the level of the best admitted essays, which means the
++clearly fictional student, from supplied notes or from notes you invent first (ordinary ones: `interview.md`, last paragraph). The same bar applies to a full draft a real student asks for:
++their material stands in for the notes, and a missing detail is left out and named after the text. Aim for the level of the best admitted essays, which means the
+ essay needs an arc and a "so what", not only accurate details:
+ - Draft in the two passes described in SKILL.md step 2: shape first, then the full audit and checks (steps 3 and 4) on
+   your own draft.
+diff -ruN a/references/tells.md b/references/tells.md
+--- a/references/tells.md	2026-12-24 16:34:59.964552472 +0000
++++ b/references/tells.md	2026-12-24 16:34:59.967005337 +0000
+@@ -51,7 +51,7 @@
+ than a Y", "This isn't about X. It's about Y." Test: does anyone in this context actually believe X, and does
+ rejecting X add information? If not, state Y. "Greenwashing isn't just a marketing problem, it's a governance
+ failure" becomes "Greenwashing is a governance failure." If the sentence then needs its reason, use the
+-writer's, or ask: `[ask: why governance?]`.
++writer's, or ask for it after the text.
+ 
+ **S2 Importance flags (strong; very frequent in current Claude).** "This matters because", "Why this
+ matters:", "This distinction matters", "plays a crucial role", "is key to". Fix: give the consequence:
+@@ -63,8 +63,7 @@
+ 
+ **S4 "-ing" tails (strong).** A clause tacked on to interpret the fact: "Emissions fell 4%, highlighting the
+ company's commitment to sustainability." Fix: cut the tail: "Emissions fell 4%." If the source gives something
+-to measure the fact against (a target, last year's figure), state that; if it does not, leave the fact alone or
+-ask: `[ask: against what target?]`.
++to measure the fact against (a target, last year's figure), state that; if it does not, leave the fact alone.
+ 
+ **S5 Arguing with no one.** "Some might argue…", "To be clear, this isn't to say…", "Don't get me wrong". Fix:
+ keep an objection only if a real person or source raised it (name them), or if it is the strongest objection a

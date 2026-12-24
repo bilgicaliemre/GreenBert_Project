@@ -466,5 +466,257 @@
   "desklib": 1.4,
   "fakespot": 57.3,
   "superannotate": 32.6
+ },
+ "round3/A/s31.txt": {
+  "words": 164,
+  "desklib": 1.8,
+  "fakespot": 0.2,
+  "superannotate": 1.0
+ },
+ "round3/A/s32.txt": {
+  "words": 129,
+  "desklib": 1.1,
+  "fakespot": 0.6,
+  "superannotate": 1.4
+ },
+ "round3/A/s33.txt": {
+  "words": 416,
+  "desklib": 25.0,
+  "fakespot": 1.0,
+  "superannotate": 3.4
+ },
+ "round3/A/s34.txt": {
+  "words": 448,
+  "desklib": 2.2,
+  "fakespot": 1.3,
+  "superannotate": 4.7
+ },
+ "round3/A/s35.txt": {
+  "words": 349,
+  "desklib": 9.1,
+  "fakespot": 79.3,
+  "superannotate": 8.5
+ },
+ "round3/A/s36.txt": {
+  "words": 403,
+  "desklib": 3.3,
+  "fakespot": 0.5,
+  "superannotate": 1.9
+ },
+ "round3/A/s37.txt": {
+  "words": 268,
+  "desklib": 14.3,
+  "fakespot": 13.2,
+  "superannotate": 2.3
+ },
+ "round3/A/s38.txt": {
+  "words": 257,
+  "desklib": 0.6,
+  "fakespot": 0.5,
+  "superannotate": 1.2
+ },
+ "round3/A/s39.txt": {
+  "words": 262,
+  "desklib": 81.5,
+  "fakespot": 5.0,
+  "superannotate": 49.7
+ },
+ "round3/A/s40.txt": {
+  "words": 257,
+  "desklib": 0.3,
+  "fakespot": 0.4,
+  "superannotate": 1.4
+ },
+ "round3/A/s41.txt": {
+  "words": 115,
+  "desklib": 76.1,
+  "fakespot": 20.2,
+  "superannotate": 44.5
+ },
+ "round3/A/s42.txt": {
+  "words": 265,
+  "desklib": 1.2,
+  "fakespot": 1.5,
+  "superannotate": 27.7
+ },
+ "round3/A/s43.txt": {
+  "words": 146,
+  "desklib": 17.1,
+  "fakespot": 15.7,
+  "superannotate": 5.4
+ },
+ "round3/A/s44.txt": {
+  "words": 408,
+  "desklib": 0.4,
+  "fakespot": 31.6,
+  "superannotate": 36.3
+ },
+ "round3/N/s31.txt": {
+  "words": 194,
+  "desklib": 0.3,
+  "fakespot": 0.1,
+  "superannotate": 0.8
+ },
+ "round3/N/s32.txt": {
+  "words": 130,
+  "desklib": 10.6,
+  "fakespot": 0.1,
+  "superannotate": 0.9
+ },
+ "round3/N/s33.txt": {
+  "words": 349,
+  "desklib": 1.1,
+  "fakespot": 1.5,
+  "superannotate": 2.9
+ },
+ "round3/N/s34.txt": {
+  "words": 465,
+  "desklib": 3.7,
+  "fakespot": 6.6,
+  "superannotate": 2.3
+ },
+ "round3/N/s35.txt": {
+  "words": 349,
+  "desklib": 1.0,
+  "fakespot": 7.7,
+  "superannotate": 4.3
+ },
+ "round3/N/s36.txt": {
+  "words": 400,
+  "desklib": 1.8,
+  "fakespot": 3.1,
+  "superannotate": 1.7
+ },
+ "round3/N/s37.txt": {
+  "words": 245,
+  "desklib": 0.9,
+  "fakespot": 2.0,
+  "superannotate": 2.0
+ },
+ "round3/N/s38.txt": {
+  "words": 258,
+  "desklib": 0.4,
+  "fakespot": 0.7,
+  "superannotate": 1.3
+ },
+ "round3/N/s39.txt": {
+  "words": 323,
+  "desklib": 20.9,
+  "fakespot": 10.5,
+  "superannotate": 3.6
+ },
+ "round3/N/s40.txt": {
+  "words": 253,
+  "desklib": 2.9,
+  "fakespot": 0.4,
+  "superannotate": 1.9
+ },
+ "round3/N/s41.txt": {
+  "words": 214,
+  "desklib": 16.3,
+  "fakespot": 14.0,
+  "superannotate": 3.5
+ },
+ "round3/N/s42.txt": {
+  "words": 274,
+  "desklib": 7.9,
+  "fakespot": 3.3,
+  "superannotate": 11.3
+ },
+ "round3/N/s43.txt": {
+  "words": 132,
+  "desklib": 25.9,
+  "fakespot": 6.0,
+  "superannotate": 4.0
+ },
+ "round3/N/s44.txt": {
+  "words": 337,
+  "desklib": 6.8,
+  "fakespot": 7.7,
+  "superannotate": 7.1
+ },
+ "round4/N/s11.txt": {
+  "words": 142,
+  "desklib": 0.4,
+  "fakespot": 0.3,
+  "superannotate": 0.8
+ },
+ "round4/N/s12.txt": {
+  "words": 96,
+  "desklib": 9.0,
+  "fakespot": 1.9,
+  "superannotate": 0.8
+ },
+ "round4/N/s13.txt": {
+  "words": 282,
+  "desklib": 7.1,
+  "fakespot": 0.1,
+  "superannotate": 1.5
+ },
+ "round4/N/s14.txt": {
+  "words": 137,
+  "desklib": 1.0,
+  "fakespot": 0.5,
+  "superannotate": 1.4
+ },
+ "round4/N/s15.txt": {
+  "words": 200,
+  "desklib": 0.1,
+  "fakespot": 0.1,
+  "superannotate": 1.2
+ },
+ "round4/N/s16.txt": {
+  "words": 170,
+  "desklib": 34.9,
+  "fakespot": 9.1,
+  "superannotate": 11.5
+ },
+ "round4/N/s17.txt": {
+  "words": 265,
+  "desklib": 0.1,
+  "fakespot": 1.5,
+  "superannotate": 3.8
+ },
+ "round4/N/s18.txt": {
+  "words": 267,
+  "desklib": 0.2,
+  "fakespot": 0.6,
+  "superannotate": 3.8
+ },
+ "round4/N/s19.txt": {
+  "words": 299,
+  "desklib": 0.8,
+  "fakespot": 6.8,
+  "superannotate": 2.2
+ },
+ "round4/N/s20.txt": {
+  "words": 147,
+  "desklib": 1.7,
+  "fakespot": 47.4,
+  "superannotate": 6.5
+ },
+ "round4/N/s21.txt": {
+  "words": 161,
+  "desklib": 11.7,
+  "fakespot": 2.0,
+  "superannotate": 1.8
+ },
+ "round4/N/s22.txt": {
+  "words": 230,
+  "desklib": 37.0,
+  "fakespot": 13.8,
+  "superannotate": 5.2
+ },
+ "round4/N/s23.txt": {
+  "words": 321,
+  "desklib": 9.8,
+  "fakespot": 23.5,
+  "superannotate": 5.2
+ },
+ "round4/N/s24.txt": {
+  "words": 198,
+  "desklib": 9.1,
+  "fakespot": 0.6,
+  "superannotate": 1.0
  }
 }

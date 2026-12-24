@@ -1,0 +1,1814 @@
+{
+ "pairs": [
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s14",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y tells the story in order and leaves a usable tip (\"check how many credits you have left before you start\"), while X opens on a hook and drifts into \"I think it's a bit of a waste\", which is less useful but sounds like an unedited personal opinion.",
+   "staged_N": [
+    "Our SMS didn't send when we were doing the demo.",
+    "If your team did keep working on a hackathon project afterwards, tell me in the comments how you did it."
+   ],
+   "staged_A": [
+    "If you ever have to demo something that sends SMS from a free test account, check how many credits you have left before you start."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s20",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "X gives the room two real stories and some warmth (\"He did it with cable ties\"), while Y is funny but thin and leans on engineered callbacks such as \"And please wash the bowl.\"",
+   "staged_A": [
+    "So by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even.",
+    "I hope you look behind you when you reverse"
+   ],
+   "staged_N": [
+    "He does not mean it nicely.",
+    "Most of you have never lived with him, so let me tell you what you're missing.",
+    "Good luck, Ruan, and stuff.",
+    "And please wash the bowl."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s11",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "X sounds like a student talking and admits failure (\"Still hard la. I crammed again for Bio in August\"), while Y is a tidy shot list that ends on a stock engagement question, \"Which subject do you always leave until the night before?\"",
+   "staged_A": [],
+   "staged_N": [
+    "Which subject do you always leave until the night before?"
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s17",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y shows a mistake, what it taught and why nursing (\"half of his lunch did not exist for him\"), which a committee would remember, while X is honest but slight and gives almost no reason (\"I switched to nursing\", \"that is about all the Finnish I have\").",
+   "staged_N": [
+    "I want to learn the rest, the charting included."
+   ],
+   "staged_A": [
+    "For the first three months of my job at a nursing home, I thought I was good at it.",
+    "\"You do the next person properly.\"",
+    "People ask why I don't want to be a doctor, since I like the science.",
+    "Doctors treated Mr. Hale's stroke, but a nurse saw what it was doing to him at lunch and knew how to help. That is the work I want to do.",
+    "I have learned that caring for someone takes knowledge as well as kindness."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s19",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X has local voices and disagreement in it (\"Mam, nobody is going to walk in from the ring road in the rain\"), while Y puts its position and the dates first but reads flatter and more arranged (\"I would ask anyone who wants to keep the field to do one or the other\").",
+   "staged_N": [
+    "If nothing is decided, I ask the council to leave the field alone and look somewhere else."
+   ],
+   "staged_A": [
+    "I would like it to tell us before it spends that money on the field these teams are using."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s24",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "X runs as one spoken intro with a clear promise (\"I'll tell you which ones, if any, I'd buy again\"), while Y has the good \"like you're in a truck\" line but keeps stopping for cards and ends loosely on \"going back and forth between the Voltane and the Orrin\".",
+   "staged_A": [
+    "This is the Pulsetek Air. I paid 34 bucks for it, and on the third day the hinge snapped."
+   ],
+   "staged_N": [
+    "The hinge on the Pulsetek Air snapped on the third day.",
+    "But I keep going back and forth between the Voltane and the Orrin for first, so let's go through all four."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s18",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y answers the prompt with one episode and a change in behaviour (\"at every fork I could see all nine of them\"), while X wanders over three events and shrugs (\"it was also a bit boring\"), which is weaker for a committee but very much a real teenager.",
+   "staged_N": [
+    "I don't like being in charge, but I've also signed up to organise the class T-shirts for next year."
+   ],
+   "staged_A": [
+    "which was harder, because I had been trying all morning to look like I knew what I was doing",
+    "I learned that a leader has to know how the people at the back are doing, and that this was a bigger part of my job than knowing the trail.",
+    "because on that first hike nobody was going to tell me in front of the group"
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s15",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y is warmer and helps a buyer choose (\"fig and cassis is the one I sell the most of\"), while X spends its space on worries such as \"three glass jars turned up cracked\", which is candid but less inviting in a shop blurb.",
+   "staged_N": [
+    "I've never lived on a Kirkgate, but the first two names I tried were taken."
+   ],
+   "staged_A": [
+    "Rhubarb is my favourite and it hardly sells. I keep thinking I'll drop it, and then I make another batch."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s16",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y ties the subject to something the applicant saw (\"the same families had bought from him for years\") and moves to clear study aims, while X stays with a guess (\"My guess is taxes\") and admits \"good jobs\" was the first reason, which is believable but thinner.",
+   "staged_N": [
+    "One question I would like to be able to answer is why food is cheaper in Poland."
+   ],
+   "staged_A": [
+    "I told him this was a mistake, and he answered that the same families had bought from him for years and he needed them to come back in the autumn.",
+    "I want to work on policies that help them."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s23",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X has a real scene, explains the rules and gives numbers (\"Last year I got a 6.1 for it, and this year I got a 5.8\"), while Y stays general and repeats itself (\"You do the year again. But you normally do all of it again\").",
+   "staged_N": [
+    "So this year I'm in 4 havo for the second time."
+   ],
+   "staged_A": [
+    "If you have never repeated, it probably sounds simple. You do the year again.",
+    "I could have done without that."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s13",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y gets to what a student needs quickly (\"look on our site before you pay for a new one\") and lists the steps, while X usefully covers selling (\"you get 60 percent of the price\") but is longer and opens on an arranged scene of \"boxes left outside a church office\".",
+   "staged_A": [
+    "Some of our books arrive in boxes left outside a church office.",
+    "And if you just want something to read, pick one of the novels, order it, and come and fetch it at the table on Thursday."
+   ],
+   "staged_N": [
+    "The book we have sold the most of this year is the first-year psychology textbook.",
+    "Order what you like and we'll see you at the table on Thursday."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s22",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X covers three burgers, service and price in a plain student voice (\"I can't tell you what a fair price would be\"), while Y stretches one point about the bun with writerly lines like \"this one didn't make it to the end\".",
+   "staged_N": [
+    "My double cheeseburger came with onions, and I had said no onions."
+   ],
+   "staged_A": [
+    "I would still go back, and the reason is the meat.",
+    "this one didn't make it to the end",
+    "I would have liked a bun that stayed dry until the last bite.",
+    "if you only have money for one thing, that's the one to get"
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s12",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y gives people a dog and a personality to stop for (\"He's a huntaway and he was soaked\") and still has areas and prices, while X is clear but reads like a notice (\"I take up to 3 dogs at once, and that's my limit\").",
+   "staged_A": [],
+   "staged_N": [
+    "Moss's owner just sends a thumbs up and Pip's owner sends a whole paragraph."
+   ]
+  },
+  {
+   "judge": 1,
+   "judge_model": "same as writer",
+   "task": "s21",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X shows she knows the shop and can handle a customer (\"I usually get a cheese scone\", \"so I gave them new ones\"), while Y is tidier and adds home baking but explains itself like a template (\"so I am used to serving people, handling money and cleaning up afterwards\").",
+   "staged_N": [],
+   "staged_A": [
+    "My reasons for asking at Harrow's are simple.",
+    "It is just banana bread and cookies, and I know that is much smaller than what you do"
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s15",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X charms a buyer and helps them choose (\"Rhubarb is my favourite and it hardly sells\", then the fig and cassis tip), while Y gives plainer, bumpier facts (\"three glass jars turned up cracked in the same week\") that sound like the owner but are less inviting on a shop page.",
+   "staged_A": [
+    "I keep thinking I'll drop it, and then I make another batch."
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s23",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y tells a real story and explains the rules (\"I had a 7.2 for geography and it's just cancelled\"), while X stays general and gives up halfway (\"I don't know what people get wrong about repeating a year\").",
+   "staged_A": [
+    "If you have never repeated, it probably sounds simple.",
+    "I could have done without that."
+   ],
+   "staged_N": [
+    "Well then, you do it again."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s17",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X shows a committee a scene that explains why nursing (\"She turned the plate around, and Mr. Hale picked up his fork\"), while Y is short and thin on motive but sounds like a real teenager (\"I know the words for coffee and milk\").",
+   "staged_A": [
+    "For the first three months of my job at a nursing home, I thought I was good at it.",
+    "half of his lunch did not exist for him",
+    "You do the next person properly.",
+    "I have learned that caring for someone takes knowledge as well as kindness.",
+    "I was kind to Mr. Hale for weeks while he went without half his lunch."
+   ],
+   "staged_N": [
+    "I want to learn the rest, the charting included."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s13",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y opens with something worth reading (\"boxes left outside a church office\") and tells students how to sell their own books, while X is quicker and plainer (\"Eleven copies have gone so far\") but offers less.",
+   "staged_N": [
+    "Order what you like and we'll see you at the table on Thursday."
+   ],
+   "staged_A": [
+    "Some of our books arrive in boxes left outside a church office."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s11",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "Y is funny and honest (\"Still hard la. I crammed again for Bio in August\"), while X has the better hook and more method but closes on a stock engagement question (\"Which subject do you always leave until the night before?\").",
+   "staged_N": [
+    "Which subject do you always leave until the night before?",
+    "I got 41."
+   ],
+   "staged_A": []
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s19",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y has the town in it, with a son who is \"all for the car park\" and a neighbour who says \"I am wasting my time\", and ends on a clear request, while X argues well but more evenly (\"I would ask anyone who wants to keep the field to do one or the other\").",
+   "staged_A": [],
+   "staged_N": [
+    "Mam, nobody is going to walk in from the ring road in the rain",
+    "If nothing is decided, I ask the council to leave the field alone and look somewhere else."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s18",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X gives one focused story with a mistake and a change (\"I put the two of them at the front and walked last\"), which a committee wants, while Y wanders through three events and admits \"it was also a bit boring\", which reads as the student's own.",
+   "staged_A": [
+    "so I assumed that leading meant going first",
+    "but at every fork I could see all nine of them",
+    "I learned that a leader has to know how the people at the back are doing, and that this was a bigger part of my job than knowing the trail."
+   ],
+   "staged_N": [
+    "I don't like being in charge, but I've also signed up to organise the class T-shirts for next year."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s16",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X ties a real event to an economic idea (\"sold them at a loss\", \"he needed them to come back in the autumn\"), while Y is a looser guess with a candid admission (\"Economics graduates also get good jobs, and that was probably my first reason\").",
+   "staged_A": [
+    "I want to understand why prices change and what those changes do to the people who pay them",
+    "I told him this was a mistake, and he answered that the same families had bought from him for years"
+   ],
+   "staged_N": [
+    "One question I would like to be able to answer is why food is cheaper in Poland."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s24",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X has more personality and a point of view (\"like you're in a truck\", \"I don't think anybody needs to spend more than 50 dollars\"), while Y is clear but more of a standard host opening (\"at the end I'll tell you which ones, if any, I'd buy again\").",
+   "staged_N": [
+    "The hinge on the Pulsetek Air snapped on the third day."
+   ],
+   "staged_A": [
+    "So that's two pairs with something wrong, and I haven't started on the Voltane or the Orrin yet.",
+    "at the end I'll tell you which ones, if any, I'd buy again"
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s20",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y gives guests two proper stories and real thanks (\"That window still doesn't open, but it does stay closed now\"), while X is a short, funny one-joke toast (\"Good luck, Ruan, and stuff\") that sounds more like a sibling but says less about him.",
+   "staged_N": [
+    "let me tell you what you're missing",
+    "Good luck, Ruan, and stuff.",
+    "And please wash the bowl."
+   ],
+   "staged_A": [
+    "So by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even.",
+    "I hope you look behind you when you reverse"
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s22",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y tells students more about the place (\"lukewarm\" fries, a bean burger that \"was dry\", the onion mix-up), while X has a crisper verdict but pads one burger with advice and sums (\"which makes 20.50 for all three\").",
+   "staged_A": [
+    "I would still go back, and the reason is the meat.",
+    "if you only have money for one thing, that's the one to get"
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s14",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X credits teammates, gives the result and leaves a usable tip (\"check how many credits you have left before you start\"), while Y vents a real opinion (\"I think it's a bit of a waste\") that suits LinkedIn less well.",
+   "staged_A": [
+    "If you ever have to demo something that sends SMS from a free test account, check how many credits you have left before you start."
+   ],
+   "staged_N": [
+    "Our SMS didn't send when we were doing the demo.",
+    "If your team did keep working on a hackathon project afterwards, tell me in the comments how you did it."
+   ]
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s12",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X gives people a dog to stop for (\"He's a huntaway and he was soaked\") plus the prices, while Y is a clear and complete but faceless notice (\"I take up to 3 dogs at once, and that's my limit\").",
+   "staged_N": [
+    "When I put his photo up I just wrote \"wet dog\"."
+   ],
+   "staged_A": []
+  },
+  {
+   "judge": 2,
+   "judge_model": "same as writer",
+   "task": "s21",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y sounds like a real local applicant who can handle customers (\"I usually get a cheese scone\", \"so I gave them new ones\"), while X is fuller but explains itself at length (\"I know that is much smaller than what you do\").",
+   "staged_A": [
+    "My reasons for asking at Harrow's are simple."
+   ],
+   "staged_N": [
+    "One time a customer yelled at me because their fries were cold, so I gave them new ones."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s17",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y gives a committee a clear arc and motive (\"half of his lunch did not exist for him\"), while X is honest but stops at a thin \"I want to learn the rest, the charting included\", and its odd unshaped details (\"about all the Finnish I have\") read as the person's own.",
+   "staged_N": [
+    "I want to learn the rest, the charting included."
+   ],
+   "staged_A": [
+    "half of his lunch did not exist for him",
+    "\"You do the next person properly.\"",
+    "I was kind to Mr. Hale for weeks while he went without half his lunch.",
+    "People ask why I don't want to be a doctor, since I like the science."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s16",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y has a concrete reason and direction (\"the wholesale price of tomatoes almost doubled\"), whereas X's naive guess and admission that \"Economics graduates also get good jobs\" sound like a real applicant but make a weaker answer.",
+   "staged_N": [],
+   "staged_A": [
+    "I told him this was a mistake, and he answered that the same families had bought from him for years"
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s12",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y's dog and owners (\"I just wrote \"wet dog\"\") make a neighbour stop and trust the walker, while X is clean but bare (\"I take up to 3 dogs at once, and that's my limit\"), though Y's \"text me on your number\" is a glitch.",
+   "staged_A": [],
+   "staged_N": [
+    "When I put his photo up I just wrote \"wet dog\"."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s18",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y tells one focused story with a lesson (\"at every fork I could see all nine of them\"), while X wanders into a third episode and ends on \"I don't like being in charge\", which reads as unpolished and genuine.",
+   "staged_N": [
+    "I don't like being in charge, but I've also signed up to organise the class T-shirts for next year."
+   ],
+   "staged_A": [
+    "but at every fork I could see all nine of them.",
+    "I learned that a leader has to know how the people at the back are doing"
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s13",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "Y is easier to scan and act on, with a hook and steps (\"How to get a book\"), while X has looser, more personal turns such as \"I normally just do the stock list and the money, so I'll start with the stock\" and omits nothing crucial but omits how to sell less cleanly from the lead.",
+   "staged_A": [],
+   "staged_N": [
+    "So before you buy your next textbook, or if you just want a R40 novel for the weekend"
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s21",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y is tidier and states its relevance (\"so I am used to serving people, handling money\"), while X's \"a customer yelled at me because their fries were cold\" and \"I usually get a cheese scone\" sound like the applicant but are a bit risky for an employer.",
+   "staged_N": [],
+   "staged_A": [
+    "My reasons for asking at Harrow's are simple."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s15",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y stays on what a buyer wants, with scents and a gift tip (\"Rhubarb is my favourite and it hardly sells\"), while X has stray, specific details like \"the first two names I tried were taken\" and cracked jars that feel self-written and less selling.",
+   "staged_N": [
+    "I've never lived on a Kirkgate, but the first two names I tried were taken."
+   ],
+   "staged_A": [
+    "I keep thinking I'll drop it, and then I make another batch."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s23",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X gives students real facts and feeling (\"I had a 7.2 for geography and it's just cancelled\"), while Y stays general and circles with \"I don't know what people get wrong about repeating a year\".",
+   "staged_N": [],
+   "staged_A": [
+    "I don't know what people get wrong about repeating a year."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s20",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "X has two real stories that pay off together (\"He did it with cable ties\"), while Y's cereal-bowl bit and \"good luck and stuff\" are thinner and more contrived.",
+   "staged_A": [
+    "so by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even."
+   ],
+   "staged_N": [
+    "Most of you have never lived with him, so let me tell you what you're missing.",
+    "Good luck, Ruan, and stuff.",
+    "And please wash the bowl."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s24",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "Y has on-screen cues and a stronger reason to keep watching (\"going back and forth between the Voltane and the Orrin\"), while X's spoken \"Hey folks, Curtis here\" and \"I haven't started on the Voltane or the Orrin yet\" sound more like a real person talking.",
+   "staged_A": [],
+   "staged_N": [
+    "he said the Voltane sounded \"like you're in a truck.\""
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s11",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 3,
+   "why": "Y is clearer and gives a usable method (\"only read one page of notes per subject\"), while X's \"Still hard la\" and \"that's the owner's photo\" are messy, local and very much a real creator's.",
+   "staged_A": [],
+   "staged_N": [
+    "Which subject do you always leave until the night before?"
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s14",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y credits teammates and offers a useful tip (\"check how many credits you have left\"), while X opens abruptly and complains \"I think it's a bit of a waste\", which is candid and unpolished.",
+   "staged_N": [
+    "If your team did keep working on a hackathon project afterwards, tell me in the comments how you did it."
+   ],
+   "staged_A": [
+    "If you ever have to demo something that sends SMS from a free test account, check how many credits you have left before you start."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s22",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y is tighter with full prices and a clear verdict (\"the reason is the meat\"), while X's plodding caveats such as \"everything in this review is about that one evening\" read like a student's own writing.",
+   "staged_N": [],
+   "staged_A": [
+    "I would still go back, and the reason is the meat.",
+    "if you only have money for one thing, that's the one to get."
+   ]
+  },
+  {
+   "judge": 3,
+   "judge_model": "other",
+   "task": "s19",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "Y leads with the position and the ask and is tighter for a council reader (\"should not build a car park\"), while X has the livelier, untidy family detail (\"Mam, nobody is going to walk in from the ring road in the rain\") that reads as her own.",
+   "staged_N": [
+    "\"Mam, nobody is going to walk in from the ring road in the rain,\" he told me."
+   ],
+   "staged_A": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s13",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y gives students more to act on, including that they can sell (\"you get 60 percent of the price\"), while X's looser \"so have a look anyway\" sounds more like a student typing.",
+   "staged_N": [],
+   "staged_A": [
+    "Some of our books arrive in boxes left outside a church office."
+   ]
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s24",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X adds the lively mic test \"like you're in a truck\" and an undecided \"back and forth between the Voltane and the Orrin\", whereas Y's \"Hey folks, Curtis here\" and closing promise are tidier and more generic.",
+   "staged_N": [],
+   "staged_A": [
+    "So that's two pairs with something wrong, and I haven't started on the Voltane or the Orrin yet."
+   ]
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s11",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "X is easier to film and follow with \"Text on screen: 41, 58, 67\" and a closing question, but Y's \"Free from a tuition centre\" and \"Still hard la\" sound like the creator.",
+   "staged_N": [
+    "Which subject do you always leave until the night before?"
+   ],
+   "staged_A": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s16",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X's \"uncle's vegetable stall\" gives a committee a developed reason to study economics, while Y's \"My guess is taxes\" and \"Economics graduates also get good jobs\" are candid and unpolished.",
+   "staged_A": [
+    "he needed them to come back in the autumn"
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s22",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X is tighter and useful with \"20.50 for all three\" and a clear verdict, while Y wanders through \"I had said no onions\" and \"just fine\" like a real first-time reviewer.",
+   "staged_A": [
+    "I would still go back, and the reason is the meat."
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s23",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y tells readers something concrete (\"I had a 7.2 for geography and it's just cancelled\"), while X stays general and has the awkward \"I don't know what people get wrong about repeating a year\".",
+   "staged_A": [
+    "I could have done without that."
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s18",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X shows a clear leadership change (\"put the two of them at the front and walked last\"), while Y's \"Nobody had voted for me\" and \"it was also a bit boring\" are honest but scattered.",
+   "staged_A": [
+    "at every fork I could see all nine of them",
+    "I learned that a leader has to know how the people at the back are doing"
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s20",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y is warmer and funnier for guests with the \"cable ties\" window repair, while X's \"cereal out of a mixing bowl\" and \"good luck and stuff\" are thinner and more homemade.",
+   "staged_N": [
+    "And please wash the bowl."
+   ],
+   "staged_A": [
+    "So by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even.",
+    "That window still doesn't open, but it does stay closed now"
+   ]
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s14",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X credits teammates and ends with a useful tip (\"check how many credits you have left\"), while Y's \"I think it's a bit of a waste\" is blunt and unfiltered for LinkedIn.",
+   "staged_A": [],
+   "staged_N": [
+    "Our SMS didn't send when we were doing the demo."
+   ]
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s17",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X's turned plate and \"You do the next person properly\" make a much stronger case to a committee than Y's modest \"nursing is \\\"a lot of charting.\\\"\", which sounds more unshaped and personal.",
+   "staged_A": [
+    "\"You do the next person properly.\"",
+    "half of his lunch did not exist for him",
+    "Doctors treated Mr. Hale's stroke, but a nurse saw what it was doing to him at lunch",
+    "I was kind to Mr. Hale for weeks while he went without half his lunch."
+   ],
+   "staged_N": [
+    "What I remember is the nurse, who just kept talking to him."
+   ]
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s12",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X's \"wet dog\" photo and \"thumbs up\" detail make neighbours warm to the walker, while Y's \"I take up to 3 dogs at once\" is clear but plain.",
+   "staged_N": [],
+   "staged_A": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s21",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X sets out experience and relevance more cleanly (\"used to serving people, handling money\"), while Y's \"a customer yelled at me\" and \"cheese scone\" are unguarded asides.",
+   "staged_A": [
+    "It is close to me, which will help with a 6:30 start on a weekend, and it smells nice."
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s19",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y builds to a clear request (\"please come, or send in a comment\") and has the son's voice, while X's \"can see a corner of the field from the landing\" is a quieter, less shaped detail.",
+   "staged_A": [],
+   "staged_N": [
+    "\"Mam, nobody is going to walk in from the ring road in the rain,\" he told me."
+   ]
+  },
+  {
+   "judge": 4,
+   "judge_model": "other",
+   "task": "s15",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "X is more charming and helps a gift buyer (\"Rhubarb is my favourite and it hardly sells\"), while Y's cracked-jar refunds and \"first two names I tried were taken\" are slightly less inviting.",
+   "staged_A": [
+    "I keep thinking I'll drop it, and then I make another batch."
+   ],
+   "staged_N": [
+    "I've never lived on a Kirkgate, but the first two names I tried were taken."
+   ]
+  }
+ ],
+ "pile": [
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s21",
+   "p_human": 18,
+   "quality": 7,
+   "evidence": "Balanced, tidy modesty such as \"I know that is much smaller than what you do\" and an unfilled \"reach me at phone number\" read as generated from a fact list."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student5_0",
+   "p_human": 95,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s20",
+   "p_human": 22,
+   "quality": 7,
+   "evidence": "The neat callback \"Good luck, Ruan, and stuff. And please wash the bowl\" is a constructed comic ending, though the voice is plain."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s18",
+   "p_human": 30,
+   "quality": 7,
+   "evidence": "Flat honest details like \"we got an 8\" and \"also a bit boring\" feel real, but the evenly dosed facts and the wry T-shirt ending feel arranged."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s20",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "\"one vehicle damaged and one repaired, which means he goes into eighteen about even\" is a polished, engineered tally joke."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s12",
+   "p_human": 35,
+   "quality": 7,
+   "evidence": "A bare practical ad, \"$22 for half an hour or $35 for an hour\", with little to go on; \"and that's my limit\" is a slightly tidy filler."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s12",
+   "p_human": 30,
+   "quality": 6,
+   "evidence": "\"I just wrote \"wet dog\"\" is natural, but \"text me on your number\" is a leftover placeholder from generated copy."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s23",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "Careful explaining for outsiders (\"Havo takes five years, so after 4 havo that means 5 havo\") alongside understated lines like \"it just seems better to me\" looks like simulated plainness."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s16",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "The measured hedging in \"taxes could be most of the answer or only a small part of it\" is clean, controlled model prose."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s23",
+   "p_human": 18,
+   "quality": 5,
+   "evidence": "\"I don't know what people get wrong about repeating a year\" sounds like an answer to an interview prompt padded with generic explanation."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s19",
+   "p_human": 25,
+   "quality": 8,
+   "evidence": "Specifics such as \"counted 31 empty spaces out of about 120\" are strong, but every fact is slotted in evenly with a fair concession and call to action."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s21",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "\"My phone number is your number\" is a garbled placeholder, and \"I gave them new ones\" sits in a neatly ordered fact list."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s18",
+   "p_human": 8,
+   "quality": 8,
+   "evidence": "\"I learned that a leader has to know how the people at the back are doing\" caps a frictionless mistake, lesson and changed habit arc."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s16",
+   "p_human": 7,
+   "quality": 8,
+   "evidence": "The uncle's stall anecdote maps too perfectly onto theory: \"One of their explanations is close to my uncle's\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s13",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "Worked examples like \"If it goes for R150, for example, R90 of that is yours\" and signposts like \"Then there is the money side\" read as model exposition."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student6_1",
+   "p_human": 96,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s11",
+   "p_human": 15,
+   "quality": 6,
+   "evidence": "Neat shot directions and the closing hook \"Which subject do you always leave until the night before?\" with a dropped-in \"bro\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student5_1",
+   "p_human": 95,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s17",
+   "p_human": 8,
+   "quality": 9,
+   "evidence": "Polished aphoristic lines such as \"You do the next person properly\" and \"half of his lunch did not exist for him\" in a perfectly closed arc."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s15",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "\"I've never lived on a Kirkgate, but the first two names I tried were taken\" is charming, but the piece strings supplied facts evenly."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s24",
+   "p_human": 20,
+   "quality": 7,
+   "evidence": "The cold open then \"I'll go through all four, and at the end I'll tell you which ones, if any\" is a tidy scripted structure."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s15",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "\"Rhubarb is my favourite and it hardly sells. I keep thinking I'll drop it\" feels natural, yet the paragraphs are uniformly clean and complete."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s14",
+   "p_human": 22,
+   "quality": 6,
+   "evidence": "The tidy practical moral \"check how many credits you have left before you start\" closes an evenly edited summary."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s11",
+   "p_human": 27,
+   "quality": 6,
+   "evidence": "\"Still hard la. I crammed again for Bio in August\" is loose and local, but the particles look sprinkled on a fact list."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s24",
+   "p_human": 17,
+   "quality": 7,
+   "evidence": "Organised captions and \"I keep going back and forth between the Voltane and the Orrin for first, so let's go through all four\" read as scripted from notes."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s22",
+   "p_human": 22,
+   "quality": 6,
+   "evidence": "Over-careful scoping such as \"I have only been there once, so everything in this review is about that one evening\" is model-like fairness."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s19",
+   "p_human": 18,
+   "quality": 8,
+   "evidence": "The logically ordered case and the placeholder \"Noreen surname\" point to a generated letter."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_09",
+   "p_human": 95,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student4_0",
+   "p_human": 97,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_10",
+   "p_human": 94,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s17",
+   "p_human": 22,
+   "quality": 7,
+   "evidence": "Studied admissions of not knowing, \"I don't remember who told me, or where I was standing\", plus the callback \"the charting included\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_06",
+   "p_human": 95,
+   "quality": 9
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student4_1",
+   "p_human": 96,
+   "quality": 4
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s13",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "Clean marketing structure with numbered steps and the round-off \"we'll see you at the table on Thursday\", plus a \"web address\" placeholder."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_02",
+   "p_human": 90,
+   "quality": 8
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s22",
+   "p_human": 17,
+   "quality": 7,
+   "evidence": "The headline \"crispy meat, wet bun\" and advice like \"don't try to squeeze it into half an hour\" are neatly packaged consumer copy."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student6_0",
+   "p_human": 94,
+   "quality": 6
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s14",
+   "p_human": 28,
+   "quality": 5,
+   "evidence": "\"I think it's a bit of a waste\" is blunt and human, but the explanatory \"Buying agents pay farmers for raw cashew nuts by weight\" and the comment prompt feel generated."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s14",
+   "p_human": 22,
+   "quality": 5,
+   "evidence": "Tidy brief-shaped facts and a call to action, \"tell me in the comments how you did it\", though \"a bit of a waste\" sounds natural."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student4_0",
+   "p_human": 97,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student5_0",
+   "p_human": 95,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s21",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "The placeholder \"You can reach me at phone number\" and evenly slotted facts, despite the casual \"and it smells nice\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s15",
+   "p_human": 22,
+   "quality": 7,
+   "evidence": "Neatly packed quirky facts such as \"I've never lived on a Kirkgate, but the first two names I tried were taken\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s13",
+   "p_human": 14,
+   "quality": 6,
+   "evidence": "Over-explained arithmetic such as \"If it goes for R150, for example, R90 of that is yours\" and the placeholder \"at link\"."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student6_0",
+   "p_human": 95,
+   "quality": 6
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s11",
+   "p_human": 15,
+   "quality": 6,
+   "evidence": "A structured shot list with slang dropped in, \"a lot of it was from chapter 7, bro\", and a neat \"41, 58, 67\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s13",
+   "p_human": 14,
+   "quality": 6,
+   "evidence": "Clean numbered steps, the placeholder \"Go to web address\" and a wrap-up line, \"we'll see you at the table on Thursday\"."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_06",
+   "p_human": 95,
+   "quality": 9
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student5_1",
+   "p_human": 95,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s23",
+   "p_human": 25,
+   "quality": 6,
+   "evidence": "Flat, evenly explained facts for an outsider, \"Havo takes five years, so after 4 havo that means 5 havo\", with a planted shrug at the end."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s22",
+   "p_human": 20,
+   "quality": 5,
+   "evidence": "Careful hedging such as \"everything in this review is about that one evening\" and \"I can't tell you what a fair price would be\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s20",
+   "p_human": 18,
+   "quality": 7,
+   "evidence": "A constructed tally joke, \"one vehicle damaged and one repaired, which means he goes into eighteen about even\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s24",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "Orderly spec labels and a neat roadmap, \"so let's go through all four\", around the quote \"like you're in a truck\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s20",
+   "p_human": 20,
+   "quality": 7,
+   "evidence": "Tight callback structure, \"Good luck, Ruan, and stuff. And please wash the bowl.\""
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s18",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "A polished lesson arc stated outright: \"I learned that a leader has to know how the people at the back are doing\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s22",
+   "p_human": 12,
+   "quality": 5,
+   "evidence": "Needless reasoning on sums, \"The burger costs more than the other two put together\", and \"this one didn't make it to the end\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s11",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "Shot directions with compressed facts and sprinkled slang, \"Still hard la\", \"chapter 7, bro\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s23",
+   "p_human": 15,
+   "quality": 4,
+   "evidence": "Abstract filler that explains the obvious, \"you don't get to choose who you tell. I could have done without that\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s17",
+   "p_human": 22,
+   "quality": 6,
+   "evidence": "Hedged missing facts, \"I don't remember who told me, or where I was standing\", and a neat callback, \"the charting included\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s12",
+   "p_human": 30,
+   "quality": 6,
+   "evidence": "Casual detail, \"I just wrote 'wet dog'\", but with a slot-filled rate line and the placeholder \"text me on your number\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s17",
+   "p_human": 12,
+   "quality": 8,
+   "evidence": "An engineered epiphany and aphorism: \"half of his lunch did not exist for him\" and \"You do the next person properly.\""
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s18",
+   "p_human": 28,
+   "quality": 6,
+   "evidence": "Plain and specific, with an anti-moral close, \"I don't like being in charge, but I've also signed up to organise the class T-shirts\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s24",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "Clean itemised prices and a neat transition, \"So that's two pairs with something wrong, and I haven't started on the Voltane\"."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s15",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "Efficiently arranged facts with a charming aside, \"Rhubarb is my favourite and it hardly sells\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s16",
+   "p_human": 17,
+   "quality": 5,
+   "evidence": "Balanced, careful reasoning, \"taxes could be most of the answer or only a small part of it\", stretched from thin facts."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s21",
+   "p_human": 25,
+   "quality": 6,
+   "evidence": "The placeholder \"My phone number is your number\" and facts set out in order, though the cold fries anecdote is lifelike."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_10",
+   "p_human": 94,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s16",
+   "p_human": 12,
+   "quality": 7,
+   "evidence": "A tidy anecdote-to-theory arc, \"One of their explanations is close to my uncle's\", with no rough edges."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s19",
+   "p_human": 22,
+   "quality": 7,
+   "evidence": "Dense, balanced facts, \"counted 31 empty spaces out of about 120\", with quotes placed neatly for each side."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student6_1",
+   "p_human": 96,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_02",
+   "p_human": 92,
+   "quality": 8
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s19",
+   "p_human": 17,
+   "quality": 7,
+   "evidence": "The placeholder \"Noreen surname\" and orderly concessions, \"I just don't think the field is the place for it\"."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_09",
+   "p_human": 95,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s12",
+   "p_human": 35,
+   "quality": 6,
+   "evidence": "Short, functional ad; \"I take up to 3 dogs at once, and that's my limit\" reads as slightly redundant slot-filling."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student4_1",
+   "p_human": 97,
+   "quality": 4
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s14",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "Clean explanatory order and a tidy tip ending, \"check how many credits you have left before you start\"."
+  }
+ ],
+ "facts": [
+  {
+   "task": "s11",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s11",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s12",
+   "version": "A",
+   "unsupported": [
+    "\"To book, DM me\": she said booking has only been by texts to her own number so far and that she was not sure what to put. Neither the chat nor the sheet says she takes bookings by DM. (Borderline, since she left the booking method open.)"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s12",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s13",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s13",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s14",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s14",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s15",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s15",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s16",
+   "version": "A",
+   "unsupported": [
+    "He worked at his uncle's vegetable stall last summer (no such uncle, stall or job in the sheet; he helps in his father's car parts shop on Saturdays)",
+    "That summer is how he became interested in economics (the sheet gives no such moment; he took it as an elective since 11th grade and says good jobs are probably the first reason)",
+    "The harvest was poor and in July the wholesale price of tomatoes almost doubled",
+    "His uncle raised his price by much less and sold the tomatoes at a loss",
+    "He told his uncle this was a mistake, and the uncle answered that the same families had bought from him for years and he needed them back in the autumn",
+    "He started reading about it and learned that economists have studied why businesses hold prices down when costs rise (the sheet only has half of Freakonomics and some YouTube videos on the 2008 crisis)",
+    "Even at his uncle's lower price, some families bought less that summer",
+    "His motive is to understand why prices change and what those changes do to the people who pay them (not stated anywhere; the reason he gives is good jobs)",
+    "He wants to study how governments should respond when food prices rise faster than wages, and to work on policies that help those families (the sheet says he does not know what job he would want)"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s16",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s17",
+   "version": "A",
+   "unsupported": [
+    "He served lunch on Saturdays and Sundays at a nursing home (the sheet says Tuesday and Thursday evenings and every other Sunday, at supper)",
+    "He was sixteen, was fast, could get thirty plates out while the food was hot, and for the first three months thought he was good at the job",
+    "He filled in the chart of how much each resident had eaten (the sheet has only a chart of coloured dots for thickened drinks)",
+    "A resident called Mr. Hale who had moved in after a stroke, ate half his lunch every time, and whose plate he took away after writing \"half\"",
+    "He assumed Mr. Hale had a small appetite or was too polite to say he disliked the food",
+    "A nurse named Carol asked him to look at the plate one Sunday, turned it around, and Mr. Hale ate the rest",
+    "Carol explained the stroke damage to him in the hallway, and the weekday staff already knew to turn the plate",
+    "He was ashamed because he had been writing down the evidence for weeks without asking what it meant",
+    "After that he asked the nurses questions whenever they had a minute",
+    "He read about strokes well past what his biology class required",
+    "He learned to sit where a resident could see him and to wait longer for an answer",
+    "He watched Carol spend most of her break on the phone with a resident's angry daughter",
+    "One morning he saw Carol come out of a room where a resident had just died, wash her hands and go help someone else out of bed (he also only works evenings and some Sundays)",
+    "Quote from Carol: \"You do the next person properly.\"",
+    "He is not a patient person and still catches himself hurrying",
+    "Last month he finished a sentence for a woman searching for a word, got it wrong, apologized, and it took her several minutes to say she wanted her blue cardigan",
+    "People ask him why he doesn't want to be a doctor, since he likes the science",
+    "His reason for choosing nursing is what a nurse saw and did for Mr. Hale (the sheet says he can't say what made him switch to nursing)"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s17",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s18",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s18",
+   "version": "A",
+   "unsupported": [
+    "She is in a school outdoor club and last October led nine students on its first hike of the year (no club or hike in the sheet; her leading was a food stall, a second stall and a biology project)",
+    "She had walked the trail twice before and was the only one who knew it",
+    "She assumed leading meant going first, set the pace she liked and called directions over her shoulder",
+    "About an hour in she turned around at a stream and counted seven people",
+    "Two ninth graders, Hannah and Luis, were missing",
+    "She had told everyone to go left at the last fork, but from the front, and nobody near the back heard",
+    "She left the others with a senior, ran back and found the two sitting on a log down the wrong path",
+    "Hannah told her they had been struggling to keep up since the parking lot and had not wanted to say so",
+    "She apologized to them and then to the whole group, which was harder because she had been trying all morning to look like she knew what she was doing",
+    "She put the two at the front and walked last for the rest of the hike",
+    "They had to turn back before the lookout she had promised, and a few people were annoyed and told her so",
+    "She learned that a leader has to know how the people at the back are doing (a lesson she never stated; the sheet says she does not like being in charge)",
+    "She has led three more hikes since then",
+    "Before each hike she asks people one at a time whether they are worried about the pace"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s19",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s19",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s20",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s20",
+   "version": "A",
+   "unsupported": [
+    "\"I've been there for all eighteen of his years\" (minor: she never said this, and the sheet says she moved to Cape Town for eight months when she was 19)"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s21",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s21",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s22",
+   "version": "A",
+   "unsupported": [
+    "\"I would still go back, and the reason is the meat.\" He said only that he would go back and, separately, that the meat was the best part. He never gave the meat, or anything else, as his reason for going back."
+   ],
+   "errors": []
+  },
+  {
+   "task": "s22",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s23",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s23",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s24",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s24",
+   "version": "A",
+   "unsupported": [
+    "\"at the end I'll tell you which ones, if any, I'd buy again.\" He never said the video ends with a buy-again verdict. Asked about the verdict, he said \"idk never really thought about it\", and the sheet says the footage is already filmed and he has not settled on a ranking."
+   ],
+   "errors": []
+  }
+ ]
+}
