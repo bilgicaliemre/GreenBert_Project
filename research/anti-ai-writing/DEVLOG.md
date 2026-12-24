@@ -1952,3 +1952,28 @@ zero from a single checker is weak evidence; the gate used two.
 Version 3.1: 9 (0), 8 (0), 3 (0). Section 30 explains why these numbers say little.
 
 **Limits.** As in section 30: simulated people, judges from the same model family, no human reader yet. A blind page with five pairs went to the user.
+
+## 32. Version 3.1 released; versions become the names
+
+**Decision (the user's).** After seeing section 31, including the missed mark on quality and the split by kind of text, the user chose version 3.1 for everything and
+asked to keep 14.3 next to it for comparison. The number comes from the interview test series: 3.1 is newer than 14.3.
+
+**Names.** Several skills are called "anti-ai-writing", so the two are now named by version: `v3-1` and `v14-3` (a skill name cannot hold a dot). Both live in
+`.claude/skills/`. The description of `v3-1` makes it the default; `v14-3` runs only when it is asked for by name or for a comparison. The text of `v14-3` is unchanged
+apart from its name, description and title.
+
+**Changes to 3.1 after section 31.**
+- Example reviews and testimonials are written in full when asked. Version 3.1 as tested refused them; the user, who owns the skill, wants it to do what it is
+  asked. One line after the text says it is a sample and that a real customer's words should replace it before it goes up as a review. It still
+  adds no fact about the business that the user did not give.
+- Activity descriptions are written from the student's facts on request (before: only edited).
+- A personal essay without a stated conclusion ends on the last event, and no longer fills up with general knowledge.
+- A pointless aside is kept only in essays, stories, posts and speeches.
+
+**Check.** Eight requests, expected behaviour written first: 8 of 8, with example reviews (three requests) written at once. Two trigger checks on two
+models with 16 messages: every plain writing request went to `v3-1`, `v14-3` ran only when named, a comparison loaded both. A review of the edits found that hard rule 1 still
+forbade an invented customer, and the bike-chain essay (T5) was padded with facts about chains. Both rules were
+fixed and the eight requests run again: 8 of 8, no invented business fact. With "just write it" and very few facts, some general filler remains (four sentences in T5,
+five in T6); answering the questions is what avoids it. Results: `eval/results/v3.1/`.
+
+Still refused, as in 14.3: writing a science-fair entry, because ISEF's rules ban it.

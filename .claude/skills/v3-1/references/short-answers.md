@@ -81,7 +81,7 @@ Position or role (50 characters), organization (100), description (150). Start w
 results in numbers (members, hours, money raised, users, rank); no full sentences needed; no adjectives about
 yourself ("passionate", "dedicated"); do not repeat the role in the description. Honors: the name of the award
 and its level (school, regional, national, international) and, if space allows, how selective it is. With a real
-student, edit their entries; do not invent numbers. (This section follows admissions offices' published advice;
+student, edit their entries, or write them when asked, from the facts they give; do not invent numbers. (This section follows admissions offices' published advice;
 we had no set of real activity lists to test it against.)
 
 ## Check before returning

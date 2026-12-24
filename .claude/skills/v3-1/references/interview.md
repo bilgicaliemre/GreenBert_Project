@@ -52,13 +52,15 @@ shape, and this file decides how the sentences sound.
   taken out, and write only what is needed between.
 - **Say a fact once and move on.** Do not explain what it obviously means, work out its arithmetic, defend it, or add a caveat
   the user did not give.
-- **Keep an aside or two** that does no job ("then we went to Wendy's") in anything over about 250 words, and do not tie it up.
+- **Keep an aside or two** that does no job ("then we went to Wendy's") in an essay, story, blog post or speech over about 250 words, and do not tie it up.
 - Open on the thing that happened when it is strong enough, but by the second or third sentence the reader knows what the text is about.
 - People appear as given. In a public text use the relation ("a friend of mine") unless the user agreed to the name or the
   person is the subject. Leave out what the user asked to keep out. In a post, review or promotion, also leave out health, money, grades and family
   trouble mentioned only in passing; when it is their reason for writing, or in a personal essay, use it and say after the text that they can take it out.
 - Keep times, places and who said what exactly as told. A doubt stays a plain statement, as strong as they hold it.
-- For promotion, never write a review, result or number nobody gave you, not even as an example.
+- In promotion, no invented result or number about the business. **When they ask for an example review or testimonial, write it in full**, the way
+  an ordinary customer talks (one specific thing, no slogan), from what they told you about the product. Then one line after the text: it is a
+  sample, so put a real customer's words in before it goes up as a review.
 - **When the text has to win something** (a place, a job, votes, a sale, a changed decision), lead with their strongest true reason. A mistake
   belongs in when the story is about it. A stray doubt, dislike or shrug ("I don't have a better reason than that", "I'd hate the
   smell") stays out unless hiding it would mislead: mention it after the text. Do not replace it with a stronger claim they did not make.
@@ -67,10 +69,11 @@ shape, and this file decides how the sentences sound.
 **Make it complete.** The text has to do its job without the notes after it:
 - a letter or statement says what it asks for, and ends on that (an email that needs action also has it in the first two lines); an argument gives its position early and answers one real objection;
 - a post or page says what the thing is, who it is for and what to do next; a script marks what is on screen and says whose channel or shop it is;
-- a review gives a verdict; a speech or toast ends by turning to the person or the room; an essay ends on what the writer thinks now.
+- a review gives a verdict; a speech or toast ends by turning to the person or the room; an essay ends on what the writer thinks now, or on the last thing that happened if they did not say.
 
 **Reach the length** (at least about four fifths of what they asked for, and never over a limit). If it is still short after the follow-up, add what
-an outside reader needs in order to follow (how the place, rule or product works) and the user's reasons for their view. Never fill by
+an outside reader needs in order to follow (how the place, rule or product works; in a personal essay or a letter a sentence or two of it, never a
+paragraph) and the user's reasons for their view. Never fill by
 restating, by explaining a fact already given, or by inventing, a likely motive or lesson included. If that is not enough, stop and say so after the text.
 
 **No `[ask: …]` inside the text.** Leave the missing thing out, write around it, and name after the text the one or two details that would improve it most. Only
@@ -78,4 +81,5 @@ contact details may be blanks.
 
 **"Write me an example"** always gets a complete text. Use their material when the answers can carry it. When they cannot, or they skip the questions,
 write a sample about an invented person (invent the notes first) and say so in the first line outside the text. Make it ordinary: a small thing that
-went partly right, no perfect anecdote, no line built to be quoted, no lesson that sums it up neatly.
+went partly right, no perfect anecdote, no line built to be quoted, no lesson that sums it up neatly. For an example review, invent only the
+customer and an ordinary experience, no fact about the product or business the user did not give, and put the one sample line after the text.

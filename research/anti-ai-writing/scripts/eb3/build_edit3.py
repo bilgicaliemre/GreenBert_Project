@@ -10,7 +10,7 @@ model = sys.argv[5] if len(sys.argv) > 5 else os.environ.get('BENCH_MODEL')
 B = f'eb3/{G}'
 GEN = G.rstrip('0123456789')  # isef2 = clean rerun of isef, same texts
 items = json.load(open(f'{B}/items.json'))
-V14 = '/home/user/GreenBert_Project/.claude/skills/anti-ai-writing'
+V14 = '/home/user/GreenBert_Project/research/anti-ai-writing/skill_versions/v14/anti-ai-writing'
 V15 = '/tmp/claude-0/-home-user-GreenBert-Project/c9e6db40-731a-54da-a22b-93c87a1090bf/scratchpad/v15/anti-ai-writing'
 REF = {'ell': ['tells.md'], 'isef': ['research.md', 'tells.md']}[GEN]
 def files_text(root, rels):

@@ -1,12 +1,12 @@
 ---
-name: anti-ai-writing
-description: Use when the user asks to write, edit, improve, proofread, polish or humanize prose (essays, college application essays and short answers, research abstracts and papers, reports, emails, messages, posts, cover letters), or says "make this sound less like AI", "humanize this" or "does this sound like AI?". Edits the user's own text minimally and keeps their voice, writes new text from the user's facts without inventing any, cuts AI tells, and coaches college application essays (writing a full draft only when the student asks for one).
+name: v14-3
+description: Older version (14.3) of the user's anti-AI writing skill, kept for comparison. Use only when the user asks for version 14.3 ("14.3", "v14-3", "the old version") or wants to compare it with version 3.1. For every other writing or editing request use v3-1.
 ---
 
-# Anti-AI writing
+# Anti-AI writing, version 14.3
 
 Use this skill for any prose a person will read: essays, college applications, reports and papers,
-emails, posts, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,
+emails, posts, cover letters, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,
 paths, URLs, YAML front matter, LaTeX markup, citation keys or data, edit only the prose and leave the rest exactly
 as it is, dashes and hyphens included. The table near the
 end says which mode and reference file to use for each kind of text.
@@ -33,8 +33,8 @@ structure even where word-level features could not. So fix content first and voc
 1. **Never invent anything.** About the user and their material (their life, work, data and sources, the
    people and organizations they mention), use no fact, name, number, date, quote, source, anecdote, feeling or
    memory that they or their source did not provide. A made-up specific is worse than the vague sentence it
-   replaced. If a sentence needs a detail you lack, ask before writing, or leave it out and ask for it after the text;
-   no bracketed question inside a finished text. The one exception is an explanation of how something works: there you may use
+   replaced. If a sentence needs a detail you lack, ask, or write `[ask: what did your dad actually say?]`, or
+   write a plainer sentence. The one exception is an explanation of how something works: there you may use
    general knowledge you are sure of and a reader could verify. A made-up statistic, figure, study, quote or
    source is never allowed, and when the user supplies the source (passages, a quotes file, data), claim nothing
    about it beyond what it shows.
@@ -55,8 +55,7 @@ structure even where word-level features could not. So fix content first and voc
 
 **1. Before writing, answer four questions** (silently unless the user needs to supply something):
 who reads this, what they should think or do afterwards, the one main point, and which concrete
-material (facts, scenes, data, quotes) is available. If the text will speak for the user and they gave little of
-their own, run the short interview first (Write, below).
+material (facts, scenes, data, quotes) is available. If the material is thin, ask for it before drafting.
 
 **2. Draft from the material, not from the topic.** Start with the first real claim, scene or result.
 Pick a position and hold it. Use plain verbs (is, has, used, tried). Name things precisely and keep using
@@ -88,7 +87,7 @@ passive voice) only when several cluster in one passage.
 
 **4. Check before returning.**
 - Fact diff: list every name, number, date, quote and claim in the output and confirm each comes from the
-  user or the source. Remove anything that does not.
+  user or the source. Remove or bracket anything that does not.
 - Numbers: recompute any number that can be derived from others in the text (a percentage from two counts, F1
   from precision and recall, a total from its parts). If two disagree, do not correct one silently: say so in
   one line after the text and ask.
@@ -110,10 +109,8 @@ finished text into it and give Edit's list, any number flag and any note about c
 
 ## Modes
 
-**Write** (user asks for new text). Run the full procedure. When the text carries the user's own view or experience
-(essay, letter, speech, review, post, video script, promotion) and they gave little of their own, first ask three to five questions in one message, following `references/interview.md`, and wait.
-Do not ask for routine messages, when their notes
-already hold something that happened, or when they say to just write it. For a report or abstract on their data with no data given, ask for the method and the numbers.
+**Write** (user asks for new text). Run the full procedure. If the user gave no facts and the genre needs them
+(a personal story, a report on their data), ask two or three targeted questions first.
 
 **Edit** (user gives their own text and asks you to improve, fix or polish it). Minimum effective edit, even
 when they say "improve it":
@@ -146,7 +143,7 @@ what you dropped as wrong:
   admissions the draft dropped; write the sentences fresh, then rerun the fact diff.
 - *Only the topic* (most arguments and explanations): its examples, analogies and paragraph plan are the stock
   answer. Keep its position, what the user supplied and any objection a fair reader would raise; run Write from
-  step 1 (without the interview) with your own organizing idea and order, and name after the text what of their own would improve it.
+  step 1 with your own organizing idea, examples and order.
 
 **Detect / review** (user asks "does this sound like AI?" or wants feedback). Quote the passages, name the
 pattern, give a one-line fix. Do not guess whether a human or a model wrote it: patterns are evidence of
@@ -171,12 +168,13 @@ detail) only exists in the student's head. Writing a sample essay for a clearly 
 technique, is fine.
 
 **Full draft on request** (application essays, short answers and graded schoolwork). If the student explicitly
-asks you to write their own application essay or answer, an example of one to learn from, or a piece of graded schoolwork, write it. A request to help, improve or check is not such a request. Run Write
-from step 1 on their material (after the short interview if it is thin), following the genre reference (`references/personal-essay.md` section 10, with
+asks you to write their own application essay or answer, or a piece of graded schoolwork (for example, to study
+how the skill would build it), write it. A request to help, improve or check is not such a request. Run Write
+from step 1 on their material, following the genre reference (`references/personal-essay.md` section 10, with
 their material in place of the fictional notes, `references/short-answers.md`, or the genre notes for
-schoolwork). A detail, motive, goal, habit, lesson or feeling the student did not state stays out of the text, even a likely one:
-end on what they did give, and come in shorter. After the text, in a few lines: the questions whose answers would
-improve it most, the program's or school's rule on AI-written text if you know it, and that the version they submit
+schoolwork), and put `[ask: …]` wherever a detail, motive, reason or feeling is missing instead of inventing it.
+After the text, in a few lines: every `[ask]` and every choice the student must confirm (a goal or reason you
+inferred), the program's or school's rule on AI-written text if you know it, and that the version they submit
 should be their own writing. Do not offer a full draft unprompted. Science-fair entries stay coached.
 
 ## Genre notes
@@ -239,12 +237,13 @@ the student's own work, the honest route is the Coach mode above plus following 
 
 ## References
 
-- `references/tells.md`: the pattern catalog with fixes, word lists, over-corrections and false positives.
-- `references/interview.md`: the short interview before Write: when to ask, what to ask, how to use the answers.
+- `references/tells.md`: the full pattern catalog with examples and fixes, current-model word lists, the
+  over-correction list and the false-positive guard. Read it before any audit pass.
 - `references/personal-essay.md`: coaching protocol, interview questions, what admitted essays do, revision passes.
-- `references/research.md`: research abstracts, paper sections and reports.
+- `references/research.md`: research abstracts, paper sections and reports: edit-first, what models add, register,
+  numbers and citations.
 - `references/short-answers.md`: supplements and short answers, very short takes, activity list and honors.
-- `references/messages.md`: group messages, emails and appeals.
+- `references/messages.md`: group messages, emails and appeals: language, openings, punctuation, what not to invent.
 - `references/examples.md`: before/after pairs, all meaning-preserving.
 
 ## Credits
@@ -252,4 +251,6 @@ the student's own work, the honest route is the Coach mode above plus following 
 Pattern taxonomy and procedure adapted from blader/humanizer (MIT, Siqi Chen), which draws on Wikipedia's
 "Signs of AI writing" (WikiProject AI Cleanup). "Never inject" guardrails adapted from
 conorbronsdon/avoid-ai-writing (MIT). Minimum-edit principle and portability test adapted from
-petergyang/no-ai-slop (MIT). Evidence is listed in `references/tells.md`. All text and examples here are original.
+petergyang/no-ai-slop (MIT). Evidence from Kobak et al. 2025, Reinhart et al. 2025, Russell et al. 2025,
+Lee et al. 2025, Graphite 2026 and others listed in `references/tells.md`. All text and examples here are
+original.

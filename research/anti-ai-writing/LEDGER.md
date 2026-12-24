@@ -326,3 +326,5 @@ interview version reaches the length asked for. Outside example essays it sounds
 Example essays split: 24 to 0 on sounding human, 4 to 20 on quality. The difference a reader notices is the story. v14.3: "Mr. Hale ate half his lunch every
 time" and a nurse who turns the plate. Version 3.1, from what the student really said: "Julieta got annoyed with me, because there was a queue and I
 was the only person giving change." The second one is what a student writes, and it still needs the student to say why it mattered.
+
+**Outcome.** The user chose version 3.1 as the default (`v3-1`) and keeps 14.3 as `v14-3` for comparison (DEVLOG section 32).
