@@ -1,0 +1,12 @@
+# Interview notes: Wren, 16, fictional student (spoken answers, typed up by a counselor)
+- Family moved from Baton Rouge to Fargo in January of ninth grade. Dad's job, wind turbines. She had never owned a real coat.
+- She has kept a daily weather log since the third day: temperature, wind, sky, one sentence. 2 notebooks full. "At first it was a list of complaints, basically."
+- First entry: "minus 19. Sky white. I hate this." She was lonely and angry with her parents. Didn't speak to her dad for most of February. "I'm not proud of that. He was eating dinner by himself in the garage some nights because of how I was."
+- Read Laura Ingalls Wilder's The Long Winter because the librarian, Mrs. Haugen, handed it to her as a joke. Read it in two nights. Then read it to her little brother, Cass, 7, who has now memorized parts.
+- Mrs. Haugen told her the National Weather Service takes volunteers who measure snow and rain. She signed up in tenth grade. Goes out at 7 a.m. every day with a gauge and a ruler. Station is in the yard, next to the propane tank.
+- She faked eleven days of data in December when she had the flu and then just didn't feel like it. Wrote in zeros and guesses. "Then there was a story about how dry December was. I don't know that my zeros did that, there's lots of stations. But I felt awful." She emailed the coordinator and had them deleted. He wrote back, "Thanks. Happens. Wear a hat."
+- She misses thunderstorms. "Real ones. Here everyone's so proud of the cold."
+- Dad's knee got hurt on a tower in the spring. She was terrified when the phone rang. He's fine. They do the 7 a.m. reading together now while he's off work. They don't talk much.
+- She might want to study atmospheric science, or be a librarian. 
+- What she thinks now: "I used to think writing it down was how I got through living here. I think now it's how I started living here." 
+- Doesn't know if she'd call Fargo home. "Ask me in July."

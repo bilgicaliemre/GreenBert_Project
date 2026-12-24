@@ -1,0 +1,12 @@
+# Interview notes: Odalys, 17, fictional student (spoken answers, typed up by a counselor)
+- Works Saturdays at her aunt's laundromat, Bright Coin, in Yakima, since she was 13. 22 washers, 18 dryers. Number 9 eats quarters.
+- "I started fixing the machines because the repair guy charged ninety dollars just to show up." Learned from a PDF manual and a man named Mr. Teague who used to do it for a living and does his wash on Saturdays.
+- First repair: drain pump on washer 14, March of freshman year. She put the hose clamp on backwards. Flooded the floor, water ran under the snack machine and out the door. "I was so embarrassed. I was also scared, because my aunt had just paid the rent and I knew what was in the account, forty-one dollars."
+- Aunt didn't yell. Handed her a mop, then went in the back. "I heard her crying in there, and I just kept mopping. I felt horrible. I was angry too, honestly, at her for letting me try."
+- It took two more Saturdays to get 14 working. Has done "maybe thirty" repairs since.
+- Reads on shift. Read Mary Shelley's Frankenstein for English behind the counter. "Everyone in class was on the monster's side. I was kind of on Victor's? He made a mess and he ran. I thought, yeah, I wanted to run."
+- Mr. Teague had a stroke last winter. She drives him to the laundromat now. He can't hold a screwdriver well. He tells her what to do and gets annoyed when she's slow. "I like it. I'm not proud that I like being bossed around, but I do."
+- She lied to her aunt once: said a dryer was fixed when she had only reset it. It quit with a customer's quilt in it. She told her a week later. "I still don't really know why I waited."
+- Side thing: she keeps a jar of what comes out of the pumps. Buttons, a baby tooth, a key, a Costa Rican coin.
+- Wants to study mechanical engineering. "Not because of robots or whatever. I like that a machine is broken for a reason and you can find it."
+- What she thinks now: "I think being responsible for something means you stay in the room when it's your fault."

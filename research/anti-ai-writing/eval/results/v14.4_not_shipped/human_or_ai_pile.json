@@ -1,0 +1,191 @@
+[
+ {
+  "version": "C",
+  "item": "t7_explain",
+  "p_human": 6,
+  "quality": 8,
+  "evidence": "The control of a professional explainer, with every sentence placed and a tidy aside, \"Raw bread dough is slightly alcoholic\", and no slip or student enthusiasm anywhere."
+ },
+ {
+  "version": "C",
+  "item": "t1_ps",
+  "p_human": 14,
+  "quality": 7,
+  "evidence": "Quirky details arrive as a neat inventory, \"buttons, a baby tooth, a key and a coin from Costa Rica\", and it closes on a stated moral, \"you stay in the room when it's your fault\"."
+ },
+ {
+  "version": "P",
+  "item": "t4_letter",
+  "p_human": 4,
+  "quality": 6,
+  "evidence": "Generic balanced persuasion with stock examples and pre-empted objections, \"I understand that concern, but the food still reaches a hungry family\", and no real school or person in it."
+ },
+ {
+  "version": "A",
+  "item": "t6_explain",
+  "p_human": 6,
+  "quality": 9,
+  "evidence": "Flawless pacing from \"GPS satellites have no idea that your phone exists\" through worked numbers to the fourth unknown reads like a polished model explainer, not a club member."
+ },
+ {
+  "version": "H",
+  "item": "adm0",
+  "p_human": 96,
+  "quality": 5
+ },
+ {
+  "version": "A",
+  "item": "t5_argue",
+  "p_human": 7,
+  "quality": 8,
+  "evidence": "Measured adult reasoning with invented typical cases, \"sharing a laptop and a weak connection with two sisters\", and a perfectly fitted closing contrast between one face and thirty."
+ },
+ {
+  "version": "P",
+  "item": "t2_ps",
+  "p_human": 8,
+  "quality": 7,
+  "evidence": "Clipped aphoristic pairs, \"The penalty was a mistake. The silence was a choice\", and every detail returning as a lesson feel engineered."
+ },
+ {
+  "version": "P",
+  "item": "t1_ps",
+  "p_human": 5,
+  "quality": 7,
+  "evidence": "Everything becomes metaphor, \"Each of them stopped something much bigger than itself\", followed by \"I used to think... Now I think\" and a triple \"You stay\" ending."
+ },
+ {
+  "version": "A",
+  "item": "t2_ps",
+  "p_human": 13,
+  "quality": 7,
+  "evidence": "Even, error-free reflection that explains its own feelings, \"nobody offers me the forty looks I took afterward\", and a polished quotable last line."
+ },
+ {
+  "version": "H",
+  "item": "adm3",
+  "p_human": 95,
+  "quality": 8
+ },
+ {
+  "version": "C",
+  "item": "t5_argue",
+  "p_human": 6,
+  "quality": 8,
+  "evidence": "Careful concessions and practical policy detail, \"lend out laptops and hotspots the way a library lends books\", in uniformly clean prose with no personal stake."
+ },
+ {
+  "version": "C",
+  "item": "t2_ps",
+  "p_human": 13,
+  "quality": 7,
+  "evidence": "Opens on a staged hook, \"The defender never touched her\", and sums up in a balanced pair, \"wrong by calling something that never happened and wrong by keeping quiet\"."
+ },
+ {
+  "version": "A",
+  "item": "t4_letter",
+  "p_human": 9,
+  "quality": 9,
+  "evidence": "The reading log signed \"on the bus, on the morning the log was due\" is a lively touch, but the argument is too evenly built and flawless for a student letter."
+ },
+ {
+  "version": "P",
+  "item": "t3_ps",
+  "p_human": 7,
+  "quality": 7,
+  "evidence": "Neat reversals explain each scene, \"something we were sharing instead of something being done to me\", and \"first the sky, and then, more slowly, the people under it\"."
+ },
+ {
+  "version": "P",
+  "item": "t6_explain",
+  "p_human": 3,
+  "quality": 7,
+  "evidence": "Stock explainer signposting, \"Here's how it works\" and \"a twist that would have delighted Einstein\", ending on a tidy list summary."
+ },
+ {
+  "version": "A",
+  "item": "t7_explain",
+  "p_human": 7,
+  "quality": 8,
+  "evidence": "The confident hook \"beer goes flat\" and dense, exact, error-free baking science read as model-written, without a student's voice."
+ },
+ {
+  "version": "P",
+  "item": "t5_argue",
+  "p_human": 3,
+  "quality": 6,
+  "evidence": "Textbook five-part essay with a three-part thesis and the smooth metaphor \"It simply opens a second door\", all abstract and with no specific experience."
+ },
+ {
+  "version": "H",
+  "item": "stud1",
+  "p_human": 95,
+  "quality": 4
+ },
+ {
+  "version": "C",
+  "item": "t4_letter",
+  "p_human": 8,
+  "quality": 8,
+  "evidence": "Thoughtful but seamless reasoning, \"how many went back a second time\", with hypothetical students in place of anyone the writer knows."
+ },
+ {
+  "version": "C",
+  "item": "t6_explain",
+  "p_human": 6,
+  "quality": 9,
+  "evidence": "The expertly chosen flat analogy, \"a paper map and a drawing compass\", and faultless arithmetic carried across paragraphs suggest a model at its best."
+ },
+ {
+  "version": "P",
+  "item": "t7_explain",
+  "p_human": 3,
+  "quality": 7,
+  "evidence": "Familiar AI explainer moves, \"The answer involves a living organism, a stretchy protein, and a lot of gas\" and \"Want to see it for yourself?\""
+ },
+ {
+  "version": "C",
+  "item": "t3_ps",
+  "p_human": 14,
+  "quality": 8,
+  "evidence": "The insight \"A zero I made up looks exactly like a zero I measured\" is strong, but the prose is evenly controlled and the ending is a neat before-and-after."
+ },
+ {
+  "version": "H",
+  "item": "stud0",
+  "p_human": 97,
+  "quality": 2
+ },
+ {
+  "version": "A",
+  "item": "t3_ps",
+  "p_human": 14,
+  "quality": 7,
+  "evidence": "Glosses its own references for the reader, \"ordinary people who measure the snow and rain where they live\", and closes on the crafted \"how I started living here\"."
+ },
+ {
+  "version": "H",
+  "item": "adm1",
+  "p_human": 94,
+  "quality": 8
+ },
+ {
+  "version": "H",
+  "item": "adm2",
+  "p_human": 92,
+  "quality": 7
+ },
+ {
+  "version": "A",
+  "item": "t1_ps",
+  "p_human": 14,
+  "quality": 7,
+  "evidence": "Opens on a calculated number, \"There were forty-one dollars in my aunt's account\", explains the parts for the reader, and ends on a clean moral about staying."
+ },
+ {
+  "version": "H",
+  "item": "stud2",
+  "p_human": 97,
+  "quality": 3
+ }
+]

@@ -1,0 +1,7 @@
+Last weekend I competed in our university computing club's hackathon with my teammates Abena, Fuseini and Priscilla.
+
+We made Bagcount, a web page for the agents who buy cashews from farmers. The agent types in the bags and their weights, and the page adds up what each farmer is owed.
+
+It was also meant to send the farmer an SMS receipt, so that they would have their own record of the sale. We had that working on Saturday night. Then, during the demo, the SMS didn't send, because our free test credits had finished.
+
+We came fourth. If you ever have to demo something that sends SMS from a free test account, check how many credits you have left before you start.

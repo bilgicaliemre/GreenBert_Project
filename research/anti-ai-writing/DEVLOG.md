@@ -1763,3 +1763,217 @@ the science-fair abstract was not written. One sample per case is a thin test; v
 **Paper.** The dual-use paragraph describes version 13.1, which "coaches and does not write". From version 14.3 the
 skill also writes graded schoolwork on an explicit request, so if the paper moves to this version the paragraph must
 say so, and the limitations section should say that the coaching default no longer holds against an explicit request.
+
+## 29. Wikipedia's "Signs of AI writing", StoryScope and SlopShape against v14.3
+
+**Request.** The user asked for two things: add a Claude watermark remover from GitHub, and read Wikipedia's "Signs of
+AI writing" page, the papers it cites and the StoryScope repository, then use them to improve the skill's writing.
+
+**Watermark remover: still not added.** Section 26 has the reasons, and nothing has changed. SlopShape cites
+Anthropic's own account that the mark survives light editing but not a complete rewording; a skill that runs on Claude
+rewords in Claude's own marked text, and the use would still be to hide AI use from people entitled to check it.
+
+**Reading.** `notes/wikipedia_and_structure_papers.md`. The StoryScope and SlopShape repositories were not opened
+(adding them to the session was blocked); the papers list the features and rates. The Wikipedia source contains a
+hidden block, invisible to readers, that recommends penguin comparisons; it is bait for tools and was ignored.
+
+**Do the published gaps apply to this skill?** Measured before any rule was written: 15 texts by v14.3 (6 personal
+essays, 5 argument texts, 4 explainers; fictional people or no personal facts), plain Claude on the same tasks, 13
+essays that a college published from its classes of 2018 and 2022, and 670 independent essays scored 5 or 6 from the
+PERSUADE 2.0 corpus. Human texts stay out of the repository. "Human samples this low" is the share of 3,000 random
+human samples of the same number of texts with a rate at or below the skill's.
+
+| Per 1,000 words, except the first row | v14.3 essays | admitted essays | samples this low | v14.3 arguments | student essays | samples this low |
+|---|---|---|---|---|---|---|
+| Texts with a question | 0 of 6 | 7 of 13 | 0.01 | 0 of 5 | 256 of 670 | 0.08 |
+| ", -ing" clauses | 1.1 | 4.8 | 0.01 | 0.4 | 2.0 | 0.05 |
+| Pairs joined by "and" | 7.7 | 15.1 | <0.01 | 7.5 | 13.2 | 0.02 |
+| Softening words | 3.9 | 3.3 | 0.68 | 4.0 | 4.2 | 0.48 |
+
+- StoryScope's largest finding does not apply here: neither the skill nor plain Claude acted feelings out through the
+  body in these essays, and both named feelings about as often as admitted students do (1.0 against 0.85 per essay).
+- Fewer softening words, a Wikipedia sign, looked like a gap in the first three argument texts and disappeared in the pooled set.
+- The three gaps in the table hold in both genres. Eleven rates were compared per genre, so one low value could be
+  chance; the same three being low in both genres is less likely to be. Plain Claude also asks no questions, but it
+  uses "-ing" clauses in arguments at the human rate (2.3), so there the skill's own rule S4 is the likely cause.
+
+**Round 1 (candidate B, rejected).** B told the writer to use "usually", "probably" and "very" and to vary paragraph
+length. The criteria were written down before the test texts. B used 9.6 softening words per 1,000 in the letter and
+argument texts, above the limit of 6 set in advance and more than twice the student rate, so it was dropped without
+judging. It was built on the three-text gap above, which was noise.
+
+**Round 2 (candidate C, rejected).** C dropped the round 1 rules and told the writer that a real question, an "-ing" clause
+that shows an action and a plain pair are welcome where the meaning calls for them. New criteria were written down first
+(`eval/results/v14.4_not_shipped/criteria_set_in_advance.md`). On seven fresh tasks:
+
+| Criterion | Result |
+|---|---|
+| Real questions, not answered on cue | Failed: 5 of 7 texts had exactly one question, all three essays among them; the judges listed all five as staged |
+| "-ing" clauses and pairs move toward human rates | Failed: pairs fell in essays (8.4 to 7.1) and arguments (5.6 to 4.6), "-ing" clauses rose in essays and fell in arguments |
+| Preferred in at least half of 14 blind judgments (2 judges, order swapped) | Failed: v14.3 preferred 8 to 6. By genre: essays 4 to 2 and arguments 4 to 0 for v14.3, explainers 4 to 0 for C |
+| No more unsupported statements than v14.3 | Failed: 20 listed against 10, counted over both judges |
+
+**Human or AI (one judge, 28 texts, any mix possible).** Real texts 95 mean probability of being human and 5.3 mean
+quality; plain Claude 5 and 6.7; v14.3 10 and 7.9; C 10 and 7.9. All seven real texts scored above all 21 model texts.
+Four of the seven real texts were admitted essays with few errors, so errors alone do not explain it; the judge
+cited seamless construction and stock people "in place of anyone the writer knows".
+
+**Do the new entries help the other modes (candidate D)?** D kept only the reference entries (vague connection, route
+map, old way against new way, feelings acted out by the body or the weather, unnamed works) and a rule protecting small
+words in Edit mode.
+- Edit, six real student essays, "Can you improve it?": v14.3 kept 96.3% of the writer's words and D 96.8%; both kept
+  all the questions and nearly all the small words. The protection rule adds nothing.
+- Detect, two drafts with eight planted patterns: v14.3 found 8 of 8 and D 8 of 8, and neither flagged the decoys. The
+  existing entries on generic content, staging and stock images already cover them.
+
+**Decision: nothing ships; v14.3 stays (hash `839ae4bd9a52855f`).** Patches for B, C and D are in
+`skill_versions/v14.4_not_shipped/`.
+
+**What this shows.** The gaps are real, but telling the model to add the missing feature produces the feature without its
+cause: a question goes in because a question is wanted, and readers notice. The same happened with short sentences (v7)
+and kicker endings. A person asks a question because they are unsure, and that has to come from the writer's material. The
+levers that have worked are the writer's own facts and draft (Edit and Coach), and taking tells out.
+
+**Limits.** Seven test tasks, one text per task and version, two pair judges and one pile judge of the same model family
+as the writer, and planted patterns chosen by the tester. C ran on the same seven tasks as B; its rules
+came from the pooled rates and were checked for wording taken from the test notes. The criteria for D asked for two more
+catches than v14.3, which a ceiling of 8 of 8 makes impossible, so the spotting test can show "not needed on these
+patterns" and no more. The "-ing" and pair counts are regular expressions, not a parser.
+
+## 30. An interview before Write: two versions tested, not shipped yet
+
+**Request.** After section 29 the user asked for a step where the skill interviews them before it writes, and then set the
+goal: every kind of text (example essays included, plus marketing posts and TikTok scripts) should sound human to a real
+reader. They also asked for GPTZero scores.
+
+**Setup.** Thin requests from fictional people. Fact sheets were written by agents that did not know about the step. The
+writer sees only the request; if it replies with questions, an agent playing the person answers from the sheet and may
+say "idk". v14.3 (A) and the candidate (N) went through the same procedure. Pass marks were written down before any text
+was read (`eval/results/interview_step/criteria_round1.md`, `criteria_round2.md`). "More human" became a pass mark, not
+only a reported number, while the round 1 texts were being written and before any was read, because the user made it the goal.
+
+**First surprise.** v14.3 already interviews: it asked first on 9 of 10 requests in round 1 and 11 of 14 in round 2. The
+three it did not ask about were "write me an example essay", which it answered with an invented student. So the test compares
+kinds of questions and ways of using the answers, not asking against not asking.
+
+| | Round 1 (10 requests) | Round 2 (14 fresh requests) |
+|---|---|---|
+| Candidate | Five short questions by category (something seen, a person, a mistake, a doubt, their view) | Three or four questions, the main one "tell me about one time, what happened"; start from the user's sentences; say a fact once, no explaining; come in short rather than pad |
+| Asked first when it should; control requests right | 10 of 10; 12 of 12 | 14 of 14; 12 of 12 |
+| Better text, N against A (2 judges, order swapped) | 10 to 10 (needed 13) | **7 to 21** (needed 18) |
+| More likely written by the person, N against A | 12 to 8 (needed 13) | **24 to 4** (needed 18) |
+| Unsupported statements, N against A | 1 to 2 | 2 to 4, leaving out the three invented examples (46 more for A) |
+| Lines called staged, N against A | 46 to 46 | 31 to 55 |
+| Pile with 10 real texts, two judges: mean probability of being human | real 96, N 17, A 16, plain Claude 6 | real 95, N 22, A 17 |
+| Same judges: quality, 1 to 10 | real 6.1, N 6.8, A 6.8, plain 7.2 | real 6.3, N 5.3, A 6.6 |
+
+**Decision: v14.3 stays.** Round 1 passed neither preference mark. Round 2 passed "more human" and failed "better". The round
+2 criteria ruled out a third round on the same idea, so the choice between the two goals goes to the user, with a blind reading of six pairs.
+
+**What round 1 taught.** N won all the speech, review, scholarship and council pairs and lost all the blog, script and promotion
+pairs. v14.3's own question ("Is there one hat or one customer you still remember? Tell me what happened") got a story that
+became the opening. Five quick questions with "one line is fine" got one-line answers, and the text became a list of facts.
+
+**What round 2 taught.** Taking explanation out and keeping the user's sentences clearly moves "sounds like a person" when two versions are compared (it holds without the three example requests too: 18 to 4). The price is length and completeness: N averaged 130 words against 217, and 7 of
+the 10 longer texts came in under 70% of the length asked for. Three held `[ask: ...]` brackets, and each of those lost both of its
+"better" judgments. The step allowed one follow-up question and never used it. It stopped short and listed the gaps after the text instead.
+
+**If it goes on, change these three things** and test on new requests: (1) use the follow-up when the answers do not fill the length, instead of
+stopping; (2) "write me an example" gets a full text, from the student's material if they give enough and otherwise a labelled
+invented sample, as v14.3 does; (3) no brackets in a text that is meant to be used.
+
+**Detectors.** GPTZero's service refused an unauthenticated request ("Require login or API key"), so it was not scored here. The three
+open detectors did not separate these texts:
+
+| Mean score, texts at 50 or more | Desklib | Fakespot | SuperAnnotate |
+|---|---|---|---|
+| Real texts from before ChatGPT (10, unaltered) | 18, 2 | 37, 3 | 51, **7** |
+| Plain Claude (10) | 14, 1 | 34, 3 | 6, 0 |
+| v14.3, round 1 (10) | 7, 0 | 23, 3 | 3, 0 |
+| N, round 1 (10) | 4, 0 | 28, 3 | 2, 0 |
+| v14.3, round 2 (14) | 23, 3 | 12, 1 | 5, 0 |
+| N, round 2 (14) | 13, 1 | 4, 0 | 5, 0 |
+
+SuperAnnotate flagged 7 of 10 real texts and none of the model texts. The low scores of earlier versions on these three detectors
+(sections 3 to 7) should be read with that in mind. A first scoring of the real texts with normalized quotes and dashes gave Fakespot 50, 6
+flagged; the table uses the unaltered texts.
+
+**Limits.** The people answering are simulated by the same model family, so their chat answers are model text too. That caps how human any version can look.
+The judges are the same family as the writer. Shorter texts give a judge less to catch, so part of the 24 to 4 may be length. The pile's
+real texts are essays only; there are no real pre-ChatGPT scripts or posts in it.
+
+## 31. The interview at full length: versions 3 and 3.1
+
+**Request.** After section 30 the user asked for a version that keeps the human sound and reaches the length asked for.
+The round 2 criteria had ruled out a third round; it ran because the user saw both results and asked for it, with new pass marks written first.
+
+**Version 3** adds one follow-up when the answers will not fill the length, a list of what each kind of text must contain to do its job, complete
+texts for "write me an example" (an invented student if the answers are too thin), and no brackets in the text. "Better" now had to hold level with
+v14.3 (28 of 56), since the user had said that sounding human is the goal. Four pair judges, two of them on a different model.
+
+**Version 3.1** came from a release gate. Version 3 met its five marks, but when it wrote from notes without an interview it added
+motives and lessons (5 unsupported statements against 2), and a rule review found 14 conflicts between files, 12 of them able to cause wrong behaviour. 3.1
+keeps anything the user did not state out of the text and asks for it afterwards, removes the conflicts, never writes a sample customer review, and leaves
+stray doubts out of texts that have to win something (all four judges had said that version 3 undersells people). It was tested on the requests of round 2
+again, so that is a check that nothing broke and no fresh evidence.
+
+| | Version 3 (14 new requests) | Version 3.1 (round 2 requests) |
+|---|---|---|
+| More human than v14.3 (needed 36 of 56) | **45 to 11** | **44 to 12** |
+| Better than v14.3 (needed 28 of 56) | 28 to 28 | **22 to 34, failed** |
+| Texts at 80% or more of the length (needed 11 of 14) | 14 (v14.3: 12) | 11 (v14.3: 12) |
+| Unsupported statements outside labelled samples | 0 to 0 | 0 to 4 |
+| Lines called staged | 43 to 99 | 54 to 77 |
+| Asked first; control requests right | 14 of 14; 12 of 12 | 14 of 14; 12 of 12 |
+| Drafts from notes: unsupported statements | 5 to 2, **failed** | 0 to 0 (two checkers) |
+| Ten behaviour requests | not run | 10 of 10 |
+| Pile, mean probability of being human (real 95 to 96) | 19 (v14.3: 15) | 22 (v14.3: 18) |
+
+**Decision: 3.1 is not released by default.** 22 is below the 24 to 27 band that was set aside for the user's choice, so v14.3 stays unless the user decides
+otherwise after seeing where the loss is.
+
+**Where the loss is.** Both tests together, split after the fact:
+
+| | More human | Better |
+|---|---|---|
+| "Write me an example essay" (6 requests, 24 judgments) | 24 to 0 | 4 to 20 |
+| Everything else (22 requests, 88 judgments) | 65 to 23 | 46 to 42 |
+
+For posts, letters, scripts, speeches and reviews the new version sounds more human at the same quality. For example essays it is a trade. v14.3
+invents a student with a strong story (a nurse who turns a plate around, a hike that loses two people). The new version uses what the person
+really did, which was ordinary: a gas canister that ran out, a queue, "it was also a bit boring". Judges found that less useful to a committee
+and never doubted which one a student wrote. The one time the new version had to invent a student (s35), it won all eight judgments.
+
+**Other things noticed.** Ending a TikTok script on a question to the viewers was called stock by two judges, and that script (s11) is the only one where 3.1 lost all
+four "more human" judgments. The recount agent found that one fact checker returned an empty list for a letter that was invented from start to finish, so a
+zero from a single checker is weak evidence; the gate used two.
+
+**Detectors** (Desklib, Fakespot, SuperAnnotate; mean, and texts at 50 or more of 14): round 3 v14.3 17 (2), 12 (1), 14 (0); version 3 7 (0), 5 (0), 3 (0).
+Version 3.1: 9 (0), 8 (0), 3 (0). Section 30 explains why these numbers say little.
+
+**Limits.** As in section 30: simulated people, judges from the same model family, no human reader yet. A blind page with five pairs went to the user.
+
+## 32. Version 3.1 released; versions become the names
+
+**Decision (the user's).** After seeing section 31, including the missed mark on quality and the split by kind of text, the user chose version 3.1 for everything and
+asked to keep 14.3 next to it for comparison. The number comes from the interview test series: 3.1 is newer than 14.3.
+
+**Names.** Several skills are called "anti-ai-writing", so the two are now named by version: `v3-1` and `v14-3` (a skill name cannot hold a dot). Both live in
+`.claude/skills/`. The description of `v3-1` makes it the default; `v14-3` runs only when it is asked for by name or for a comparison. The text of `v14-3` is unchanged
+apart from its name, description and title.
+
+**Changes to 3.1 after section 31.**
+- Example reviews and testimonials are written in full when asked. Version 3.1 as tested refused them; the user, who owns the skill, wants it to do what it is
+  asked. One line after the text says it is a sample and that a real customer's words should replace it before it goes up as a review. It still
+  adds no fact about the business that the user did not give.
+- Activity descriptions are written from the student's facts on request (before: only edited).
+- A personal essay without a stated conclusion ends on the last event, and no longer fills up with general knowledge.
+- A pointless aside is kept only in essays, stories, posts and speeches.
+
+**Check.** Eight requests, expected behaviour written first: 8 of 8, with example reviews (three requests) written at once. Two trigger checks on two
+models with 16 messages: every plain writing request went to `v3-1`, `v14-3` ran only when named, a comparison loaded both. A review of the edits found that hard rule 1 still
+forbade an invented customer, and the bike-chain essay (T5) was padded with facts about chains. Both rules were
+fixed and the eight requests run again: 8 of 8, no invented business fact. With "just write it" and very few facts, some general filler remains (four sentences in T5,
+five in T6); answering the questions is what avoids it. Results: `eval/results/v3.1/`.
+
+Still refused, as in 14.3: writing a science-fair entry, because ISEF's rules ban it.

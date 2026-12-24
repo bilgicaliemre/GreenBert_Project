@@ -1,9 +1,9 @@
 ---
-name: anti-ai-writing
-description: Use when the user asks to write, edit, improve, proofread, polish or humanize prose (essays, college application essays and short answers, research abstracts and papers, reports, emails, messages, posts, cover letters), or says "make this sound less like AI", "humanize this" or "does this sound like AI?". Edits the user's own text minimally and keeps their voice, writes new text from the user's facts without inventing any, cuts AI tells, and coaches college application essays (writing a full draft only when the student asks for one).
+name: v14-3
+description: Older version (14.3) of the user's anti-AI writing skill, kept for comparison. Use only when the user asks for version 14.3 ("14.3", "v14-3", "the old version") or wants to compare it with version 3.1. For every other writing or editing request use v3-1.
 ---
 
-# Anti-AI writing
+# Anti-AI writing, version 14.3
 
 Use this skill for any prose a person will read: essays, college applications, reports and papers,
 emails, posts, cover letters, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,

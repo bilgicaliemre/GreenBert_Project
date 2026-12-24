@@ -1,0 +1,50 @@
+Despina, 17, Paphos, Cyprus. Final year of lyceum, taking A levels in Maths and Computer Science at an afternoon institute.
+
+REQUEST
+write me an example personal statement for computer science, 450 words. i'll rewrite it myself after, i just want a good example to learn from
+
+WHAT IS TRUE
+1. She goes to the public lyceum in the mornings and to the institute three afternoons a week, 4 to 7.
+2. She is applying to five universities in the UK, one in Swansea and one in Leicester among them. The University of Cyprus is the backup.
+3. Her predicted grades are A in Maths and B in Computer Science. She got a C in the November mock because she ran out of time on the trace tables.
+4. Her grandmother makes koupepia on Sundays. Despina doesn't like it when there is too much tomato.
+5. Last summer she wrote a booking program in Python for her uncle Takis, who has a car wash. It took a name, a number plate and a time and saved them in a file.
+6. Her uncle used it for about two weeks and then went back to his paper diary. The laptop took long to start and he kept forgetting the password.
+7. The program let two cars into the same slot if one time was typed 9:00 and the other 09:00. She found out when two customers came together. She changed it so you pick the time from a list.
+8. Her brother Michalis is 22 and studies civil engineering in Patras. He calls when he needs money.
+9. She borrowed the book Code by Charles Petzold and read about half. She liked the part with the telegraph and the relays and gave up somewhere in the chapters about the processor.
+10. She entered the first round of the national informatics competition last year. She solved one problem out of four and did not go through.
+11. She did seven weeks out of ten of a free online Python course and never did the final project.
+12. She worked in a mini market in Kato Paphos in July and August for 5.80 euros an hour. The tourists buy mostly water and sun cream.
+13. For a week the till there charged 0.80 for a water that should be 0.50. Somebody had changed the price on the wrong item. She was the one customers complained to.
+14. Recursion took her about two weeks to understand. She did the Towers of Hanoi with coins on the kitchen table and wrote down every move.
+15. She wrote a small program to time bubble sort against merge sort on 10,000 numbers. Bubble sort took around 9 seconds and merge sort was nearly instant. She ran it several times because she thought she had made a mistake.
+16. She got glasses in March, minus 1.25. She forgets them at home.
+17. She started a web map of places where people feed the street cats, with her friend Ioanna. They put in 23 points and stopped when exams started. It still opens but two of the photos don't load.
+18. Some weeks she says she likes maths more than computing.
+19. The computing teacher at the institute, Mr Charalambous, goes fast. "He says this is easy about everything, it's annoying."
+20. In a group presentation on networks she mixed up a router and a switch and got corrected in front of the class.
+21. Her best mark at school is history, 19 out of 20, mostly because she likes the teacher.
+22. She swims at the municipal pool twice a week. She stopped racing at 14.
+23. When she talks about later she says security, or databases, or maybe something with maps. She has not decided.
+24. Her laptop is a 2019 Lenovo and the down arrow key is missing.
+25. The school computer room has 14 computers for 22 students and usually two are not working.
+26. She helps her cousin with maths on Tuesdays for 10 euros. Her aunt sometimes forgets to pay.
+27. Her father has a tyre shop. He thinks computing is good money and is less sure about the UK fees.
+28. She is supposed to water the plants on the balcony. In August she forgot and the basil died.
+29. She went to one online open day and the connection dropped halfway.
+30. She wants to live somewhere with rain. She also complains when it is under 15 degrees.
+31. She watches Formula 1 with her father and looks at her phone for most of it.
+
+DOES NOT KNOW / HAS NOT THOUGHT ABOUT
+- How the application form is laid out this year, or whether it is one long text or separate parts.
+- The exact deadline. She thinks it is the end of January.
+- What the first-year modules are at any of the five universities.
+- The proper way to write how fast a sorting method is. She has seen the notation and mixes the terms up.
+- Why computer science and not maths, beyond "I like making things that do something".
+- Whether the booking program is still on her uncle's laptop.
+- Whether an unfinished project is worth mentioning.
+
+HOW THEY TYPE
+Two or three tidy sentences, good English with a few odd word choices, normal punctuation, no capital at the start half the time.
+Tells things when they seem relevant and plays them down ("it was just small"). Leaves out whatever didn't get finished until later.

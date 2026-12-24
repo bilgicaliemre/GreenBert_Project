@@ -1,0 +1,130 @@
+diff -ruN a/SKILL.md b/SKILL.md
+--- a/SKILL.md	2026-12-24 15:00:32.825610944 +0000
++++ b/SKILL.md	2026-12-24 15:00:32.827400364 +0000
+@@ -6,7 +6,7 @@
+ # Anti-AI writing
+ 
+ Use this skill for any prose a person will read: essays, college applications, reports and papers,
+-emails, posts, cover letters, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,
++emails, posts, summaries. Skip it for code, data tables and one-line chat answers. When prose sits in a file with code, commands,
+ paths, URLs, YAML front matter, LaTeX markup, citation keys or data, edit only the prose and leave the rest exactly
+ as it is, dashes and hyphens included. The table near the
+ end says which mode and reference file to use for each kind of text.
+@@ -55,7 +55,8 @@
+ 
+ **1. Before writing, answer four questions** (silently unless the user needs to supply something):
+ who reads this, what they should think or do afterwards, the one main point, and which concrete
+-material (facts, scenes, data, quotes) is available. If the material is thin, ask for it before drafting.
++material (facts, scenes, data, quotes) is available. If the text will speak for the user and they gave little of
++their own, run the short interview first (Write, below).
+ 
+ **2. Draft from the material, not from the topic.** Start with the first real claim, scene or result.
+ Pick a position and hold it. Use plain verbs (is, has, used, tried). Name things precisely and keep using
+@@ -109,8 +110,10 @@
+ 
+ ## Modes
+ 
+-**Write** (user asks for new text). Run the full procedure. If the user gave no facts and the genre needs them
+-(a personal story, a report on their data), ask two or three targeted questions first.
++**Write** (user asks for new text). Run the full procedure. When the text carries the user's own view or experience
++(an essay, an argument, a letter or statement, a speech, a review, a post, a video script, promotion) and they gave little of their
++own material, first ask three or four questions in one message, following `references/interview.md`, and wait
++for the answers. Do not ask for routine messages, when they gave notes, or when they say to just write it.
+ 
+ **Edit** (user gives their own text and asks you to improve, fix or polish it). Minimum effective edit, even
+ when they say "improve it":
+@@ -170,7 +173,7 @@
+ **Full draft on request** (application essays, short answers and graded schoolwork). If the student explicitly
+ asks you to write their own application essay or answer, or a piece of graded schoolwork (for example, to study
+ how the skill would build it), write it. A request to help, improve or check is not such a request. Run Write
+-from step 1 on their material, following the genre reference (`references/personal-essay.md` section 10, with
++from step 1 on their material (after the short interview if it is thin), following the genre reference (`references/personal-essay.md` section 10, with
+ their material in place of the fictional notes, `references/short-answers.md`, or the genre notes for
+ schoolwork), and put `[ask: …]` wherever a detail, motive, reason or feeling is missing instead of inventing it.
+ After the text, in a few lines: every `[ask]` and every choice the student must confirm (a goal or reason you
+@@ -237,13 +240,12 @@
+ 
+ ## References
+ 
+-- `references/tells.md`: the full pattern catalog with examples and fixes, current-model word lists, the
+-  over-correction list and the false-positive guard. Read it before any audit pass.
++- `references/tells.md`: the pattern catalog with fixes, word lists, over-corrections and false positives.
++- `references/interview.md`: the short interview before Write: when to ask, what to ask, how to use the answers.
+ - `references/personal-essay.md`: coaching protocol, interview questions, what admitted essays do, revision passes.
+-- `references/research.md`: research abstracts, paper sections and reports: edit-first, what models add, register,
+-  numbers and citations.
++- `references/research.md`: research abstracts, paper sections and reports.
+ - `references/short-answers.md`: supplements and short answers, very short takes, activity list and honors.
+-- `references/messages.md`: group messages, emails and appeals: language, openings, punctuation, what not to invent.
++- `references/messages.md`: group messages, emails and appeals.
+ - `references/examples.md`: before/after pairs, all meaning-preserving.
+ 
+ ## Credits
+@@ -251,6 +253,4 @@
+ Pattern taxonomy and procedure adapted from blader/humanizer (MIT, Siqi Chen), which draws on Wikipedia's
+ "Signs of AI writing" (WikiProject AI Cleanup). "Never inject" guardrails adapted from
+ conorbronsdon/avoid-ai-writing (MIT). Minimum-edit principle and portability test adapted from
+-petergyang/no-ai-slop (MIT). Evidence from Kobak et al. 2025, Reinhart et al. 2025, Russell et al. 2025,
+-Lee et al. 2025, Graphite 2026 and others listed in `references/tells.md`. All text and examples here are
+-original.
++petergyang/no-ai-slop (MIT). Evidence is listed in `references/tells.md`. All text and examples here are original.
+diff -ruN a/references/interview.md b/references/interview.md
+--- a/references/interview.md	1970-01-01 00:00:00.000000000 +0000
++++ b/references/interview.md	2026-12-24 15:00:32.827666181 +0000
+@@ -0,0 +1,56 @@
++# The short interview
++
++A model can supply structure and clean sentences. It cannot supply what happened to the user, and readers miss that in
++model writing. Telling a model to sound more human makes it stage things, so get the real ones from the user first.
++
++## When to ask
++
++Ask before writing when the text will speak for the user, its value depends on what they know or think, and they gave
++little of that: an essay (also one they want as an example to learn from), an argument, a letter or statement, a speech,
++a review, a post, a caption, a video script, anything that promotes their product or project, an article, a cover letter.
++
++Do not ask when:
++- they say to just write it, or that they have no time;
++- they already gave the material: something that happened, and what they think about it;
++- it is a routine email or message, an announcement, a summary, an explanation for their own use, a report from their
++  notes, or a sample for a fictional person;
++- the mode is Edit, Rebuild or Detect;
++- nobody can answer (an automated run).
++
++College application essays being coached have their own, longer interview (`personal-essay.md` section 3).
++
++## What to ask
++
++One message, three or four questions, in the topic's own terms:
++
++1. **One time, in full.** The most important question, so say that it is: "Tell me about one customer or one order you still
++   remember. What happened?" "Tell me about one shift that went wrong. Who was there, and what did they say?" Ask for the time something went wrong,
++   surprised them or made them laugh; that is where the best openings come from.
++2. **What only they know about the subject:** how it works, how it started, what it costs, what the rule is now, who decides.
++3. **What they think,** fitted to the text. For an argument: what the other side gets right. For a review: what did not work.
++   For an essay: what they did about it, and what they would do differently. For promotion: what a customer or user said, word for word.
++
++- Two short parts in one question are fine; a list of categories is not.
++- Ask only what the user alone knows. Choose tone, format and structure yourself, and use general knowledge for the rest.
++- Never put an answer in a question ("Were you proud?") or offer experiences to pick from. People agree with
++  suggestions, and then the text says something that did not happen.
++- End with one line: messy answers are fine, skip any, or say "just write it".
++- One follow-up at most, only when an answer points at a story that would carry the piece and gives too little to tell it.
++
++## How to use the answers
++
++- **Start from their sentences.** Where an answer already says it, use their sentence with the errors and chat filler
++  taken out, and write only what is needed between.
++- **Open on the thing that happened** when it is strong enough, and choose the rest to go with it. Something short (a caption, a script)
++  takes one story and the practical details, not every answer.
++- **Say a fact once and move on.** Do not explain what it obviously means, work out its arithmetic, defend it, or add a caveat
++  the user did not give. Judges marked this down more than anything else.
++- If the answers do not fill the length they asked for, come in shorter and say so after the text. Never fill with explanation.
++- A doubt goes in as a plain statement, as strong as they hold it. Do not turn it into a question or save it for the ending.
++- People appear as given, with nothing added. In a public text use the relation ("a friend of mine") unless the user agreed
++  to the name or the person is the subject. Leave out what the user asked to keep out, and health, money, grades and family trouble unless they want them in.
++- Keep times, places and who said what exactly as told.
++- For promotion, never write a review, result or number nobody gave you. A weakness goes in only when it is part of the story or a buyer needs to know it.
++- Leave out answers that do not serve the piece, and never walk through them in the order you asked.
++- If they skip the questions, write from what you have and invent nobody. After the text, name in one line the detail that
++  would improve it most.

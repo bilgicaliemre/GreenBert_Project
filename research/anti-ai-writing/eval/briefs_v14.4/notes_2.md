@@ -1,0 +1,14 @@
+# Interview notes: Tobiah, 17, fictional student (spoken answers, typed up by a counselor)
+- Referees under-10 soccer in Duluth, Sundays, 12 dollars a game. Started at 15.
+- "I took it for the money. I wanted a bass guitar." Bought it after 19 games. Doesn't play it much.
+- October 2023, semifinal, Lakeside vs. Proctor. Last minute, 2-2. Lakeside girl goes down in the box. He called a penalty. She scored. Game over. That night a parent emailed the league a phone video: the defender never touched her.
+- "I watched it probably forty times. I was ashamed. I felt sick about it. The Proctor kids were nine."
+- The league said refs' calls stand and he didn't need to do anything. His dad said the same: "Refs miss calls, bud."
+- He wrote to the Proctor coach anyway and said he got it wrong. The coach, Ms. Arvidson, read it to the team. One of the girls mailed back a drawing of him with giant glasses.
+- "I don't know if it was the right thing. The Lakeside kids had won, they were happy, and then it got around that they shouldn't have. One of their moms was really mad at me. I get it. I kind of made it about me."
+- Grandfather was a butcher who called games in the 70s. Had a saying: "Whistle late, but whistle." Tobiah hated it as a kid. Grandfather died before the semifinal, in June.
+- He listens to the Replacements, "Let It Be", in the car before games to calm down. Gets nervous still. Every game.
+- This year he runs the Tuesday training for new refs, 11 kids. He shows them the video. "It's a good video. You'd have called it too."
+- He got worse for a while after. "I stopped calling anything. A kid got kicked pretty hard and I let it go because I was afraid of being wrong again. That was worse than the penalty. I'm more ashamed of that one, and nobody ever emailed about it."
+- Wants to study statistics or law, can't decide.
+- What he thinks now: "You have to make the call before you're sure. And then you have to be okay with somebody showing you the video."

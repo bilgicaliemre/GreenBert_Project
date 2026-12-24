@@ -1,0 +1,17 @@
+Why is ice slippery?
+
+Walk across a dry sheet of glass and you'll probably be fine. Walk across a frozen puddle and you might end up on your back. Both are smooth, so smoothness can't be the whole answer, and scientists have been arguing about the rest of it for more than 150 years.
+
+You may have heard that it's to do with pressure. Water is odd because it takes up more room as a solid than as a liquid, which is why ice floats. Squeeze ice hard enough and you push it back towards the smaller form, so it melts even below 0 °C. The story goes that a skater's weight on a thin blade melts a strip of ice, and the skater glides along on the water.
+
+The physics is real, but the numbers are far too small. If you weigh 60 kg and stand on ice in ordinary shoes, you lower its melting point by a few thousandths of a degree. You can still fall over at −10 °C.
+
+The next suspect is friction. Rub your hands together and they warm up, and a moving skate or ski heats the ice in the same way. This does help once you're going fast. It doesn't explain why ice is slippery when you're only trying to stand on it.
+
+The best clue came from Michael Faraday in 1850. He noticed that two pieces of ice pressed together freeze into one, and guessed that ice always has a very thin wet layer on its surface, even below freezing. He couldn't prove it, but he was on to something. Inside a block of ice, each water molecule is held in place by four neighbours. At the surface there's nothing above to hold on to, so the top molecules are loosely attached and can move about. The layer is only nanometres thick.
+
+In 2018, researchers tested this by sliding a steel ball over ice at temperatures from 0 °C down to −100 °C. At the coldest end, the ice was hardly slippery at all, because the surface molecules were stuck in place. It was slipperiest at about −7 °C. Any warmer and the ice got soft enough for the ball to dig in. Speed skating rinks are kept close to that temperature.
+
+The argument still isn't over. In 2025 a team in Germany published computer simulations suggesting that sliding scrambles the top layer of ice directly, by tugging on the molecules' electric charges, with no melting needed.
+
+You can repeat Faraday's observation at home. Take two ice cubes out of the freezer, press them together for half a minute, then try to pull them apart.

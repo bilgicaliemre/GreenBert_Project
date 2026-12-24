@@ -1,0 +1,9 @@
+Our SMS didn't send when we were doing the demo.
+
+That was last weekend, at the Computing Club hackathon in the engineering computer lab at my university. On Saturday night it had worked on a phone. By the time of the demo, the free test credits for sending SMS had finished.
+
+Four of us made BagCount, a web page for cashew buying agents. Buying agents pay farmers for raw cashew nuts by weight. On BagCount the agent types in the bags and the weights, and it adds up what each farmer is owed.
+
+Now that it's over, I think it's a bit of a waste. Teams make something for the hackathon, and nobody continues the project after.
+
+If your team did keep working on a hackathon project afterwards, tell me in the comments how you did it.

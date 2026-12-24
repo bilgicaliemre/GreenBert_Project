@@ -1,0 +1,13 @@
+Our study planner once gave someone nine hours of chemistry
+
+In the spring, our app told one user to study chemistry for nine hours on a Sunday. There was a bug in the part that moves missed work to later days. So now Tidewell has a daily limit, which is three hours unless you set your own.
+
+Tidewell is a study planner that I made with two friends. You put in your exam dates and what each exam covers, and it spreads the material over the days you have left. If the test is on Friday and you open the app on Monday, you see a list of only what you have to do that day. I think that's the best part, but most people go straight to the week view anyway.
+
+If you skip a day, Tidewell moves what you missed onto the days that are left, which a normal calendar doesn't do. When it can't fit everything in, it says so and shows you how many hours are missing. Some people have complained that this is stressful. One review on the App Store says we made "a calendar with extra steps", so not everybody is convinced.
+
+It was a spreadsheet first. One of my friends made it for herself before the national exams in our last year, when the three of us were in the same class. Then my other friend thought it should be an app, although I remember that as partly my idea. Now one of them does the design, the other does the server side, and I do the phone app, the emails and whatever is left over.
+
+I use it for my own courses too, but I failed my first linear algebra exam in the autumn. I hadn't opened the app for the last two weeks before it, so maybe that's on me and not the app.
+
+Tidewell is on iPhone and Android. The Android version is worse, and its widget sometimes shows yesterday instead of today. It's free for two courses, and if you want more than that it's 39 kronor a month, which my dad thinks is too cheap. If you have an exam coming up, put in the date and what it covers, and see what it gives you for today.

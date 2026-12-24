@@ -1,0 +1,5 @@
+On Saturday night the SMS from our hackathon project worked on my teammate's phone. During the demo it did not send, because the free test credits were finished.
+
+There were four of us last weekend and we built BagCount, a web page for cashew buying agents. The agent types the bags and weights, and it adds up what each farmer is owed.
+
+I wanted to do a campus timetable app, and that one would have been easier to show. We came fourth with BagCount, and the SMS is what still doesn't work.

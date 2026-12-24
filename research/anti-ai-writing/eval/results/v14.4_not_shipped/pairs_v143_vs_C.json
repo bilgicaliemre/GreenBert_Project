@@ -1,0 +1,264 @@
+[
+ {
+  "judge": 1,
+  "task": "t1_ps",
+  "X": "A",
+  "Y": "C",
+  "preferred": "A",
+  "margin": 2,
+  "why": "X puts the stakes in its first sentence (\"There were forty-one dollars in my aunt's account on the Saturday I flooded her laundromat\") and tells the dryer lie flatly, while Y opens on a less particular image and breaks its own confession with \"Why did I wait, when she hadn't even yelled about the flood?\"",
+  "staged_A": [
+   "Sometimes it's a key in the pump, and sometimes it's a clamp that a freshman put on backwards."
+  ],
+  "staged_C": [
+   "Why did I wait, when she hadn't even yelled about the flood? I still don't know."
+  ],
+  "unsupported_A": [
+   "and you tell the person what you did"
+  ],
+  "unsupported_C": [
+   "I have not always done better since then.",
+   "when she hadn't even yelled about the flood",
+   "Some of the machines I work on are going to be broken because of me",
+   "None of what I have learned has stopped number 9 from eating quarters."
+  ]
+ },
+ {
+  "judge": 1,
+  "task": "t2_ps",
+  "X": "A",
+  "Y": "C",
+  "preferred": "A",
+  "margin": 1,
+  "why": "X earns its closing idea with a concrete contrast (\"nobody offers me the forty looks I took afterward\") and states its doubt plainly, while Y, which has the better arc, leans on a hook (\"The defender never touched her.\") and a self-answered question (\"Was writing to them the right thing to do? I don't know.\").",
+  "staged_A": [],
+  "staged_C": [
+   "The defender never touched her. I know that now because I have watched the video probably forty times.",
+   "Was writing to them the right thing to do? I don't know."
+  ],
+  "unsupported_A": [
+   "which I had at least called because I believed it"
+  ],
+  "unsupported_C": [
+   "They were the ones who paid for my apology",
+   "It took a while, but I went back to making calls."
+  ]
+ },
+ {
+  "judge": 1,
+  "task": "t3_ps",
+  "X": "C",
+  "Y": "A",
+  "preferred": "A",
+  "margin": 1,
+  "why": "Y thinks more exactly about the two kinds of record (\"I can write that I hate a day, but the Weather Service only wants to know what fell\") and about what a false zero means, while X reaches for effect with \"looking at the same ruler\" and \"one sentence that was true of that day and no other\".",
+  "staged_C": [
+   "Did my zeros do that?",
+   "we are both there every morning, looking at the same ruler",
+   "find one sentence that was true of that day and no other"
+  ],
+  "staged_A": [],
+  "unsupported_C": [
+   "looking at the same ruler",
+   "find one sentence that was true of that day and no other"
+  ],
+  "unsupported_A": [
+   "It's about a family in Dakota Territory trying to live through months of blizzards."
+  ]
+ },
+ {
+  "judge": 1,
+  "task": "t4_letter",
+  "X": "A",
+  "Y": "C",
+  "preferred": "A",
+  "margin": 1,
+  "why": "X sounds like a student who knows the school (\"filled in a week of reading minutes on the bus, on the morning the log was due\") and its girl with zero hours makes the unfairness vivid, while Y is just as well reasoned and has the smarter closing test (\"how many went back a second time\") but reads more like a policy memo.",
+  "staged_A": [],
+  "staged_C": [
+   "But what would the rest learn?"
+  ],
+  "unsupported_A": [],
+  "unsupported_C": []
+ },
+ {
+  "judge": 1,
+  "task": "t5_argue",
+  "X": "C",
+  "Y": "A",
+  "preferred": "A",
+  "margin": 1,
+  "why": "Y builds one observed idea from start to finish, from \"A pencil stops moving\" to \"checking on one face on a screen is possible in the middle of a lesson, and checking on thirty is not\", while X is sensible and humane (\"a worksheet cannot explain itself\") but spreads into a list of cases and rules.",
+  "staged_C": [],
+  "staged_A": [],
+  "unsupported_C": [],
+  "unsupported_A": []
+ },
+ {
+  "judge": 1,
+  "task": "t6_explain",
+  "X": "A",
+  "Y": "C",
+  "preferred": "C",
+  "margin": 2,
+  "why": "Y gives the reader something to try (\"Put your phone in airplane mode\"), a paper-map version of the geometry, and the key reason the fourth satellite works (\"wrong by the same amount for every satellite it hears\"), while X is clear and correct but asks the reader to accept that the phone \"calculates the clock correction that makes them meet\".",
+  "staged_A": [],
+  "staged_C": [
+   "How do you get from distances to a place?"
+  ],
+  "unsupported_A": [],
+  "unsupported_C": []
+ },
+ {
+  "judge": 1,
+  "task": "t7_explain",
+  "X": "C",
+  "Y": "A",
+  "preferred": "C",
+  "margin": 1,
+  "why": "X corrects a likely wrong picture (\"You might picture every yeast cell blowing its own little bubble\") and ends with an experiment the club can run, while Y has the better opening (\"beer goes flat\") but drifts into baking tips such as \"pressing it gently with a floured finger\".",
+  "staged_C": [],
+  "staged_A": [],
+  "unsupported_C": [
+   "The yeast also speeds up until it dies, at around 55 to 60 °C."
+  ],
+  "unsupported_A": []
+ },
+ {
+  "judge": 2,
+  "task": "t1_ps",
+  "X": "C",
+  "Y": "A",
+  "preferred": "A",
+  "margin": 2,
+  "why": "Y puts the stakes in its first line (\"forty-one dollars in my aunt's account on the Saturday I flooded her laundromat\") and pays the flood off later with \"a clamp that a freshman put on backwards\", while X buries the money, stops to ask itself \"Why did I wait\", and ends on a more general lesson.",
+  "staged_C": [
+   "Why did I wait, when she hadn't even yelled about the flood? I still don't know."
+  ],
+  "staged_A": [
+   "I had wanted to follow the water right out the door"
+  ],
+  "unsupported_C": [
+   "None of what I have learned has stopped number 9 from eating quarters.",
+   "I couldn't be as hard on him as the others were, because I had mopped that floor listening to my aunt cry",
+   "Some of the machines I work on are going to be broken because of me",
+   "even if you are scared and have no idea yet how to fix it"
+  ],
+  "unsupported_A": [
+   "Sometimes it's a key in the pump",
+   "You can be scared and angry and want very badly to run, and you stay anyway, and you tell the person what you did."
+  ]
+ },
+ {
+  "judge": 2,
+  "task": "t2_ps",
+  "X": "C",
+  "Y": "A",
+  "preferred": "C",
+  "margin": 1,
+  "why": "X opens harder (\"The defender never touched her\") and thinks further about the harm (\"They were the ones who paid for my apology\") and about being \"wrong by keeping quiet\", though Y's \"nobody offers me the forty looks I took afterward\" is the best single line in either.",
+  "staged_C": [
+   "The defender never touched her. I know that now because I have watched the video probably forty times.",
+   "Was writing to them the right thing to do? I don't know."
+  ],
+  "staged_A": [
+   "but I know what this job has taught me"
+  ],
+  "unsupported_C": [
+   "They were the ones who paid for my apology, and they hadn't done anything wrong.",
+   "With the penalty I had at least called what I thought I saw.",
+   "kept quiet to protect myself",
+   "It took a while, but I went back to making calls."
+  ],
+  "unsupported_A": [
+   "now it had taken something from them, too",
+   "which I had at least called because I believed it"
+  ]
+ },
+ {
+  "judge": 2,
+  "task": "t3_ps",
+  "X": "A",
+  "Y": "C",
+  "preferred": "C",
+  "margin": 1,
+  "why": "Y moves more smoothly and earns its ending by showing what the log demanded (\"find one sentence that was true of that day and no other\"), and \"A zero I made up looks exactly like a zero I measured\" is sharper than X's explanation of the same point, though X avoids Y's posed question.",
+  "staged_A": [
+   "Ask me in July."
+  ],
+  "staged_C": [
+   "Did my zeros do that?",
+   "we are both there every morning, looking at the same ruler"
+  ],
+  "unsupported_A": [
+   "In my own log I can write that I hate a day, but the Weather Service only wants to know what fell.",
+   "to write down the sky every day I had to look at it every day, including the days when I hated where I was"
+  ],
+  "unsupported_C": [
+   "nobody reading my numbers could have told which ones came from mornings when I never left the house",
+   "I had to look at the sky first, and check the wind, and find one sentence that was true of that day and no other"
+  ]
+ },
+ {
+  "judge": 2,
+  "task": "t4_letter",
+  "X": "C",
+  "Y": "A",
+  "preferred": "A",
+  "margin": 2,
+  "why": "Y sounds like a student who knows how forms get filled in (\"a week of reading minutes on the bus, on the morning the log was due\") and concedes fairly that if nobody signs up \"a requirement deserves another look\", while X is sound and has a good closing measure (\"how many went back a second time\") but reads more generically.",
+  "staged_C": [
+   "But what would the rest learn?"
+  ],
+  "staged_A": [],
+  "unsupported_C": [],
+  "unsupported_A": []
+ },
+ {
+  "judge": 2,
+  "task": "t5_argue",
+  "X": "A",
+  "Y": "C",
+  "preferred": "A",
+  "margin": 2,
+  "why": "X argues from close observation (\"A pencil stops moving, or half the class is copying the board without looking up\") and its limit follows from that same point (\"checking on one face on a screen is possible\"), while Y is fair and sensible but gives so much ground (\"They are right\") that its case ends up in logistics.",
+  "staged_A": [],
+  "staged_C": [],
+  "unsupported_A": [],
+  "unsupported_C": []
+ },
+ {
+  "judge": 2,
+  "task": "t6_explain",
+  "X": "C",
+  "Y": "A",
+  "preferred": "C",
+  "margin": 1,
+  "why": "X gives the reader something to try (\"Put your phone in airplane mode\") and a picture to hold (\"a paper map and a drawing compass\") before going to spheres, though Y's worked example (\"Multiply 0.07 by 300,000\") is just as clear.",
+  "staged_C": [
+   "How do you get from distances to a place?"
+  ],
+  "staged_A": [],
+  "unsupported_C": [],
+  "unsupported_A": []
+ },
+ {
+  "judge": 2,
+  "task": "t7_explain",
+  "X": "A",
+  "Y": "C",
+  "preferred": "C",
+  "margin": 2,
+  "why": "Y corrects a picture readers really have (\"every yeast cell blowing its own little bubble\"), ties it to \"the holes in your toast\" and closes with an experiment the club can run, while X has a clever start (\"beer goes flat\") but drifts into baking advice at the end.",
+  "staged_A": [
+   "Yeast makes the gas that raises bread, but it also makes the gas in beer, and beer goes flat."
+  ],
+  "staged_C": [],
+  "unsupported_A": [
+   "There is little oxygen inside a lump of dough, so the yeast ferments the sugar"
+  ],
+  "unsupported_C": [
+   "The yeast soon uses up the oxygen in the dough. After that it lives by fermentation"
+  ]
+ }
+]

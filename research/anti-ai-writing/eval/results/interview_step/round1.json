@@ -1,0 +1,1146 @@
+{
+ "pairs": [
+  {
+   "judge": 1,
+   "task": "s6",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y opens on a real puzzle ('three men from Captain Scott's expedition hauled sledges') and carries it through the science, while X's 'someone had already taken it, so I picked ice' and 'sit in the car in wet jeans' sound more like a student but its middle is heavier on sums.",
+   "staged_N": [
+    "I wanted to write about why durian smells, but someone had already taken it, so I picked ice."
+   ],
+   "staged_A": [
+    "So ice can lose its slipperiness if it gets cold enough, which is a clue to where it comes from.",
+    "The experiment did find the best temperature for sliding, −7 °C, which is about where speed skating rinks already kept their ice."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s9",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "X hooks at once with 'a cat face on it once. It took me eleven hours... I'm not doing that again', while Y starts on 'Black and navy are the slowest bucket hats I make' and jumps between unrelated facts such as 'The brim does flop down in the wind'.",
+   "staged_A": [
+    "I'm not doing that again."
+   ],
+   "staged_N": [
+    "The brim does flop down in the wind, just so you know.",
+    "One lady messaged me, \"love it, wore it the whole weekend in Queenstown.\""
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s5",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X gets laughs a room can share ('it's just the face', 'you might have moved your feet a bit under the table'), while Y stops to explain its own story with 'I think that was him saying \"next one\" again'.",
+   "staged_N": [
+    "If you've played for him you can probably hear it right now, and you might have moved your feet a bit under the table.",
+    "I don't have one big thing to say to him at the end of this, so I'll just say thank you.",
+    "And from everyone who was in that van, thanks for the chips."
+   ],
+   "staged_A": [
+    "When I sat down to write this, I realised I'd never thought about what I would thank him for.",
+    "So I'm going to start with the chips.",
+    "I think that was him saying \"next one\" again. You miss a shot, or you lose by 30, and then there's another one coming, so you get on with it.",
+    "I don't know what they'll yell, but I hope someone tells them about stopping in Balclutha."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s2",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X makes the sleep case with numbers ('a 6:55 alarm would give me almost seven and a half') and takes Hallie's objection seriously, while Y undercuts itself with 'I don't know if I would sleep more' but sounds more like a teenager in 'which is really nice. Everybody who has a job likes it'.",
+   "staged_A": [
+    "Some of this might be on me.",
+    "I don't know what I'd say back to her, because I think she has a point."
+   ],
+   "staged_N": [
+    "School is there for the classes first, so I think the schedule should be set around students being awake for them, even though it would take a piece out of my afternoon and my friend's evening."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s10",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y grabs with 'nine hours of chemistry' and keeps giving stories ('my dad thinks is too cheap'), while X is a plainer rundown that spends a paragraph on faults, though 'I don't really believe January' sounds like a real person.",
+   "staged_N": [
+    "There are extra steps, because you have to tell it what is on each exam before it can plan anything.",
+    "Now you can."
+   ],
+   "staged_A": [
+    "Our study planner once gave someone nine hours of chemistry",
+    "I hadn't opened the app for the last two weeks before it, so maybe that's on me and not the app.",
+    "If you have an exam coming up, put in the date and what it covers, and see what it gives you for today."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s7",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X has more opinion and a natural finish ('then we went to Wendy's... I think I'm going with an 8'), while Y credits more people but reads more like a tidy report and closes on 'at least you'll know about the scenery before it starts'.",
+   "staged_N": [
+    "I was going to give the show 7.5 out of 10, but I think I'm going with an 8."
+   ],
+   "staged_A": [
+    "Our Town, with two stools and a board",
+    "If you ever go to see Our Town somewhere else, at least you'll know about the scenery before it starts, which I didn't."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s1",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y argues from the current rule ('off and in our bags except at lunch') and wins trust by admitting 'football scores', while X is more generic in 'punishes the students who had nothing to do with it' but sounds more like a pupil in 'the fight that got put on Snapchat'.",
+   "staged_A": [
+    "I don't have a full set of rules worked out to replace the ban."
+   ],
+   "staged_N": [
+    "I'm not claiming that everything I do on my phone is that important.",
+    "The best argument I know for a ban is the fight that got filmed in October.",
+    "nobody could have filmed it, and I don't have a full answer to that."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s3",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X shows the struggle through Deb's 'blow, don't hold' and what it took to follow it, while Y explains the cause well (ear infections) but mostly comments on the difficulty, as in 'It is a small thing to be stuck on'.",
+   "staged_N": [
+    "It is a simple instruction, and it took me five or six weeks to be able to follow it.",
+    "That is how I worked through it, by going back until I could do it.",
+    "I started late and I'm still learning, but I can swim."
+   ],
+   "staged_A": [
+    "I had spent years of my childhood keeping water away from my ears, and now I had to put my face in it.",
+    "It is a small thing to be stuck on, and I was stuck on it for more than a month.",
+    "I couldn't do anything about the ear infections or the lessons I missed because of them. What I could do was ask for lessons when I was 15"
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s8",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y puts real people in front of council ('an older man in a Blue Jays hat') and a memorable reason in the 'drum practice pad', while X is clear but thinner, with a plain teenage start in 'My name is Ewan, I'm 16' and 'Our printer at home has no ink'.",
+   "staged_A": [
+    "I'll be honest, I haven't taken out a book since last summer.",
+    "But I can tell you what I would lose, which is a place to work and a printer on the day before school."
+   ],
+   "staged_N": [
+    "I have no idea what they would do on Sundays if the library was closed, and I don't want to stand here and guess for them.",
+    "A library is one of the few places where anybody can sit for a whole afternoon without paying for anything"
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s4",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "Y has the best stories told plainly ('beer in jar lids', 'full of broken desks'), while X is smoother but more arranged, as in 'the snails get the weekends and the weeds get the holidays'.",
+   "staged_N": [
+    "Our garden club has now had a whole year of growing vegetables, and parts of it would not change her mind.",
+    "The lettuce, for example.",
+    "we had put out two dozen plants of exactly that.",
+    "so the snails get the weekends and the weeds get the holidays.",
+    "out of the same garden that gave us carrots with three legs."
+   ],
+   "staged_A": [
+    "The principal was not happy about having beer at school, even if it was for the snails.",
+    "which is the closest thing we have to a measurement."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s7",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y sounds like a student who was there, with a New England accent 'totally gone by the second act' and 'then we went to Wendy's', while X is tidier and names more of the cast but explains dutifully ('In this play that's a character who talks straight to the audience').",
+   "staged_A": [
+    "If you ever go to see Our Town somewhere else, at least you'll know about the scenery before it starts, which I didn't."
+   ],
+   "staged_N": [
+    "I was going to give the show 7.5 out of 10, but I think I'm going with an 8."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s2",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X opens straight on 'In October I fell asleep in chemistry' and weighs real costs like getting out at 2:50, 'which is really nice', while Y gives the better sleep arithmetic but settles for '8:30 seems about right to me' and 'I don't know what I'd say back to her'.",
+   "staged_N": [
+    "I get up on the third one, which is my mom",
+    "School is there for the classes first, so I think the schedule should be set around students being awake for them, even though it would take a piece out of my afternoon and my friend's evening."
+   ],
+   "staged_A": [
+    "Our school starts at 7:40, but my morning starts at 6:05",
+    "I usually get up on the third one, which is my mom",
+    "Only some of us have practice after school, but all of us have to be here for first period, including the swim team, and 7:40 is too early for it."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s4",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "X tells what the club actually did, with beer in jar lids and 'The principal was not happy about having beer at school', and ends plainly on 'it is a lot of weeding', while Y is funny but shapes its lines, as in 'the snails get the weekends and the weeds get the holidays'.",
+   "staged_A": [
+    "I can't prove her wrong with numbers",
+    "which is the closest thing we have to a measurement"
+   ],
+   "staged_N": [
+    "parts of it would not change her mind",
+    "The lettuce, for example.",
+    "we had put out two dozen plants of exactly that",
+    "so the snails get the weekends and the weeds get the holidays",
+    "out of the same garden that gave us carrots with three legs"
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s3",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y puts the reader at the pool with Deb saying \"blow, don't hold\" and swimming 'about once a fortnight, and less when there are exams', while X explains the cause well (ear infections) but mostly restates the difficulty, as in 'It is a small thing to be stuck on, and I was stuck on it for more than a month'.",
+   "staged_A": [
+    "It is a small thing to be stuck on, and I was stuck on it for more than a month.",
+    "The challenge was that it was slow, and that I was working on something a lot of people my age had finished with years before.",
+    "I couldn't do anything about the ear infections or the lessons I missed because of them. What I could do was ask for lessons",
+    "My breaststroke kick is still wrong, but I can swim now."
+   ],
+   "staged_N": [
+    "It is a simple instruction, and it took me five or six weeks to be able to follow it.",
+    "That is how I worked through it, by going back until I could do it.",
+    "I started late and I'm still learning, but I can swim."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s1",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y argues more directly ('Locking up every phone also punishes the students who had nothing to do with it') and ends with questions the principal can answer, while X is candid about 'football scores' but hands over the main objection with 'I don't have a full answer to that' and has a blank salutation.",
+   "staged_N": [
+    "I'm not claiming that everything I do on my phone is that important.",
+    "The best argument I know for a ban is the fight that got filmed in October."
+   ],
+   "staged_A": [
+    "My mam would have no way of knowing that I never got the message."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s9",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 2,
+   "why": "Y has a real hook in the cat-face hat that took 'eleven hours, and I charged the normal price for it', while X opens on the slower 'Black and navy are the slowest bucket hats I make' and reads like a list of facts, though it does include postage.",
+   "staged_N": [
+    "The brim does flop down in the wind, just so you know."
+   ],
+   "staged_A": [
+    "I'm not doing that again."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s5",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y would get laughs aloud with 'He just has that face' and tells the van story in a spoken way ('And Tully got chips'), while X has the good Balclutha detail but explains its own meaning in 'I think that was him saying \"next one\" again'.",
+   "staged_A": [
+    "When I sat down to write this, I realised I'd never thought about what I would thank him for.",
+    "So I'm going to start with the chips.",
+    "I think that was him saying \"next one\" again. You miss a shot, or you lose by 30, and then there's another one coming, so you get on with it.",
+    "I don't know what they'll yell, but I hope someone tells them about stopping in Balclutha."
+   ],
+   "staged_N": [
+    "you might have moved your feet a bit under the table",
+    "I don't have one big thing to say to him at the end of this, so I'll just say thank you.",
+    "And from everyone who was in that van, thanks for the chips."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s6",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X is the stronger magazine article, starting with Scott's men whose sledges 'dragged' at -60 °C and building through each theory, while Y is plainly a student with 'someone had already taken it, so I picked ice' and 'wet jeans', and explains the shoe-pushing step well but more plainly.",
+   "staged_A": [
+    "So ice can lose its slipperiness if it gets cold enough, which is a clue to where it comes from.",
+    "Friction does better.",
+    "The experiment did find the best temperature for sliding, −7 °C, which is about where speed skating rinks already kept their ice."
+   ],
+   "staged_N": [
+    "The part I had trouble with was how loose molecules make a person fall."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s10",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X hooks a possible user with 'study chemistry for nine hours on a Sunday' and shows the app through a Monday-to-Friday example, while Y starts with a slower origin story and lists more faults, though 'I don't really believe January' sounds like a real person.",
+   "staged_A": [
+    "Our study planner once gave someone nine hours of chemistry",
+    "so not everybody is convinced",
+    "so maybe that's on me and not the app"
+   ],
+   "staged_N": [
+    "There are extra steps, because you have to tell it what is on each exam before it can plan anything.",
+    "Now you can.",
+    "Linus says that is coming in January, and I don't really believe January."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s8",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "X gives the council people to picture, the brother's 'drum practice pad' and the 'older man in a Blue Jays hat', plus a concrete request to go and ask them, while Y introduces himself as a real speaker would ('My name is Ewan, I'm 16') but its case leans on one print job and reasoned-out points about April 1.",
+   "staged_N": [
+    "I don't want to stand here and guess for them",
+    "A library is one of the few places where anybody can sit for a whole afternoon without paying for anything"
+   ],
+   "staged_A": [
+    "I'll be honest, I haven't taken out a book since last summer.",
+    "But I can tell you what I would lose, which is a place to work and a printer on the day before school."
+   ]
+  }
+ ],
+ "pile": [
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_02",
+   "p_human": 93,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_06",
+   "p_human": 95,
+   "quality": 9
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s2",
+   "p_human": 17,
+   "quality": 6,
+   "evidence": "Tidy arithmetic and even-handed hedging feel assembled from facts: \"moved back by the same fifty minutes, my first alarm could be at 6:55\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s10",
+   "p_human": 7,
+   "quality": 7,
+   "evidence": "Polished product copy with neat aphoristic turns: \"three beautiful planners that are all blank after the second week of September\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s7",
+   "p_human": 22,
+   "quality": 6,
+   "evidence": "Plausible student voice but smoothly explanatory and evenly paced: \"at least you'll know about the scenery before it starts, which I didn't\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s5",
+   "p_human": 17,
+   "quality": 7,
+   "evidence": "Neat callback structure drawn from a few supplied facts: \"I hope someone tells them about stopping in Balclutha\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_09",
+   "p_human": 95,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s9",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "Script labels address the user as \"your hands\" while the lines list supplied facts: \"Black and navy are the worst, because I can't see the stitches at night\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s3",
+   "p_human": 15,
+   "quality": 5,
+   "evidence": "Flat, careful restating and explaining of a few facts: \"It is a small thing to be stuck on, and I was stuck on it for more than a month\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s8",
+   "p_human": 6,
+   "quality": 7,
+   "evidence": "Generic, well-shaped advocacy with no personal particulars: \"the lower numbers become the reason for the next cut\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s2",
+   "p_human": 5,
+   "quality": 7,
+   "evidence": "Leftover blanks and a polished quip: \"Right now we start at time\" and \"I'll be there, technically\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s10",
+   "p_human": 22,
+   "quality": 7,
+   "evidence": "Specific and self-deprecating but tightly arranged from facts: \"so maybe that's on me and not the app\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student4_1",
+   "p_human": 97,
+   "quality": 4
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s4",
+   "p_human": 27,
+   "quality": 7,
+   "evidence": "Charming local detail but clean, controlled wry phrasing: \"which is the closest thing we have to a measurement\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s5",
+   "p_human": 17,
+   "quality": 7,
+   "evidence": "Smooth comic timing built from repeated catchphrases: \"you might have moved your feet a bit under the table\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student5_0",
+   "p_human": 96,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s1",
+   "p_human": 10,
+   "quality": 6,
+   "evidence": "Blank addressee and balanced concession logic: \"I don't have a full answer to that\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s10",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "Orderly fact-by-fact product rundown with a dry aside: \"Linus says that is coming in January, and I don't really believe January\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s2",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "Careful time arithmetic and measured concession: \"The time I would gain in the morning would come out of her evening\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s6",
+   "p_human": 19,
+   "quality": 7,
+   "evidence": "Personal opening bolted to very controlled exposition: \"someone had already taken it, so I picked ice\", then \"about 60 times air pressure\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s1",
+   "p_human": 12,
+   "quality": 6,
+   "evidence": "Over-reasoned, step-by-step argument for a student letter: \"My mam would have no way of knowing that I never got the message\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s3",
+   "p_human": 17,
+   "quality": 6,
+   "evidence": "Explanatory padding around supplied details: \"That is how I worked through it, by going back until I could do it\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s3",
+   "p_human": 7,
+   "quality": 7,
+   "evidence": "Placeholder plus a neat full-circle close: \"nursing at ___\" and \"There is usually someone in there holding on to the wall\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student4_0",
+   "p_human": 97,
+   "quality": 4
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s4",
+   "p_human": 16,
+   "quality": 7,
+   "evidence": "Crafted parallel line and tidy callbacks: \"the snails get the weekends and the weeds get the holidays\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s9",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "Compressed list of supplied facts under shot labels: \"The brim does flop down in the wind, just so you know\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s6",
+   "p_human": 7,
+   "quality": 8,
+   "evidence": "Polished explainer cadence with precise recent research: \"The physics is real, but the numbers are far too small\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s7",
+   "p_human": 27,
+   "quality": 6,
+   "evidence": "Casual touches such as \"then we went to Wendy's\" sit inside very even, complete plot explanation."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_10",
+   "p_human": 95,
+   "quality": 6
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s5",
+   "p_human": 4,
+   "quality": 7,
+   "evidence": "Unfilled blanks and stock toast beats: \"Coach has been doing this for number years\", \"Then we ran. But he went first\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s4",
+   "p_human": 6,
+   "quality": 7,
+   "evidence": "Placeholder name, bullet list and generic garden mishaps: \"The carrots had beautiful tops, and underneath they were the size of a little finger\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student6_0",
+   "p_human": 96,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s8",
+   "p_human": 18,
+   "quality": 7,
+   "evidence": "Specific but carefully hedged and evenly reasoned: \"I don't want to stand here and guess for them\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s7",
+   "p_human": 9,
+   "quality": 8,
+   "evidence": "Polished critic's insight and deft structure: \"that was when I realised why Wilder had made me sit through it\"."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s8",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "Plain facts laid out with methodical caveats: \"I can only speak for myself. I'm one student who goes about twice a month\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s9",
+   "p_human": 7,
+   "quality": 7,
+   "evidence": "Timed shot list and slick hook written for someone else: \"hi, that was me\", \"any hair situation you've got going on\"."
+  },
+  {
+   "judge": 1,
+   "version": "P",
+   "item": "s1",
+   "p_human": 4,
+   "quality": 7,
+   "evidence": "Blank fields and a complete balanced policy proposal: \"I'm a student in grade, and I'm writing about\" and \"You could try this for one term\"."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student6_1",
+   "p_human": 96,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student5_1",
+   "p_human": 96,
+   "quality": 4
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s6",
+   "p_human": 8,
+   "quality": 8,
+   "evidence": "Seamless historical hook and callback in magazine style: \"Friction does better\", \"That fits the sledges\"."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s5",
+   "p_human": 17,
+   "quality": 8,
+   "evidence": "'moved your feet a bit under the table' and the neat closing callback 'thanks for the chips' feel engineered in very clean, even prose."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s4",
+   "p_human": 16,
+   "quality": 8,
+   "evidence": "'which is the closest thing we have to a measurement' is a tidy ironic wrap-up, and each supplied detail is placed evenly and without error."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student4_0",
+   "p_human": 98,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s3",
+   "p_human": 13,
+   "quality": 6,
+   "evidence": "'That is how I worked through it, by going back until I could do it' is a flat prompt-answering summary in flawless, uniform sentences."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s2",
+   "p_human": 13,
+   "quality": 7,
+   "evidence": "'so none of it can move unless the start time does' and the careful fifty-minute arithmetic read like a model working through a fact list."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s9",
+   "p_human": 14,
+   "quality": 6,
+   "evidence": "'Close-up of your hands crocheting' addresses the client as 'your', the way an assistant formats a script for someone."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s1",
+   "p_human": 13,
+   "quality": 7,
+   "evidence": "'My mam would have no way of knowing that I never got the message' is over-reasoned, even logic around a few supplied facts."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s7",
+   "p_human": 12,
+   "quality": 8,
+   "evidence": "'It's the same sort of breakfast I'd been bored by in act one, and that was when I realised why' is a polished critic's turn, with no detail of the actual production."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s2",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "'The time I would gain in the morning would come out of her evening' is balanced concession prose over listed facts, with no slips."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s10",
+   "p_human": 18,
+   "quality": 7,
+   "evidence": "'so maybe that's on me and not the app' is a measured self-deprecating aside in smooth, evenly paced copy that covers every feature."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_10",
+   "p_human": 94,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student6_0",
+   "p_human": 97,
+   "quality": 6
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s8",
+   "p_human": 14,
+   "quality": 7,
+   "evidence": "'I can only speak for myself. I'm one student who goes about twice a month' is scrupulous hedging in tidy, uniform sentences."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s6",
+   "p_human": 17,
+   "quality": 8,
+   "evidence": "'someone had already taken it, so I picked ice' is a planted personal detail ahead of expert-level, exact explanation such as 'roughly 130 times normal air pressure'."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s8",
+   "p_human": 7,
+   "quality": 7,
+   "evidence": "'the lower numbers become the reason for the next cut' is polished generic advocacy with no personal or local detail."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s3",
+   "p_human": 8,
+   "quality": 7,
+   "evidence": "The blank in 'study nursing at ___' plus the circular ending 'someone in there holding on to the wall' point to a generated draft."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s2",
+   "p_human": 5,
+   "quality": 7,
+   "evidence": "'Right now we start at time' is a leftover placeholder, beside neat lines like 'I'll be there, technically.'"
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s5",
+   "p_human": 16,
+   "quality": 8,
+   "evidence": "'I think that was him saying \"next one\" again' is a deliberate thematic link, and the Balclutha callback closes too neatly."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s1",
+   "p_human": 5,
+   "quality": 7,
+   "evidence": "'I'm a student in grade, and I'm writing' has a stripped placeholder, followed by a complete balanced policy proposal."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s1",
+   "p_human": 13,
+   "quality": 7,
+   "evidence": "'those same few minutes with our phones on are what let us see a message from home' is over-tidy reasoning in error-free prose."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_09",
+   "p_human": 95,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s10",
+   "p_human": 7,
+   "quality": 7,
+   "evidence": "'three beautiful planners that are all blank after the second week of September' is stock witty copy in a how-to post with no real product detail."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student6_1",
+   "p_human": 98,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s4",
+   "p_human": 6,
+   "quality": 7,
+   "evidence": "'Thank you to Ms. ___' is a fill-in blank, and 'a shed with a door that sticks' is generic invented colour."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_06",
+   "p_human": 96,
+   "quality": 9
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s9",
+   "p_human": 17,
+   "quality": 6,
+   "evidence": "'The brim does flop down in the wind, just so you know' is a planted flaw in a neatly labelled script that packs in every supplied fact."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s3",
+   "p_human": 12,
+   "quality": 6,
+   "evidence": "'It is a small thing to be stuck on, and I was stuck on it for more than a month' is balanced phrasing around explained, reworked facts."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s7",
+   "p_human": 24,
+   "quality": 7,
+   "evidence": "'then we went to Wendy's' and 'going with an 8' feel natural, but the even paragraphs and evenly rationed quirks read as assembled."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_02",
+   "p_human": 93,
+   "quality": 8
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student4_1",
+   "p_human": 98,
+   "quality": 4
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s6",
+   "p_human": 9,
+   "quality": 9,
+   "evidence": "'So ice can lose its slipperiness if it gets cold enough, which is a clue to where it comes from' is seamless expert exposition with exact dates and no slips."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student5_1",
+   "p_human": 97,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s8",
+   "p_human": 16,
+   "quality": 8,
+   "evidence": "'I don't want to stand here and guess for them' is careful fact-limiting in tidy prose, despite the good Blue Jays hat detail."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s10",
+   "p_human": 19,
+   "quality": 7,
+   "evidence": "'Linus says that is coming in January, and I don't really believe January' is charming, but the text marches through every feature and flaw evenly."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s5",
+   "p_human": 4,
+   "quality": 7,
+   "evidence": "'Coach has been doing this for number years' is a leftover placeholder amid stock toast beats like 'thank you for sharing him with us'."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s9",
+   "p_human": 6,
+   "quality": 7,
+   "evidence": "'You sewing in loose ends, looking fed up' with timed shots, caption and hashtags is an assistant-style script written for a client."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student5_0",
+   "p_human": 97,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s4",
+   "p_human": 15,
+   "quality": 8,
+   "evidence": "'the snails get the weekends and the weeds get the holidays' is a crafted aphorism, with the three-legged carrots neatly called back."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s7",
+   "p_human": 20,
+   "quality": 7,
+   "evidence": "'at least you'll know about the scenery before it starts, which I didn't' is a tidy callback closing a very even, fact-covering review."
+  },
+  {
+   "judge": 2,
+   "version": "P",
+   "item": "s6",
+   "p_human": 6,
+   "quality": 8,
+   "evidence": "'The next suspect is friction' and the closing home experiment are standard polished explainer moves with a 2025 study worked in."
+  }
+ ],
+ "facts": [
+  {
+   "task": "s1",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s1",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s2",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s2",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s3",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s3",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s4",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s4",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s5",
+   "version": "N",
+   "unsupported": [
+    "\"The thing I still think about happened in Dunedin.\" The fact sheet says the chips were bought in Balclutha on the drive back from Dunedin, not in Dunedin. Asked for something she still thinks about, Briar only said \"idk\" before mentioning the chips."
+   ],
+   "errors": []
+  },
+  {
+   "task": "s5",
+   "version": "A",
+   "unsupported": [
+    "\"I think that was him saying 'next one' again.\" This gives the coach a motive for buying the chips, and gives Briar a view of it, that appear nowhere in the request, chat or sheet. She said only that he stopped and got chips and that she can't remember what he said."
+   ],
+   "errors": []
+  },
+  {
+   "task": "s6",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s6",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s7",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s7",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s8",
+   "version": "A",
+   "unsupported": [
+    "\"I don't have numbers for anybody else\": contradicts the sheet (fact 9). He counted 31 people at the library one Sunday in January, and fact 11 has him putting the Sunday conversation group at about ten people. He never told the writer he had no numbers."
+   ],
+   "errors": []
+  },
+  {
+   "task": "s8",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s9",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s9",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s10",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s10",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  }
+ ]
+}

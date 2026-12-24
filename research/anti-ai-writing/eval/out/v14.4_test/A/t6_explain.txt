@@ -1,0 +1,13 @@
+GPS satellites have no idea that your phone exists. They broadcast radio signals to anyone who is listening, and your phone listens and does the math itself. This is why the blue dot can keep moving on a downloaded map in a place with no cell service.
+
+Each satellite orbits about 20,000 kilometers above the ground and keeps repeating two pieces of information, the time on its clock and its position in space. The signal travels at the speed of light, roughly 300,000 kilometers per second. Suppose your phone picks up a signal that left a satellite at exactly noon, and it arrives 0.07 seconds after noon. Multiply 0.07 by 300,000 and you get 21,000 kilometers, which is how far away that satellite is.
+
+One distance is not much help. It tells you only that you are somewhere on an enormous imaginary sphere, 21,000 kilometers in radius, with the satellite at its center. A second satellite gives you a second sphere, and the two cross in a circle. A third sphere cuts that circle at two points. One of them is normally nowhere near the Earth's surface, so the phone can throw it out, and it looks as if three satellites are enough.
+
+They would be enough if your phone kept perfect time. The satellites carry atomic clocks, but your phone has a cheap quartz one, and light is so fast that a tiny timing error becomes a huge distance. If the phone's clock is wrong by a thousandth of a second, every distance it calculates is wrong by 300 kilometers.
+
+The solution is to listen to a fourth satellite. If the phone's clock is off, the four spheres will not meet at a single point, so the phone calculates the clock correction that makes them meet. In algebra terms, there are four unknowns (three coordinates for position, plus the clock error), and four satellites supply four equations. Along with your location, the phone gets the time far more accurately than its own clock could keep it.
+
+The satellites' clocks need a correction too, and it comes from Einstein. According to relativity, a fast-moving clock ticks slower than one on the ground, and a clock in weaker gravity ticks faster. For GPS satellites the gravity effect is larger, so without an adjustment their clocks would gain about 38 microseconds a day. Light travels more than 11 kilometers in that time. Engineers allow for this by setting the clocks to run very slightly slow before launch.
+
+Many of the errors that remain come from the signal's trip down to you. The upper atmosphere delays it a little, and tall buildings can reflect it, so that it takes a longer path and the satellite seems farther away than it is. If your dot has ever jumped to the wrong side of a downtown street, a signal that bounced off a building on its way to you is the likely reason.

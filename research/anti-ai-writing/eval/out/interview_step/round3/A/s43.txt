@@ -1,0 +1,7 @@
+I've finished my first internship, 12 weeks in the accounts office of a dairy company.
+
+One of my jobs was checking delivery records against the payment list. The records show what each farmer delivered and the list shows who is due to be paid, so the two should agree. While I was checking, I found some farmers listed twice. A double entry can mean that someone gets paid twice for the same milk, which is why somebody has to go through the records and compare them.
+
+I also learned to use pivot tables. If you've never used one, it takes a long spreadsheet and groups it for you, so a whole month of deliveries can become one total per farmer.
+
+I'm not sure yet what role I want next. If you started out in an accounts office, I'd like to hear where you went from there.

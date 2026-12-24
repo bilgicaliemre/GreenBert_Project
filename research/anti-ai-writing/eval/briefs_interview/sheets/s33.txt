@@ -1,0 +1,52 @@
+Radek, 22, Olomouc, Czechia. Third-year geoinformatics student.
+
+REQUEST
+Can you write a blog post announcing the budgeting spreadsheet I made for students? I sell it for a small price. 400 words
+
+WHAT IS TRUE
+1. It is a Google Sheets file with four main tabs: Month, Food, Flat and Year. There is also a tab with instructions.
+2. It costs 89 Kč, about 3.50 euros. He sells it through a download shop that keeps roughly a tenth.
+3. He made the first version in October 2024. He had 140 Kč left on the 19th and the next money was coming on the 1st.
+4. That month he borrowed 1,500 Kč from his sister Bára. She got it back in December and still mentions it.
+5. In the Month tab you type what money you have on the first and what you must pay. It divides the rest by the days left and shows how much you can spend per day.
+6. The cell with the daily amount goes orange when it is under 120 Kč. You can change the limit.
+7. His grandmother in Šumperk sends him home with svíčková sauce in jars.
+8. The Flat tab splits rent, internet and things like toilet paper between up to five people.
+9. He lives with three flatmates and his part of the rent is 5,400 Kč.
+10. One flatmate, Honza, refuses to use the sheet and writes who owes him on the fridge.
+11. He uses the Food tab least and thought about removing it. Two buyers told him it is the part they like.
+12. It went on sale in November 2025. He has sold 41 copies, and about 14 of those are people he knows.
+13. The price was 149 Kč at first. He sold three in the first month and lowered it in January.
+14. In February a buyer wrote that the daily amount was wrong. The sheet was counting 30 days for every month. He fixed it and emailed everyone the new file.
+15. He plays bass in a band that has no name yet. They have rehearsed four times this year.
+16. One person wanted the money back because she thought it was an app. He returned it.
+17. It is not connected to any bank. You type everything in yourself. He does it on Sundays, five or ten minutes, and some weeks he skips it.
+18. He still overspent in May because of a festival ticket for 1,900 Kč.
+19. His friend Tereza gets her scholarship twice a year in one lump. In September he added a row where you can spread money like that over several months. She said it was "less stupid now".
+20. His bike was stolen in front of the library in April. The lock was a cheap one.
+21. He works two evenings a week in a copy shop for 150 Kč an hour.
+22. The instructions are in Czech and in English. Lena, Honza's girlfriend, who is from Graz, corrected the English.
+23. You can change the currency in one cell.
+24. On a phone the Month tab is okay. In the Flat tab you have to scroll sideways.
+25. It opens in Excel, but some colours are wrong there.
+26. He says budgeting is boring. He also said people who don't do it are stupid, then said no, not stupid, just he was one of them.
+27. He is repeating the statistics course this semester.
+28. He put away 6,200 Kč by last summer and spent it on five days in Slovenia.
+29. The blog has three posts. The last one is from March and is about where to get lunch under 120 Kč.
+30. He cleans the bathroom in the flat because he lost a bet about it in September.
+31. He can't stand coriander.
+32. He told the first buyers they will get later versions for free. This is not written in the shop.
+33. He watches biathlon in winter and phones his father during it.
+
+DOES NOT KNOW / HAS NOT THOUGHT ABOUT
+- How many of the 41 people still use it.
+- How it is different from the free templates that come with Google Sheets.
+- Whether it works in LibreOffice.
+- Whether he has to declare the income somewhere.
+- Who reads the blog, or how many people do.
+- Whether it has saved anybody money, himself included. He never compared before and after.
+- Whether new buyers also get later versions for free.
+
+HOW THEY TYPE
+Medium-length messages in careful English, "the" and "a" missing sometimes, exact with numbers, capital letters and full stops in place.
+Stays on topic but talks the thing down, and mentions what is wrong with it before what is good.

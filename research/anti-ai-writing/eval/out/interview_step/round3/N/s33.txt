@@ -1,0 +1,17 @@
+I made a budgeting spreadsheet for students
+
+In October 2024 I had 140 Kč left on the 19th, and the next money was coming on the 1st. I had to borrow 1,500 Kč from my sister, and she still mentions it. Until then I was one of the people who do not budget. That month I made the first version of a budgeting spreadsheet, and now I sell it to students for 89 Kč, about 3.50 euros.
+
+It is only a Google Sheets file, not an app. It is not connected to any bank, so you type everything yourself. There are four main tabs, called Month, Food, Flat and Year, and the instructions are in Czech and English.
+
+In Month you type what money you have on the first and what you must pay, and it shows how much you can spend per day. Flat is for people who share a flat. It splits rent, internet and shared things between up to five people. Two buyers told me they like the Food tab.
+
+A friend of mine gets her scholarship twice a year in one lump, so I added a row where you can spread money like that over the months. She said it was "less stupid now".
+
+I do mine on Sundays. It takes five or ten minutes, and some weeks I skip it. I still overspent in May, because of a festival ticket for 1,900 Kč.
+
+So far I have sold 41 copies, about 14 of them to people I know. In February one buyer wrote to me that the daily amount was wrong. The sheet counted 30 days for every month, and February has 28. I fixed it and emailed everyone the new file, and the one you get now counts the real days of each month.
+
+It opens in Excel too, but some colours are wrong there, so I would open it in Google Sheets if you can.
+
+If you are a student and you want to know on the first how much you can spend each day, you can get the spreadsheet here: [link]

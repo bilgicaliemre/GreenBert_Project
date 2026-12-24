@@ -283,3 +283,48 @@ to hide AI use from people entitled to check.
 
 The lesson for a student: a "humanizer" will not make your essay more yours. If you want your own voice back, start from
 your own draft and ask only for errors to be fixed.
+
+## Case 7. What real writers do that the skill does not (2026-12-24)
+
+Request: seven fresh tasks for fictional people (three personal statements, a letter, an argument, two science
+explainers), after reading Wikipedia's "Signs of AI writing", its cited papers, StoryScope and SlopShape.
+
+| | plain Claude | the skill (v14.3) | real writing from before ChatGPT |
+|---|---|---|---|
+| Texts that ask a question (essays; arguments) | 0 of 6; 0 of 5 | 0 of 6; 0 of 5 | 7 of 13; 256 of 670 |
+| "-ing" clauses per 1,000 words (essays; arguments) | 1.1; 2.3 | 1.1; 0.4 | 4.8; 2.0 |
+| Sentences of 35 words or more (essays; arguments) | 0%; 1% | 1%; 7% | 6%; 13% |
+| Judged probability of being human (one judge) | 5 | 10 | 95 |
+| Judged quality, 1 to 10 (same judge) | 6.7 | 7.9 | 5.3 |
+
+What a reader notices: the skill's texts are the best made and still read as made. Every part does a job, nobody in the
+arguments is a person the writer knows, and no sentence is there because the writer could not settle something. Asking the
+skill to add questions made it worse: one per essay, near the same place, and both judges called them staged.
+
+The lesson for a student: the best human signal in your essay is something you really have not worked out, or somebody you
+really know. A tool can clear the clutter around it, but it cannot supply it.
+
+## Case 8. Asking before writing (2026-12-24)
+
+Request: 24 short requests from fictional people (letters, opinion pieces, statements, speeches, reviews, posts, scripts, promotion,
+"write me an example essay"), each with only one or two lines of information.
+
+| | plain Claude | the skill (v14.3) | the skill with the interview, version 2 | real essays from before ChatGPT |
+|---|---|---|---|---|
+| What it does first | writes at once, with invented or bracketed details | asks two or three questions on 20 of 24 | asks three or four on every one | |
+| Judged probability of being human | 6 | 16 to 17 | 22 | 95 to 96 |
+| Judged quality, 1 to 10 | 7.2 | 6.6 to 6.8 | 5.3 | 6.1 to 6.3 |
+
+What a reader notices: plain Claude and v14.3 explain. "If you have never repeated, it probably sounds simple. You do the year again." Version 2 says
+"When mine called I was at work, so my mum heard it first", and in 24 of 28 comparisons the judges picked version 2 as more likely the person's own. (Shown alone among real texts, no version was taken for human.) But it is thin: 81 words where 400 were asked for.
+
+The lesson for a student: the sentence you type to a friend about what happened is often the one to keep. Give the tool one whole story, not five
+short answers, and it has enough to work with.
+
+**Later the same day: versions 3 and 3.1** (DEVLOG section 31). With a follow-up question and a rule that the text must do its whole job, the
+interview version reaches the length asked for. Outside example essays it sounds more human than v14.3 (65 to 23) at the same quality (46 to 42).
+Example essays split: 24 to 0 on sounding human, 4 to 20 on quality. The difference a reader notices is the story. v14.3: "Mr. Hale ate half his lunch every
+time" and a nurse who turns the plate. Version 3.1, from what the student really said: "Julieta got annoyed with me, because there was a queue and I
+was the only person giving change." The second one is what a student writes, and it still needs the student to say why it mattered.
+
+**Outcome.** The user chose version 3.1 as the default (`v3-1`) and keeps 14.3 as `v14-3` for comparison (DEVLOG section 32).

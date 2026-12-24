@@ -1,0 +1,13 @@
+Why do you want to study this course or subject?
+
+Last summer I wrote a small booking program in Python for my uncle, who has a car wash. You put in a name, a number plate and a time, and it saved them in a file. My uncle used it for about two weeks and then he went back to his paper diary. I like making things that do something, and I don't have a better reason than that for choosing Computer Science. Later I might go into security, or databases, or something with maps, but I have not decided.
+
+How have your qualifications and studies helped you to prepare for this course or subject?
+
+I go to school in the mornings, and three afternoons a week I am at an institute from 4 to 7 for Maths and Computer Science. Recursion took me about two weeks, and I don't remember one exact moment when I understood it. The problem was the Towers of Hanoi, a puzzle where you move a stack of discs from one peg to another, one disc at a time, and a bigger disc can never go on top of a smaller one. I did it with coins on the kitchen table and wrote down every move. To move the whole stack you first have to move everything above the bottom coin out of the way, which is the same puzzle with one coin fewer, and it goes on like that until there is a single coin to move.
+
+We also had a group presentation on networks, where I mixed up a router and a switch and was corrected in front of the class. The switch connects the devices inside one network, and the router connects that network to others. I still mix up the notation for how fast a sorting method is, the one that describes how the work grows when the list gets longer, so that is something I still have to learn.
+
+What else have you done to prepare outside of education, and why are these experiences useful?
+
+I swim at the municipal pool twice a week, but the thing I have done that fits this course is the booking program. One day two customers came together for the same time. One booking had been typed as 9:00 and the other as 09:00. The program compared the times as text, and as text those two are different, so it let both cars into the same slot. After that I changed it so that you pick the time from a list, where nine o'clock appears only once. It was a small program, but it is how I found out that the same time can be written in two ways and that a program has to be ready for both.
