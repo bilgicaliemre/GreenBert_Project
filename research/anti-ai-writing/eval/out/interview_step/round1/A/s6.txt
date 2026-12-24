@@ -1,0 +1,15 @@
+When ice stops being slippery
+
+In the Antarctic winter of 1911, three men from Captain Scott's expedition hauled sledges across the snow in temperatures that fell to about −60 °C. Snow is made of ice crystals, so the sledges should have slid. Instead they dragged, and one of the men, Apsley Cherry-Garrard, later compared it to pulling them through sand.
+
+So ice can lose its slipperiness if it gets cold enough, which is a clue to where it comes from. Most smooth floors are only slippery when they are wet. Ice behaves as if it is always slightly wet on top, even when the air is well below freezing.
+
+The explanation you may have heard is pressure. Water takes up less space than ice, so squeezing ice pushes it towards melting, and a skater's whole weight rests on a thin blade. The effect is real but much too small. A skater's weight lowers the melting point by a fraction of a degree, while the ice in a rink is several degrees below zero. Flat boots press on the ice far less than a blade does, and people fall over in those every winter.
+
+Friction does better. In 1939 Frank Bowden and T. P. Hughes tested how things slide on ice and snow, and concluded that the rubbing makes enough heat to melt a thin film. That fits the sledges, because at −60 °C the runners had far more warming to do before anything could melt. It doesn't explain why you can slip on ice when you have only been standing on it.
+
+For that you have to look at the molecules. Deep inside ice, each water molecule is held in place by four neighbours. A molecule at the surface has nothing above it, so it has fewer bonds and can move around at temperatures where the rest of the ice is solid. Michael Faraday suspected something like this in 1850, when he saw that two pieces of thawing ice pressed together would freeze into one. He thought ice carried a thin liquid film that turned solid once it was trapped in the middle.
+
+In 2018 researchers in Amsterdam and Mainz slid a small steel ball over ice at temperatures from 0 °C down to −100 °C. At −100 °C the ice was hardly slippery. As it warmed, more of the surface molecules came loose and the friction dropped. Close to zero the friction rose again, because the ice was now soft enough for the ball to dig in.
+
+Physicists still disagree about how much of a slide comes from heat and how much from those loose molecules. The experiment did find the best temperature for sliding, −7 °C, which is about where speed skating rinks already kept their ice.

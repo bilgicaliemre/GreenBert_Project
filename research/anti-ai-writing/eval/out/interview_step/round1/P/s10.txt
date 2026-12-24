@@ -1,0 +1,27 @@
+We made a study planner, and it's called Tidewell
+
+You sit down to study at seven. You open your chemistry notes, remember there's something due for history, go and check when, and start wondering if you should do that first. By twenty past, you're tidying your desk.
+
+Tidewell is a study planner app, and those twenty minutes are what we'd like to get rid of. "We" is me and two friends. We built it ourselves.
+
+The thinking behind it is pretty simple. Seven in the evening, when you're tired, is a terrible time to decide what to work on. If you decide earlier, when your head's clear, then at seven you only have to look at the plan and start.
+
+If you've tried planners before and dropped them, here's how we'd do your first week.
+
+Put the deadlines in first. Tests, essays, anything with a date on it. Don't plan anything else until they're all there, including the one you're avoiding.
+
+Then work backwards. If there's a test on Friday, give it an hour on Tuesday and another on Wednesday, and keep Thursday for the bits you still can't do.
+
+Make each task small enough to finish. "Biology" could go on forever. "Do the questions at the end of chapter 4" is something you can actually be done with.
+
+Leave some evenings empty. At some point you'll have a day when nothing gets done, and if every slot is full, one bad Tuesday will knock over the whole week. That's usually when people quit.
+
+Then take ten minutes on Sunday to move whatever didn't happen. There will be something. It doesn't mean the plan failed.
+
+You can do all of this on paper, and if you already have a system that works, honestly, keep it. Tidewell is for people who own three beautiful planners that are all blank after the second week of September.
+
+It won't make chemistry any easier, and you still have to do the work. You'll just know which work when you sit down.
+
+Since there are only three of us, any feedback you send goes to someone who built the thing. So if something annoys you or doesn't make sense, please tell us. We'd much rather hear about it than have you quietly delete the app.
+
+Try Tidewell for one week, with your real deadlines in it, and let us know how it goes.

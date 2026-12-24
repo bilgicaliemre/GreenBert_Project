@@ -1,0 +1,1325 @@
+{
+ "pairs": [
+  {
+   "judge": 1,
+   "task": "s17",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y is a finished statement with a scene that shows learning (\"She turned the plate around, and Mr. Hale picked up his fork\"), while X is a fragment broken up by notes such as \"ask: what else have you seen the nurses do?\", though its bare sentences (\"I can't name one thing that did it\") sound more like a real applicant than Y's polished arc.",
+   "staged_N": [
+    "The nurse kept talking to him in her normal voice the whole time, and that is what I remember from it."
+   ],
+   "staged_A": [
+    "For the first three months of my job at a nursing home, I thought I was good at it.",
+    "half of his lunch did not exist for him",
+    "\"You do the next person properly.\"",
+    "People ask why I don't want to be a doctor, since I like the science.",
+    "I have learned that caring for someone takes knowledge as well as kindness.",
+    "I was kind to Mr. Hale for weeks while he went without half his lunch."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s13",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 3,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y tells buyers and sellers everything they need in a real voice (\"I normally just do the stock list and the money\"), while X opens on a loss (\"we lost money on it\") and leaves a note in the text (\"ask: how does someone get a book to you?\").",
+   "staged_N": [
+    "We used to pay students up front for their textbooks, and we lost money on it."
+   ],
+   "staged_A": [
+    "Some of our books arrive in boxes left outside a church office."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s15",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y helps a shopper choose and has an honest quirk (\"Rhubarb is my favourite and it hardly sells\"), while X spends its space on the name and on breakages (\"three of the glass jars turned up cracked\"), which is less useful to a buyer.",
+   "staged_N": [
+    "I've never even lived on a Kirkgate, but the first two names I tried for the shop were taken.",
+    "There's a woman in Shetland who has ordered five times, so she must like them."
+   ],
+   "staged_A": [
+    "I keep thinking I'll drop it, and then I make another batch."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s11",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y is filmable and shows the result (\"Sejarah went 41, 58, 67\") with an odd true detail (\"that's the owner's photo\"), while X never says whether the calendar worked and ends on cramming paying off (\"I got 71... so annoying la\").",
+   "staged_N": [
+    "And I got 71, which is one of my better marks, so annoying la."
+   ],
+   "staged_A": [
+    "Still hard la."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s20",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y gives the room two told stories and a laugh (\"one vehicle damaged and one repaired\"), while X is thinner and leaves \"brother/sister\" unfilled, but its plain \"But ja, you worked harder for matric than I did\" sounds more like a sibling writing alone.",
+   "staged_N": [
+    "I don't normally say that to your face, so I'm saying it now, in front of the family, the neighbours and your friends."
+   ],
+   "staged_A": [
+    "So by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even.",
+    "I hope you have a very good year, and I hope you look behind you when you reverse.",
+    "That window still doesn't open, but it does stay closed now, and that's thanks to Ruan."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s18",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 3,
+   "why": "X answers the prompt fully with a mistake and a change (\"I put the two of them at the front and walked last\"), while Y is under half the length and stops early, but its flat \"Nobody had voted for me. I had made the WhatsApp group\" is far more like a student's own writing.",
+   "staged_A": [
+    "I assumed that leading meant going first",
+    "but at every fork I could see all nine of them",
+    "I learned that a leader has to know how the people at the back are doing, and that this was a bigger part of my job than knowing the trail.",
+    "because on that first hike nobody was going to tell me in front of the group"
+   ],
+   "staged_N": [
+    "I do not like being in charge."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s12",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y gives an owner a reason to trust the walker (\"Pip's owner sends a whole paragraph back\", \"mostly on Castlecliff beach\"), while X is clearer on days and booking (\"I take up to 3 dogs at once, and that's my limit\") but reads like a notice.",
+   "staged_A": [],
+   "staged_N": [
+    "Pip's owner sends a whole paragraph back."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s22",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y gives readers the wait, the prices and a verdict (\"if you only have money for one thing, that's the one to get\") despite some padding, while X is slight but sounds like a real student (\"I asked for no onions, and my burger came with onions\").",
+   "staged_N": [
+    "I asked for no onions, and my burger came with onions."
+   ],
+   "staged_A": [
+    "I would still go back, and the reason is the meat.",
+    "It was crispy at the edges, and it was the best part of the whole meal. The bun was the worst part.",
+    "I would have liked a bun that stayed dry until the last bite."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s19",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y states its case at once and tells readers what to do (\"I would ask anyone who wants to keep the field to do one or the other\"), while X wanders and stops without a close but has the more lived-in voice (\"One of the councillors told me on the street that 'nothing is decided'\").",
+   "staged_N": [
+    "I don't follow football and I couldn't tell you the offside rule",
+    "One of the councillors told me on the street that \"nothing is decided\"."
+   ],
+   "staged_A": [
+    "I do think we need more parking on a Friday. I just don't think the field is the place for it."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s16",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y is a complete answer built on one good example (\"sold them at a loss... he needed them to come back in the autumn\"), while X is interrupted by notes (\"ask: where did you get mixed up\"), though its blunt \"Economics graduates get good jobs\" sounds more like an unaided applicant.",
+   "staged_N": [
+    "Economics graduates get good jobs, and that is probably my first reason for wanting to study it."
+   ],
+   "staged_A": [
+    "I want to understand why prices change and what those changes do to the people who pay them",
+    "keeping a regular customer can be worth more than the money lost in a bad month"
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s24",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y tells viewers how the pairs are tested and gets a laugh (\"I work a parts counter\", \"you're in a truck\"), while X is a tidier intro with a standard promise (\"at the end I'll tell you which ones, if any, I'd buy again\").",
+   "staged_A": [
+    "This is the Pulsetek Air. I paid 34 bucks for it, and on the third day the hinge snapped.",
+    "I thought it was my ear at first.",
+    "at the end I'll tell you which ones, if any, I'd buy again"
+   ],
+   "staged_N": [
+    "I don't think anybody needs to spend more than 50 on headphones anyway."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s23",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X is very short but gives real facts (\"When mine called I was at work, so my mum heard it first\"), while Y pads the same opening by explaining what students already know (\"You do the year again. But you normally do all of it again\").",
+   "staged_N": [
+    "Nobody in my class cares that I'm repeating."
+   ],
+   "staged_A": [
+    "If you have never repeated, it probably sounds simple. You do the year again.",
+    "I could have done without that.",
+    "I guess repeating is the better of the two."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s21",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X is direct and memorable (\"You would have to teach me bread. I tried it once and it didn't rise\"), while Y is more complete and closer to the length asked but explains itself in stock phrasing (\"so I am used to serving people, handling money and cleaning up afterwards\").",
+   "staged_N": [
+    "You would have to teach me bread. I tried it once and it didn't rise."
+   ],
+   "staged_A": [
+    "My reasons for asking at Harrow's are simple."
+   ]
+  },
+  {
+   "judge": 1,
+   "task": "s14",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "A",
+   "human_margin": 1,
+   "why": "Y explains the project in order, credits \"Abena, Fuseini and Priscilla\" and ends on a usable tip (\"check how many credits you have left\"), while X starts mid-story before saying what was built and ends flat (\"the SMS is what still doesn't work\").",
+   "staged_N": [
+    "On Saturday night the SMS from our hackathon project worked on my teammate's phone. During the demo it did not send",
+    "We came fourth with BagCount, and the SMS is what still doesn't work."
+   ],
+   "staged_A": [
+    "If you ever have to demo something that sends SMS from a free test account, check how many credits you have left before you start."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s24",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "Y works better as an intro because it names the host and says what is coming (\"at the end I'll tell you which ones, if any, I'd buy again\"), while X rambles the way a person talks (\"I keep going back and forth between the Voltane and the Orrin\") and stops on a stray opinion.",
+   "staged_N": [],
+   "staged_A": [
+    "So that's two pairs with something wrong, and I haven't started on the Voltane or the Orrin yet."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s23",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y is short but has details only this student would know (\"When mine called I was at work, so my mum heard it first\"), while X pads out the obvious (\"You do the year again. But you normally do all of it again\") and drops in an odd \"I don't know what people get wrong about repeating a year.\"",
+   "staged_A": [
+    "If you have never repeated, it probably sounds simple.",
+    "I could have done without that."
+   ],
+   "staged_N": [
+    "Nobody in my class cares that I'm repeating."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s17",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X is a finished, moving statement built on one resident (\"half of his lunch did not exist for him\"), though very polished, while Y is a plain partial draft with prompts still in it (\"I still want to be a nurse because ask: finish this sentence\") and cannot be submitted.",
+   "staged_A": [
+    "You do the next person properly.",
+    "half of his lunch did not exist for him",
+    "People ask why I don't want to be a doctor, since I like the science.",
+    "I have learned that caring for someone takes knowledge as well as kindness.",
+    "I was kind to Mr. Hale for weeks while he went without half his lunch."
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 2,
+   "task": "s11",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X is a script you could film, with shots and a visible result (\"text on screen: 41, 58, 67\"), while Y has the funnier, more offhand ending (\"I got 71, which is one of my better marks, so annoying la\") but no shots and a weaker case for stopping cramming.",
+   "staged_A": [
+    "Still hard la."
+   ],
+   "staged_N": []
+  },
+  {
+   "judge": 2,
+   "task": "s20",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X gives the room two linked stories and a laugh (\"That window still doesn't open, but it does stay closed now\"), while Y is looser and more sincere (\"you worked harder for matric than I did\") but still has an unfilled \"brother/sister\" in its first lines.",
+   "staged_A": [
+    "So by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even.",
+    "I hope you look behind you when you reverse"
+   ],
+   "staged_N": [
+    "I don't normally say that to your face, so I'm saying it now, in front of the family, the neighbours and your friends."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s19",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X says what it wants and asks readers to act (\"I would ask anyone who wants to keep the field to do one or the other\"), while Y sounds more like Noreen herself (\"I couldn't tell you the offside rule\") but trails off on a neighbour's remark without a closing point.",
+   "staged_A": [
+    "I just don't think the field is the place for it."
+   ],
+   "staged_N": [
+    "I don't follow football and I couldn't tell you the offside rule",
+    "One of the councillors told me on the street that \"nothing is decided\"."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s21",
+   "X": "A",
+   "Y": "N",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y is quick, honest and easy to remember (\"You would have to teach me bread. I tried it once and it didn't rise\"), while X covers the same ground in more formal, explained-out sentences (\"so I am used to serving people, handling money and cleaning up afterwards\").",
+   "staged_A": [
+    "My reasons for asking at Harrow's are simple."
+   ],
+   "staged_N": [
+    "You would have to teach me bread. I tried it once and it didn't rise."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s18",
+   "X": "N",
+   "Y": "A",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "Y shows a mistake, a fix and what changed (\"I put the two of them at the front and walked last\") at the length asked for, while X is believable but thin, with flat true-sounding facts (\"I had made the WhatsApp group, and the teacher wrote my name on the form\") and little for a committee to weigh.",
+   "staged_N": [
+    "Nobody had voted for me.",
+    "I do not like being in charge."
+   ],
+   "staged_A": [
+    "but at every fork I could see all nine of them",
+    "I learned that a leader has to know how the people at the back are doing, and that this was a bigger part of my job than knowing the trail.",
+    "because on that first hike nobody was going to tell me in front of the group"
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s12",
+   "X": "N",
+   "Y": "A",
+   "better": "N",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X opens with something a dog owner would smile at and trust (\"Pip's owner sends a whole paragraph back\"), despite the unfilled \"text me on your number\", while Y is clear and more complete but reads like a notice (\"DM me with your dog's name, your suburb and the day you'd like\").",
+   "staged_N": [
+    "Pip's owner sends a whole paragraph back."
+   ],
+   "staged_A": []
+  },
+  {
+   "judge": 2,
+   "task": "s13",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 2,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X is a complete post with worked examples a student can use (\"A R40 novel would then cost you R100\"), while Y has a good blunt opening (\"We used to pay students up front for their textbooks, and we lost money on it\") but leaves a hole where selling should be explained (\"ask: how does someone get a book to you?\").",
+   "staged_A": [
+    "Some of our books arrive in boxes left outside a church office.",
+    "And if you just want something to read, pick one of the novels, order it, and come and fetch it at the table on Thursday."
+   ],
+   "staged_N": [
+    "We used to pay students up front for their textbooks, and we lost money on it."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s22",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 2,
+   "why": "X gives a reader the wait, the prices and what to order (\"if you only have money for one thing, that's the one to get\"), though it overexplains the bun, while Y sounds like a real student (\"I asked for no onions, and my burger came with onions\") but is too thin for a review.",
+   "staged_A": [
+    "Brams Burgers: crispy meat, wet bun",
+    "I would still go back, and the reason is the meat.",
+    "if you only have money for one thing, that's the one to get"
+   ],
+   "staged_N": [
+    "I asked for no onions, and my burger came with onions."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s14",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X is easy to follow, credits the team and leaves a usable tip (\"check how many credits you have left before you start\"), while Y is more candid (\"I wanted to do a campus timetable app, and that one would have been easier to show\") but starts before the reader knows what the project is.",
+   "staged_A": [
+    "If you ever have to demo something that sends SMS from a free test account, check how many credits you have left before you start."
+   ],
+   "staged_N": [
+    "the SMS is what still doesn't work"
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s16",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 3,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X is a finished answer that ties a real observation to study (\"sold them at a loss. I told him this was a mistake\"), while Y has a disarming honesty (\"I tried to explain them to my father and got mixed up halfway\") but is broken up by unanswered prompts such as \"ask: what job, or what kind of work?\"",
+   "staged_A": [
+    "he answered that the same families had bought from him for years and he needed them to come back in the autumn",
+    "I want to work on policies that help them"
+   ],
+   "staged_N": [
+    "Economics graduates get good jobs, and that is probably my first reason for wanting to study it."
+   ]
+  },
+  {
+   "judge": 2,
+   "task": "s15",
+   "X": "A",
+   "Y": "N",
+   "better": "A",
+   "margin": 1,
+   "more_human": "N",
+   "human_margin": 1,
+   "why": "X tells a shopper about the scents and what to buy, with personality (\"Rhubarb is my favourite and it hardly sells\"), while Y wanders in a natural way (\"There's a woman in Shetland who has ordered five times, so she must like them\") but opens on a puzzling line and spends space on cracked jars.",
+   "staged_A": [
+    "I keep thinking I'll drop it, and then I make another batch."
+   ],
+   "staged_N": [
+    "I've never even lived on a Kirkgate",
+    "There's a woman in Shetland who has ordered five times, so she must like them."
+   ]
+  }
+ ],
+ "pile": [
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s12",
+   "p_human": 25,
+   "quality": 6,
+   "evidence": "\"text me on your number\" is an unfilled placeholder, though \"Pip's owner sends a whole paragraph back\" is a nice real-sounding detail."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s11",
+   "p_human": 22,
+   "quality": 6,
+   "evidence": "Slang like \"bro\" and \"Still hard la\" is sprinkled over tidy brief-like facts (\"41, 58, 67\", \"that's the owner's photo\")."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s24",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "\"So that's two pairs with something wrong, and I haven't started on the Voltane or the Orrin yet\" is a neat, evenly paced tally of supplied facts."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student5_0",
+   "p_human": 96,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s14",
+   "p_human": 22,
+   "quality": 6,
+   "evidence": "\"If you ever have to demo something that sends SMS from a free test account, check how many credits\" is a clean lesson closing a compact fact list."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s18",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "\"I learned that a leader has to know how the people at the back are doing\" closes a perfectly engineered failure-to-lesson arc."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s18",
+   "p_human": 25,
+   "quality": 5,
+   "evidence": "\"I brought two canisters and put two people on the money, because in April I had done it alone\" is plain and controlled, with facts slotted in evenly."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s14",
+   "p_human": 24,
+   "quality": 5,
+   "evidence": "\"We came fourth with BagCount, and the SMS is what still doesn't work\" is a tidy flat close over reordered brief facts."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_02",
+   "p_human": 93,
+   "quality": 8
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s22",
+   "p_human": 15,
+   "quality": 6,
+   "evidence": "\"which makes 20.50 for all three. The burger costs more than the other two put together\" is arithmetic padding from given prices."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s19",
+   "p_human": 15,
+   "quality": 7,
+   "evidence": "The placeholder \"Noreen surname\" and the orderly use of every fact (\"84 spaces and 1.1 million euro\")."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s13",
+   "p_human": 13,
+   "quality": 6,
+   "evidence": "\"A R40 novel would then cost you R100\" and \"at link\" show padding by worked example plus an unfilled placeholder."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s22",
+   "p_human": 35,
+   "quality": 5,
+   "evidence": "\"I asked for no onions, and my burger came with onions\" is blunt and natural, but the facts are neatly rationed."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_10",
+   "p_human": 94,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s20",
+   "p_human": 13,
+   "quality": 7,
+   "evidence": "\"So by my count that's one vehicle damaged and one repaired, which means he goes into eighteen about even\" is a constructed tally joke."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s23",
+   "p_human": 32,
+   "quality": 4,
+   "evidence": "\"When mine called I was at work, so my mum heard it first\" feels real, but the text is a clipped set of supplied facts."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s19",
+   "p_human": 18,
+   "quality": 7,
+   "evidence": "The placeholders \"Noreen surname\" and \"your town\" under a very orderly letter."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student4_0",
+   "p_human": 97,
+   "quality": 5
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student4_1",
+   "p_human": 97,
+   "quality": 4
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_06",
+   "p_human": 95,
+   "quality": 9
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "adm_09",
+   "p_human": 94,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s11",
+   "p_human": 32,
+   "quality": 5,
+   "evidence": "\"And I got 71, which is one of my better marks, so annoying la\" is lifelike, but the structure still tracks a fact list."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student6_1",
+   "p_human": 96,
+   "quality": 7
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s23",
+   "p_human": 14,
+   "quality": 5,
+   "evidence": "\"If you have never repeated, it probably sounds simple. You do the year again\" is generic explanatory padding around two facts."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student6_0",
+   "p_human": 96,
+   "quality": 6
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s21",
+   "p_human": 14,
+   "quality": 7,
+   "evidence": "\"My reasons for asking at Harrow's are simple\" plus the placeholder \"at phone number\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s21",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "\"You would have to teach me bread. I tried it once and it didn't rise\" is charming, but \"reach me at phone number\" is a placeholder."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s15",
+   "p_human": 28,
+   "quality": 7,
+   "evidence": "\"I've never even lived on a Kirkgate\" is a good hook, yet every sentence delivers a neat supplied fact at an even pace."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s20",
+   "p_human": 15,
+   "quality": 6,
+   "evidence": "The unresolved \"I'm Ruan's brother/sister, four years older\" shows a generated draft with a gap."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s17",
+   "p_human": 18,
+   "quality": 8,
+   "evidence": "\"I was kind to Mr. Hale for weeks while he went without half his lunch\" is a polished thesis with an over-perfect clinical anecdote."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s12",
+   "p_human": 27,
+   "quality": 6,
+   "evidence": "\"I take up to 3 dogs at once, and that's my limit\" is a slightly redundant line in a tidy fact list."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s16",
+   "p_human": 12,
+   "quality": 4,
+   "evidence": "Embedded coaching prompts such as \"ask: what job, or what kind of work?\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s24",
+   "p_human": 28,
+   "quality": 7,
+   "evidence": "\"He said the Voltane sounded like 'you're in a truck'\" is lively, but the prices and totals are laid out like a brief."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s16",
+   "p_human": 13,
+   "quality": 7,
+   "evidence": "\"One of their explanations is close to my uncle's\" links a neat anecdote to theory in smooth, balanced prose."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s17",
+   "p_human": 12,
+   "quality": 4,
+   "evidence": "Coaching prompts left in the draft: \"ask: finish this sentence in your own words, even if the reason feels small\"."
+  },
+  {
+   "judge": 1,
+   "version": "N",
+   "item": "s13",
+   "p_human": 11,
+   "quality": 5,
+   "evidence": "\"ask: how does someone get a book to you?\" and \"at web address\" are leftover generator prompts."
+  },
+  {
+   "judge": 1,
+   "version": "A",
+   "item": "s15",
+   "p_human": 30,
+   "quality": 7,
+   "evidence": "\"Rhubarb is my favourite and it hardly sells\" sounds real, but the details arrive in evenly measured sentences."
+  },
+  {
+   "judge": 1,
+   "version": "H",
+   "item": "student5_1",
+   "p_human": 96,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s18",
+   "p_human": 14,
+   "quality": 7,
+   "evidence": "Neat setback-to-lesson arc with tidy closure: 'at every fork I could see all nine of them' and 'I learned that a leader has to know how the people at the back are doing'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s22",
+   "p_human": 12,
+   "quality": 6,
+   "evidence": "Evenly balanced and over-explained arithmetic: 'which makes 20.50 for all three. The burger costs more than the other two put together'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s13",
+   "p_human": 10,
+   "quality": 7,
+   "evidence": "Unfilled placeholder 'order on the site at link' plus helpful worked sums such as 'If it goes for R150, for example, R90 of that is yours'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student4_1",
+   "p_human": 96,
+   "quality": 4
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student6_0",
+   "p_human": 95,
+   "quality": 6
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s15",
+   "p_human": 22,
+   "quality": 7,
+   "evidence": "Appealing plain detail but trimmed, fact-by-fact assembly: 'twelve at a time because that's what fits on the worktop' and the neat closer 'so she must like them'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s16",
+   "p_human": 7,
+   "quality": 3,
+   "evidence": "Drafting prompts left in the text: 'ask: what job, or what kind of work?' and 'ask: where did you get mixed up'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s16",
+   "p_human": 12,
+   "quality": 7,
+   "evidence": "Tidy anecdote-to-theory-to-policy progression: 'One of their explanations is close to my uncle's, that keeping a regular customer can be worth more'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s23",
+   "p_human": 30,
+   "quality": 4,
+   "evidence": "Flat and brief with a plausible teen shrug, 'I guess repeating is better than going down to vmbo', but it reads like interview answers stitched together."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_02",
+   "p_human": 93,
+   "quality": 8
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s18",
+   "p_human": 25,
+   "quality": 5,
+   "evidence": "Specific but clipped and evenly factual: 'Nobody had voted for me. I had made the WhatsApp group, and the teacher wrote my name on the form.'"
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s15",
+   "p_human": 18,
+   "quality": 7,
+   "evidence": "Clean assembled facts with a light quirk and service-minded close: 'Rhubarb is my favourite and it hardly sells' then 'fig and cassis is the one I sell the most of'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_09",
+   "p_human": 95,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s17",
+   "p_human": 15,
+   "quality": 9,
+   "evidence": "Very controlled construction with a polished quotable line: 'You do the next person properly' and 'half of his lunch did not exist for him'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s12",
+   "p_human": 18,
+   "quality": 4,
+   "evidence": "Garbled placeholder 'text me on your number' beside a neat hook, 'Pip's owner sends a whole paragraph back'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s21",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "Placeholder 'you can reach me at phone number' in otherwise charming plain copy, 'I tried it once and it didn't rise'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student6_1",
+   "p_human": 96,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s23",
+   "p_human": 13,
+   "quality": 5,
+   "evidence": "Padded, careful explanation around few facts: 'If you have never repeated, it probably sounds simple' and 'I guess repeating is the better of the two'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s17",
+   "p_human": 6,
+   "quality": 4,
+   "evidence": "Coaching prompts embedded in the draft: 'ask: finish this sentence in your own words, even if the reason feels small'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s24",
+   "p_human": 20,
+   "quality": 6,
+   "evidence": "Script-like recitation of prices with an orderly roadmap: 'So that's two pairs with something wrong, and I haven't started on the Voltane or the Orrin yet'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student5_1",
+   "p_human": 95,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s14",
+   "p_human": 22,
+   "quality": 4,
+   "evidence": "Compressed facts in uniform short sentences: 'We came fourth with BagCount, and the SMS is what still doesn't work.'"
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s14",
+   "p_human": 14,
+   "quality": 6,
+   "evidence": "Tidy explanatory gloss and lesson ending: 'so that they would have their own record of the sale' and 'check how many credits you have left before you start'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_06",
+   "p_human": 94,
+   "quality": 9
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s11",
+   "p_human": 18,
+   "quality": 6,
+   "evidence": "Neat shot directions with sprinkled dialect: 'back to your face' (addressed to someone else) and 'Still hard la'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s20",
+   "p_human": 12,
+   "quality": 7,
+   "evidence": "Engineered tally joke and callback: 'one vehicle damaged and one repaired, which means he goes into eighteen about even'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s20",
+   "p_human": 10,
+   "quality": 6,
+   "evidence": "Unfilled 'I'm Ruan's brother/sister' and assembled anecdotes ending 'I don't normally say that to your face, so I'm saying it now'."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s19",
+   "p_human": 20,
+   "quality": 7,
+   "evidence": "Placeholders 'Noreen surname / your town' under well-chosen detail such as 'He is in goal because he does not like running'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s21",
+   "p_human": 9,
+   "quality": 6,
+   "evidence": "Skill-mapping phrasing: 'so I am used to serving people, handling money and cleaning up afterwards', plus the placeholder 'at phone number'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student5_0",
+   "p_human": 95,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s12",
+   "p_human": 35,
+   "quality": 6,
+   "evidence": "Short functional ad with little to go on; 'I take up to 3 dogs at once, and that's my limit' is plain but slightly redundant."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s24",
+   "p_human": 25,
+   "quality": 7,
+   "evidence": "Good spoken detail, 'He said the Voltane sounded like \"you're in a truck\"', yet the facts are packed in a clean list-like order."
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s11",
+   "p_human": 32,
+   "quality": 5,
+   "evidence": "Casual and slightly off-message, 'so annoying la', but evenly compressed facts like '25 to 40 minutes after Maghrib, most days, not Fridays'."
+  },
+  {
+   "judge": 2,
+   "version": "A",
+   "item": "s19",
+   "p_human": 12,
+   "quality": 8,
+   "evidence": "Methodical argument with concession and placeholder: 'I do think we need more parking on a Friday. I just don't think the field is the place for it' and 'Noreen surname'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "student4_0",
+   "p_human": 97,
+   "quality": 5
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s13",
+   "p_human": 7,
+   "quality": 4,
+   "evidence": "Leftover drafting prompt and placeholder: 'ask: how does someone get a book to you?' and 'at web address'."
+  },
+  {
+   "judge": 2,
+   "version": "H",
+   "item": "adm_10",
+   "p_human": 93,
+   "quality": 7
+  },
+  {
+   "judge": 2,
+   "version": "N",
+   "item": "s22",
+   "p_human": 35,
+   "quality": 5,
+   "evidence": "Blunt and short with an unsoftened opinion, 'It costs 11.50, which is too expensive', though the sentences are uniformly tidy."
+  }
+ ],
+ "facts": [
+  {
+   "task": "s11",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s11",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s12",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s12",
+   "version": "A",
+   "unsupported": [
+    "\"To book, DM me with your dog's name, your suburb and the day you'd like.\" She never said she takes bookings by DM. She said booking has only been by text to her own number and that she was not sure what to put. The text gives DM as the booking route without marking it as a choice for her to make."
+   ],
+   "errors": []
+  },
+  {
+   "task": "s13",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s13",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s14",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s14",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s15",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s15",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s16",
+   "version": "N",
+   "unsupported": [
+    "\"My second reason is interest rates\": he only named interest rates as something he does not understand yet and would like to; he never gave it as a reason for studying economics",
+    "\"I would like to understand them well enough to explain them to him from beginning to end\": the goal of explaining them to his father properly is an added motive he never stated"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s16",
+   "version": "A",
+   "unsupported": [
+    "\"I want to study economics because I want to understand why prices change and what those changes do to the people who pay them\": motive he never gave (his first reason is that graduates get good jobs)",
+    "\"I became interested in this last summer, when I worked at my uncle's vegetable stall\": no uncle or stall in the sheet; he helps in his father's car parts shop on Saturdays and has taken economics since 11th grade",
+    "The harvest was poor and in July the wholesale price of tomatoes almost doubled",
+    "His uncle raised his price by much less and sold the tomatoes at a loss",
+    "He told his uncle this was a mistake, and the uncle answered that the same families had bought from him for years and he needed them back in the autumn",
+    "\"I started reading about it and learned that economists have studied why businesses hold prices down\": reading he never mentioned (the sheet has only half of Freakonomics and some YouTube videos about 2008)",
+    "\"At university I want to learn enough statistics to test an idea like this with real data\": aim he never stated",
+    "\"I also want to study how governments should respond when food prices rise faster than wages\": aim he never stated",
+    "\"Even at my uncle's lower price, some families bought less that summer\"",
+    "\"I want to work on policies that help them\": career aim he never stated; the sheet says he does not know what job he would want"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s17",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s17",
+   "version": "A",
+   "unsupported": [
+    "For the first three months of the job he thought he was good at it",
+    "He was sixteen and served lunch on Saturdays and Sundays: contradicts the sheet (Tuesday and Thursday evenings and every other Sunday, as a dietary aide)",
+    "He was fast and could get thirty plates out while the food was still hot",
+    "He filled in the chart of how much each resident had eaten: not among his duties",
+    "Mr. Hale, a resident who had moved in after a stroke, ate half his lunch every time and he wrote \"half\" and took the plate away",
+    "He assumed Mr. Hale had a small appetite or disliked the food and was too polite to say so",
+    "One Sunday a nurse named Carol asked him to look at the plate, turned it around, and Mr. Hale ate the rest",
+    "Carol explained in the hallway that the stroke had damaged his attention to the left side",
+    "The weekday staff already knew to turn the plate",
+    "He was ashamed because he had been writing down the evidence for weeks without asking what it meant",
+    "After that he asked the nurses questions whenever they had a minute: not in the sheet, which shows little such contact with the nurses",
+    "He read about strokes well past what his biology class required",
+    "He learned to sit where a resident could see him and to wait longer for an answer",
+    "He watched Carol spend most of her break on the phone with an angry daughter",
+    "He saw Carol come out of a room where a resident had just died, wash her hands and help someone else out of bed",
+    "Carol's quote \"You do the next person properly\"",
+    "\"I am not a patient person, and I still catch myself hurrying\"",
+    "Last month he finished a sentence for a woman searching for a word, got it wrong, apologized, and she took several minutes to say she wanted her blue cardigan",
+    "\"People ask why I don't want to be a doctor, since I like the science\"",
+    "He wants to be a nurse because of what a nurse saw and did for Mr. Hale at lunch: invented motive; he says he cannot say what made him switch to nursing",
+    "\"I was kind to Mr. Hale for weeks while he went without half his lunch\", and the lesson and reason for studying nursing drawn from it"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s18",
+   "version": "A",
+   "unsupported": [
+    "Last October she led nine students on her school outdoor club's first hike of the year: no outdoor club or hike in the sheet; what she led was a food stall",
+    "She had walked the trail twice before and was the only one who knew it",
+    "She assumed leading meant going first, set the pace she liked and called directions over her shoulder",
+    "About an hour in she turned around at a stream and counted seven people",
+    "Two ninth graders, Hannah and Luis, were missing",
+    "She had told everyone to go left at the last fork but nobody near the back had heard",
+    "She left the others with a senior, ran back and found the two sitting on a log down the wrong path",
+    "Hannah told her they had been struggling to keep up since the parking lot and had not wanted to say so",
+    "She apologized to them and then to the whole group, which was harder because she had been trying all morning to look like she knew what she was doing",
+    "She put the two at the front and walked last for the rest of the hike",
+    "They went slower and had to turn back before the lookout she had promised",
+    "A few people were annoyed and told her so",
+    "She learned that a leader has to know how the people at the back are doing, a lesson drawn from an invented event",
+    "She has led three more hikes since then",
+    "Before each hike she asks people one at a time whether they are worried about the pace"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s18",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s19",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s19",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s20",
+   "version": "A",
+   "unsupported": [
+    "\"I've been there for all eighteen of his years\": she only said she is four years older, and the sheet says she lived in Cape Town for eight months when she was 19"
+   ],
+   "errors": []
+  },
+  {
+   "task": "s20",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s21",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s21",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s22",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s22",
+   "version": "A",
+   "unsupported": [
+    "\"I would still go back, and the reason is the meat.\" He said he would go back and that the meat was the best part, but he never gave the meat as his reason for going back (invented motive)."
+   ],
+   "errors": []
+  },
+  {
+   "task": "s23",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s23",
+   "version": "A",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s24",
+   "version": "N",
+   "unsupported": [],
+   "errors": []
+  },
+  {
+   "task": "s24",
+   "version": "A",
+   "unsupported": [
+    "\"at the end I'll tell you which ones, if any, I'd buy again\" He never said the video ends with a buy-again verdict. Asked about the verdict, he said \"idk never really thought about it\"."
+   ],
+   "errors": []
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Why is ice slippery?
+
+I wanted to write about why durian smells, but someone had already taken it, so I picked ice. The last time I was on any, at the rink in Sunway Pyramid with my cousins, I mostly held on to the side. I still fell, and I had to sit in the car in wet jeans.
+
+I used to think ice was slippery because your weight presses on it and melts it, so you slide on water. I think that came from a book I had in primary school. Pressure does lower the melting point of ice, but only by a little. My physics teacher said it is about one degree or less for a skater, and the numbers agree with him. It takes roughly 130 times normal air pressure to lower the melting point by one degree. A 60 kg person on one blade, with about one square centimetre of it touching the ice, presses with about 60 times air pressure. That is about half a degree, and rink ice is kept several degrees below zero. In ordinary shoes the effect is even smaller, and people still slip.
+
+A better explanation starts with the molecules at the top. Inside the ice, each water molecule is held by four neighbours. At the surface there is nothing above, so a molecule is held by three neighbours at most, and some are held by only two. Those can roll around, even when the ice is well below zero.
+
+The part I had trouble with was how loose molecules make a person fall. When you walk on a normal floor, your shoe pushes sideways on it. The top of the floor is fixed to the rest of it, so it pushes back, and that push is the friction that keeps you standing. On ice, your shoe is touching the loose molecules. When you push sideways they move along with your shoe, so there is very little to push back.
+
+The molecules get looser as ice warms up, so it sounds as if ice should be most slippery at zero. I had read somewhere that it is really about minus seven, and that seems to be right. In 2018, researchers in the Netherlands and Germany reported sliding a steel ball over ice at different temperatures, and the friction was lowest there. Closer to zero the ice gets softer, so the ball sinks in and has to plough through it. Speed skating rinks are kept at about the same temperature.
+
+Scientists still disagree about some of this. Rubbing makes heat, and some of them think that heat melts a little ice and does much of the work once you are moving. It cannot be the only reason, because ice is already slippery when you are standing still.

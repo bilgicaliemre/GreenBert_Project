@@ -1,0 +1,51 @@
+Kwabena, 22, Sunyani (Ghana), third-year computer engineering student
+
+REQUEST
+write a linkedin post about the hackathon we did last weekend, around 150 words
+
+WHAT IS TRUE
+1. The hackathon was in the computer lab of the engineering block at his university, from Friday 5 pm to Sunday 1 pm. It was the second year the computing club ran it.
+2. There were 11 teams. His had four people: him, Abena, Fuseini and Priscilla.
+3. The theme was "local trade". Most teams read it however they wanted.
+4. They made a web page where a cashew buying agent types in bags and weights and it adds up what each farmer is owed. They called it BagCount.
+5. The idea came from Fuseini, whose uncle buys cashew near Wenchi and keeps it all in a notebook.
+6. Kwabena had wanted to do a campus timetable app. He still thinks that would have been easier to show.
+7. He wrote the page in React. Fuseini did the database in Firebase, Abena did the login and the testing, Priscilla did the slides.
+8. He shares a hostel room in Fiapre with two others. One of them cooks at midnight.
+9. The page was meant to send the farmer an SMS receipt. It worked on Fuseini's phone on Saturday night and did not send during the demo, because the free test credits were used up.
+10. They came fourth. Only the first three got money, and the first prize of 3,000 cedis went to a team with a sensor in a water tank.
+11. Everyone got a T-shirt. The only size left was XL, so he sleeps in his.
+12. His mother sells cloth at Techiman market. His father drives a fuel truck and is home about one week in three.
+13. One judge, a man from a bank, wanted to know what happens when there is no network. Kwabena said it saves offline and sends later. It does not do that.
+14. The lights went off on Saturday around 9 pm for something like forty minutes. They played Ludo on Priscilla's phone.
+15. Abena spent about four hours on the login. He told her they did not need one, and she did not speak to him until the food came.
+16. The food was waakye on Saturday and meat pies on Sunday. Priscilla said the waakye was cold; he does not remember it being cold.
+17. The pitch was four minutes and he did most of the talking. They were stopped with two slides left, one of them about what it would cost.
+18. He does not eat okra in any form.
+19. He slept about three hours on Friday night, on two chairs, and about five on Saturday back at the hostel.
+20. He needs an industrial attachment for June to August. He has sent eight applications and heard back from one, which said no.
+21. He has around 140 connections on LinkedIn, nearly all course mates. His last post was in March, a certificate from an online Python course, and it got 11 likes.
+22. Nana Yaw, the club president, told every team to post something and tag the club.
+23. He has a photo of the four of them in front of the banner. Abena's eyes are closed in it.
+24. The code is on Fuseini's GitHub. He has not opened it since Sunday.
+25. He has two younger sisters. Akosua, the older one, is at boarding school and calls him when she needs data.
+26. He says hackathons are a bit of a waste because nobody continues the project. He has already said yes to another one in Kumasi in March.
+27. It was Priscilla's first hackathon. She nearly did not come because she had a test on Monday.
+28. His laptop is a used HP his uncle got for 1,900 cedis. The battery lasts about half an hour, so he sat by the socket the whole weekend.
+29. He supports Chelsea and missed the Saturday match. He says it was not worth watching anyway.
+30. He got a D in Signals and Systems last semester.
+31. He irons his clothes for the week on Sunday evening. Last Sunday he went to bed at six instead.
+32. At the end the bank man told them, "Add mobile money and come and see me." Nobody took his number.
+
+DOES NOT KNOW / HAS NOT THOUGHT ABOUT
+- The names of the judges, or how the marks were given.
+- Which companies paid for the event. There was a bank logo and a data bundle company on the banner.
+- Whether Fuseini's uncle would use the page. Nobody has shown it to him.
+- How many people took part in total.
+- Whether the four of them will do anything more with it.
+- Whether the post is for the club or for people who might take him for an attachment.
+- Whether Priscilla and Abena have LinkedIn accounts.
+
+HOW THEY TYPE
+Lower case, one or two short sentences, "pls" and "ok" and "abi", few full stops. Friendly.
+Gives what is needed and stops; adds one extra detail a minute later in a second message if he remembers it.

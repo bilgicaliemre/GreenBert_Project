@@ -1,0 +1,53 @@
+Oskar, 19, Linköping, Sweden. First-year engineering student, builds a study planner app called Tidewell with two friends.
+
+REQUEST
+Can you write a blog post to promote our study planner app? it's called Tidewell, me and two friends made it. around 400 words
+
+WHAT IS TRUE
+1. The two friends are Ebba and Linus. They were all in the same class in upper secondary school in Linköping.
+2. Ebba does the design, Linus does the server side, and Oskar does the phone app plus the emails and whatever is left over.
+3. It started as a spreadsheet Ebba made for herself before the national exams in their last year. Linus thought it should be an app. Oskar remembers it as his own idea, a bit.
+4. You put in your exam dates and what each exam covers, and it spreads the material over the days you have left.
+5. If you skip a day it moves what you missed onto the days that are left.
+6. In the spring that part had a bug, and one user got nine hours of chemistry on a Sunday. There is now a daily limit you set yourself, three hours by default.
+7. When everything can't fit before the exam, the app says so and shows how many hours are missing. Some people have complained that this is stressful.
+8. He lives in a student corridor with seven other people and somebody keeps using his butter.
+9. It is on iPhone and Android. The Android one is worse, and the widget sometimes shows yesterday.
+10. It is free for two courses. For more than that it is 39 kronor a month.
+11. It has been downloaded about 640 times. Around 130 people open it in a normal week, more before exams.
+12. 17 people pay. One of them is his aunt, who is not studying anything.
+13. It can't sync with Google Calendar, which is what people write in about most. Linus says January. Oskar does not really believe January.
+14. He works most Saturdays at a building supplies shop, mainly on the paint counter.
+15. They wanted to call it Tide but that was taken everywhere, so Ebba added "well". It does not stand for anything. Swedish people often misspell it when they search.
+16. A nursing student in Örebro emailed: "good but I wish I could move things around myself". You can drag sessions to another day now, since version 1.3.
+17. The App Store rating is 3.9 from 22 ratings. One of the two-star ones says "a calendar with extra steps".
+18. He uses it for his own courses. He failed his first linear algebra exam in the autumn, and he had not opened the app for the last two weeks before it.
+19. There are no streaks in it. Ebba is against them because she thinks people feel bad and delete the app. Oskar agrees with her but also thinks streaks would get them more users.
+20. His bike was stolen in September outside the station. He bought another one for 900 kronor and it has no third gear.
+21. There is no AI in it, the plan is just rules that Linus wrote. Oskar says it does not need any, then says it would probably be easier to sell if it had some.
+22. The server costs about 210 kronor a month and they split it three ways. The income roughly covers it, or did in November.
+23. They spent 500 kronor on Instagram ads in August and got 11 downloads.
+24. Their old maths teacher, Per, put a poster up in his classroom and that gave them around 30 downloads in a week, which is the best week they have had apart from the launch.
+25. His little sister Tuva, who is 14, used it for about a week and then went back to writing on her hand.
+26. He plays floorball in goal for a low division team. His knee has been bad since October so he mostly sits on the bench and opens the door.
+27. The app comes in Swedish and English. Oskar did the English himself, and a user pointed out that "repeat chapter 3" ought to be "review chapter 3".
+28. Ebba moved to Lund in August to study architecture. They have a call on Wednesday evenings, which gets cancelled about every third week.
+29. The app opens on a list of only what you have today. He thinks that is the best part of it. He also thinks most people go straight to the week view.
+30. It does not work well offline. You can see the plan but ticking things off sometimes gets lost.
+31. His dad is an electrician in Motala and thinks 39 kronor is too cheap. His mum has never seen the app.
+32. He is going to Tromsø by train with a cousin in February and has not booked anywhere to stay.
+33. The website has a blog page with one post on it, called "Welcome", from May. It is four sentences long.
+34. He has been trying to cook more and has ruined one saucepan with lentils.
+
+DOES NOT KNOW / HAS NOT THOUGHT ABOUT
+- Whether people who use it do any better in their exams. They have no way of seeing this.
+- Who would read the blog post or how they would find it.
+- How many people stop using it after the first exam. Linus could look it up but has not.
+- What other study planners cost or do. He tried two of them a year ago and can't remember the names.
+- What happens to the app if one of them quits.
+- Whether the privacy text on the site is good enough. It came from a template.
+- If they want it to be a company or not. They have not registered anything.
+
+HOW THEY TYPE
+Long messages, often three or four in a row, that start on one thing and end on another. Good English with some Swedish word order and "like" and "or whatever" in it, capital letters now and then.
+Volunteers a lot, including things that make the app look bad, and corrects himself halfway through.

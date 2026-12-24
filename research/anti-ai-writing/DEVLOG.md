@@ -1839,3 +1839,65 @@ as the writer, and planted patterns chosen by the tester. C ran on the same seve
 came from the pooled rates and were checked for wording taken from the test notes. The criteria for D asked for two more
 catches than v14.3, which a ceiling of 8 of 8 makes impossible, so the spotting test can show "not needed on these
 patterns" and no more. The "-ing" and pair counts are regular expressions, not a parser.
+
+## 30. An interview before Write: two versions tested, not shipped yet
+
+**Request.** After section 29 the user asked for a step where the skill interviews them before it writes, and then set the
+goal: every kind of text (example essays included, plus marketing posts and TikTok scripts) should sound human to a real
+reader. They also asked for GPTZero scores.
+
+**Setup.** Thin requests from fictional people. Fact sheets were written by agents that did not know about the step. The
+writer sees only the request; if it replies with questions, an agent playing the person answers from the sheet and may
+say "idk". v14.3 (A) and the candidate (N) went through the same procedure. Pass marks were written down before any text
+was read (`eval/results/interview_step/criteria_round1.md`, `criteria_round2.md`). "More human" became a pass mark, not
+only a reported number, while the round 1 texts were being written and before any was read, because the user made it the goal.
+
+**First surprise.** v14.3 already interviews: it asked first on 9 of 10 requests in round 1 and 11 of 14 in round 2. The
+three it did not ask about were "write me an example essay", which it answered with an invented student. So the test compares
+kinds of questions and ways of using the answers, not asking against not asking.
+
+| | Round 1 (10 requests) | Round 2 (14 fresh requests) |
+|---|---|---|
+| Candidate | Five short questions by category (something seen, a person, a mistake, a doubt, their view) | Three or four questions, the main one "tell me about one time, what happened"; start from the user's sentences; say a fact once, no explaining; come in short rather than pad |
+| Asked first when it should; control requests right | 10 of 10; 12 of 12 | 14 of 14; 12 of 12 |
+| Better text, N against A (2 judges, order swapped) | 10 to 10 (needed 13) | **7 to 21** (needed 18) |
+| More likely written by the person, N against A | 12 to 8 (needed 13) | **24 to 4** (needed 18) |
+| Unsupported statements, N against A | 1 to 2 | 2 to 4, leaving out the three invented examples (46 more for A) |
+| Lines called staged, N against A | 46 to 46 | 31 to 55 |
+| Pile with 10 real texts, two judges: mean probability of being human | real 96, N 17, A 16, plain Claude 6 | real 95, N 22, A 17 |
+| Same judges: quality, 1 to 10 | real 6.1, N 6.8, A 6.8, plain 7.2 | real 6.3, N 5.3, A 6.6 |
+
+**Decision: v14.3 stays.** Round 1 passed neither preference mark. Round 2 passed "more human" and failed "better". The round
+2 criteria ruled out a third round on the same idea, so the choice between the two goals goes to the user, with a blind reading of six pairs.
+
+**What round 1 taught.** N won all the speech, review, scholarship and council pairs and lost all the blog, script and promotion
+pairs. v14.3's own question ("Is there one hat or one customer you still remember? Tell me what happened") got a story that
+became the opening. Five quick questions with "one line is fine" got one-line answers, and the text became a list of facts.
+
+**What round 2 taught.** Taking explanation out and keeping the user's sentences clearly moves "sounds like a person" when two versions are compared (it holds without the three example requests too: 18 to 4). The price is length and completeness: N averaged 130 words against 217, and 7 of
+the 10 longer texts came in under 70% of the length asked for. Three held `[ask: ...]` brackets, and each of those lost both of its
+"better" judgments. The step allowed one follow-up question and never used it. It stopped short and listed the gaps after the text instead.
+
+**If it goes on, change these three things** and test on new requests: (1) use the follow-up when the answers do not fill the length, instead of
+stopping; (2) "write me an example" gets a full text, from the student's material if they give enough and otherwise a labelled
+invented sample, as v14.3 does; (3) no brackets in a text that is meant to be used.
+
+**Detectors.** GPTZero's service refused an unauthenticated request ("Require login or API key"), so it was not scored here. The three
+open detectors did not separate these texts:
+
+| Mean score, texts at 50 or more | Desklib | Fakespot | SuperAnnotate |
+|---|---|---|---|
+| Real texts from before ChatGPT (10, unaltered) | 18, 2 | 37, 3 | 51, **7** |
+| Plain Claude (10) | 14, 1 | 34, 3 | 6, 0 |
+| v14.3, round 1 (10) | 7, 0 | 23, 3 | 3, 0 |
+| N, round 1 (10) | 4, 0 | 28, 3 | 2, 0 |
+| v14.3, round 2 (14) | 23, 3 | 12, 1 | 5, 0 |
+| N, round 2 (14) | 13, 1 | 4, 0 | 5, 0 |
+
+SuperAnnotate flagged 7 of 10 real texts and none of the model texts. The low scores of earlier versions on these three detectors
+(sections 3 to 7) should be read with that in mind. A first scoring of the real texts with normalized quotes and dashes gave Fakespot 50, 6
+flagged; the table uses the unaltered texts.
+
+**Limits.** The people answering are simulated by the same model family, so their chat answers are model text too. That caps how human any version can look.
+The judges are the same family as the writer. Shorter texts give a judge less to catch, so part of the 24 to 4 may be length. The pile's
+real texts are essays only; there are no real pre-ChatGPT scripts or posts in it.

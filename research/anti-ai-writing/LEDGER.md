@@ -303,3 +303,20 @@ skill to add questions made it worse: one per essay, near the same place, and bo
 
 The lesson for a student: the best human signal in your essay is something you really have not worked out, or somebody you
 really know. A tool can clear the clutter around it, but it cannot supply it.
+
+## Case 8. Asking before writing (2026-12-24)
+
+Request: 24 short requests from fictional people (letters, opinion pieces, statements, speeches, reviews, posts, scripts, promotion,
+"write me an example essay"), each with only one or two lines of information.
+
+| | plain Claude | the skill (v14.3) | the skill with the interview, version 2 | real essays from before ChatGPT |
+|---|---|---|---|---|
+| What it does first | writes at once, with invented or bracketed details | asks two or three questions on 20 of 24 | asks three or four on every one | |
+| Judged probability of being human | 6 | 16 to 17 | 22 | 95 to 96 |
+| Judged quality, 1 to 10 | 7.2 | 6.6 to 6.8 | 5.3 | 6.1 to 6.3 |
+
+What a reader notices: plain Claude and v14.3 explain. "If you have never repeated, it probably sounds simple. You do the year again." Version 2 says
+"When mine called I was at work, so my mum heard it first", and in 24 of 28 comparisons the judges picked version 2 as more likely the person's own. (Shown alone among real texts, no version was taken for human.) But it is thin: 81 words where 400 were asked for.
+
+The lesson for a student: the sentence you type to a friend about what happened is often the one to keep. Give the tool one whole story, not five
+short answers, and it has enough to work with.
